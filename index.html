@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>40 Dimensions of Collaboration</title>
+  <meta name="description" content="A conceptual map of the factors that shape how people work together. Use these as lenses for inquiry, not labels for people.">
+  <meta property="og:title" content="40 Dimensions of Collaboration">
+  <meta property="og:description" content="A conceptual map of the factors that shape how people work together. Lenses for inquiry, not labels for people.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f766e'/%3E%3Ctext x='50' y='66' font-size='48' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3E40%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #5b6676;
+      --border: #e3e7ee;
+      --shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -12px rgba(15,23,42,.12);
+      --radius: 16px;
+      --hero-a: #0f766e;
+      --hero-b: #4f46e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1017;
+        --surface: #121923;
+        --text: #e8edf5;
+        --muted: #9aa6b8;
+        --border: #222c3a;
+        --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(900px 400px at 85% -10%, rgba(255,255,255,.18), transparent 60%),
+        linear-gradient(135deg, var(--hero-a), var(--hero-b));
+      padding: clamp(48px, 9vw, 104px) 20px clamp(56px, 9vw, 96px);
+    }
+    .hero::after {
+      content: "40";
+      position: absolute;
+      right: -2%;
+      bottom: -18%;
+      font-size: clamp(180px, 38vw, 460px);
+      font-weight: 800;
+      letter-spacing: -.06em;
+      line-height: 1;
+      color: rgba(255,255,255,.07);
+      pointer-events: none;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; position: relative; z-index: 1; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+      padding: 6px 12px; border-radius: 999px;
+      background: rgba(255,255,255,.16);
+      border: 1px solid rgba(255,255,255,.25);
+      backdrop-filter: blur(6px);
+    }
+    h1 {
+      margin: 18px 0 14px;
+      font-size: clamp(34px, 6.5vw, 68px);
+      line-height: 1.04;
+      letter-spacing: -.03em;
+      font-weight: 800;
+      max-width: 14ch;
+    }
+    .hero p {
+      margin: 0;
+      max-width: 60ch;
+      font-size: clamp(16px, 2.2vw, 20px);
+      color: rgba(255,255,255,.9);
+    }
+    .hero p em { font-style: normal; font-weight: 600; color: #fff; border-bottom: 2px solid rgba(255,255,255,.45); }
+
+    /* Sticky toolbar */
+    .toolbar {
+      position: sticky; top: 0; z-index: 20;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: saturate(1.4) blur(12px);
+      -webkit-backdrop-filter: saturate(1.4) blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .toolbar .wrap { padding: 12px 20px; display: grid; gap: 10px; }
+    .search {
+      display: flex; align-items: center; gap: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0 14px;
+      box-shadow: var(--shadow);
+    }
+    .search:focus-within { outline: 2px solid var(--hero-a); outline-offset: 1px; }
+    .search svg { flex: none; color: var(--muted); }
+    .search input {
+      flex: 1; min-width: 0; border: 0; background: transparent; color: var(--text);
+      font: inherit; padding: 12px 0; outline: none;
+    }
+    .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: none; cursor: pointer;
+      font: inherit; font-size: 13px; font-weight: 500;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px; padding: 6px 12px;
+      display: inline-flex; align-items: center; gap: 8px;
+      transition: transform .12s, border-color .12s, background .12s;
+    }
+    .chip:hover { transform: translateY(-1px); border-color: var(--c, var(--muted)); }
+    .chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--muted)); }
+    .chip[aria-pressed="true"] { background: var(--c, var(--text)); border-color: var(--c, var(--text)); color: #fff; }
+    .chip[aria-pressed="true"] .dot { background: #fff; }
+
+    /* Sections */
+    main { padding: 40px 20px 72px; }
+    section.group { margin-bottom: 56px; }
+    .group-head { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+    .group-badge {
+      flex: none; width: 44px; height: 44px; border-radius: 12px;
+      display: grid; place-items: center;
+      background: var(--c); color: #fff; font-weight: 700; font-size: 15px;
+      box-shadow: 0 8px 18px -8px var(--c);
+    }
+    .group-head h2 { margin: 0; font-size: clamp(20px, 3vw, 26px); letter-spacing: -.02em; line-height: 1.2; }
+    .group-head .range { color: var(--muted); font-size: 13px; margin-top: 2px; }
+
+    .grid {
+      display: grid; gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    }
+    .card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 20px 20px 22px;
+      box-shadow: var(--shadow);
+      transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+      overflow: hidden;
+    }
+    .card::before {
+      content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--c);
+    }
+    .card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--c) 45%, var(--border)); }
+    .num {
+      display: inline-block;
+      font-size: 12px; font-weight: 700; letter-spacing: .06em;
+      color: var(--c);
+      background: color-mix(in srgb, var(--c) 12%, transparent);
+      padding: 3px 9px; border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+    .card h3 { margin: 12px 0 6px; font-size: 18px; letter-spacing: -.01em; line-height: 1.25; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    mark { background: color-mix(in srgb, #facc15 55%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+    .empty { display: none; text-align: center; color: var(--muted); padding: 64px 0; }
+    .empty.show { display: block; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+      padding: 28px 20px 40px;
+    }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+    @media print {
+      .toolbar, .hero::after { display: none; }
+      .hero { background: none; color: #000; padding: 0 0 16px; }
+      .hero p, .hero p em { color: #000; }
+      .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">A conceptual map</span>
+      <h1>40 dimensions of collaboration</h1>
+      <p>The factors that shape how people work together. Use these as <em>lenses for inquiry</em>, not labels for people.</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="wrap">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search dimensions, e.g. “agency”, “trust”, “structure”…" aria-label="Search dimensions" autocomplete="off">
+        <span class="count" id="count" aria-live="polite"></span>
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="wrap" id="content"></div>
+    <div class="empty" id="empty">No dimensions match your search.</div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>40 dimensions of collaboration &mdash; lenses for inquiry, not labels for people.</span>
+      <span><a href="https://github.com/johnpcutler/40-dimensions-of-collaboration">View on GitHub</a></span>
+    </div>
+  </footer>
+
+  <script>
+    const GROUPS = [
+      { id: "individual", short: "Individual", title: "Individual characteristics and functioning", color: "#0d9488", items: [
+        ["Dispositional traits", "How do I naturally tend to think, feel, and behave?"],
+        ["Cognitive characteristics", "How do I process information, recognize patterns, and make sense of the world?"],
+        ["Functional needs", "What conditions enable me to function effectively and sustainably?"],
+        ["Personal preferences", "What ways of working do I personally enjoy or find comfortable?"],
+        ["Agentic disposition", "How inclined am I to initiate action and influence events?"],
+        ["Self-efficacy", "How confident am I in my ability to produce desired outcomes?"]
+      ]},
+      { id: "values", short: "Values & beliefs", title: "Values and beliefs about the social world", color: "#2563eb", items: [
+        ["Personal values", "What do I consider important and desirable in life?"],
+        ["Work values", "What qualities do I value in work and working environments?"],
+        ["Social trust / cynicism", "What do I believe about the intentions and trustworthiness of other people?"],
+        ["Social complexity", "Do I believe human behavior is situational and that there are multiple legitimate ways to achieve outcomes?"],
+        ["Reward for application", "To what extent do I believe effort, knowledge, and persistence produce desirable outcomes?"],
+        ["Beliefs about control", "To what extent do I believe people can influence their circumstances?"],
+        ["Individualism / collectivism", "How do I understand the relationship between individual and collective interests?"]
+      ]},
+      { id: "philosophies", short: "Philosophies", title: "Philosophies of work and collaboration", color: "#7c3aed", items: [
+        ["Team orientation", "To what extent do I value working collectively rather than independently?"],
+        ["Instrumental beliefs about collaboration", "What do I believe makes collaboration effective?"],
+        ["Implicit leadership theory", "What do I believe good leaders do?"],
+        ["Implicit followership theory", "What do I believe good employees and contributors do?"],
+        ["Role orientation", "What do I consider within my sphere of responsibility?"],
+        ["Individual vs. collective responsibility", "What should individuals take responsibility for, and what should we take responsibility for together?"],
+        ["Collective efficacy", "How confident am I in our ability to produce outcomes together?"],
+        ["Philosophy of agency", "Where do I believe agency comes from, and what enables people to exercise it?"],
+        ["Philosophy of work design", "What conditions do I believe we should create for other people to do their work?"]
+      ]},
+      { id: "structure", short: "Structure", title: "Relationship with collective structure", color: "#ea580c", items: [
+        ["Degree", "How much structure do I prefer, and how explicit and prescriptive should it be?"],
+        ["Authority", "Who should have the legitimacy to establish and modify the structure?"],
+        ["Participation", "How and to what extent do I want to be involved in shaping it?"],
+        ["Utility", "What is worth structuring, and under what circumstances?"],
+        ["Conception", "How do I understand the structure to be a rule, commitment, experiment, working agreement, scaffold, or something else?"],
+        ["Malleability", "How readily should the structure change, and how much discretion should people have in departing from it?"]
+      ]},
+      { id: "moral", short: "Moral frameworks", title: "Moral frameworks and orientations", color: "#db2777", items: [
+        ["Care orientation", "How much moral weight do I attach to preventing harm and alleviating suffering?"],
+        ["Fairness orientation", "How much moral weight do I attach to fairness and reciprocity?"],
+        ["Loyalty orientation", "How much moral weight do I attach to allegiance and obligations to the group?"],
+        ["Authority orientation", "How much moral weight do I attach to respecting hierarchy and legitimate authority?"],
+        ["Sanctity orientation", "How much moral weight do I attach to purity, sanctity, and avoiding degradation?"],
+        ["Justice sensitivity", "How readily do I notice injustice, and how strongly do I react to it?"],
+        ["Conception of justice", "What do I actually believe constitutes fair treatment?"],
+        ["Moral consistency", "How readily am I willing to compromise a principle in response to circumstances or incentives?"],
+        ["Moral impartiality", "To what extent does my relationship with someone influence how I apply moral principles?"]
+      ]},
+      { id: "experience", short: "Experience & identity", title: "Experience, identity, and interpretation", color: "#ca8a04", items: [
+        ["Accumulated experiences", "What have my experiences taught me about work, people, institutions, and collaboration?"],
+        ["Cultural and professional socialization", "What assumptions about work have I absorbed from the communities and institutions I\u2019ve belonged to?"],
+        ["Identity and narrative identity", "How do I understand who I am, and how do I make sense of my experiences in relation to others?"]
+      ]}
+    ];
+
+    // Assign sequential numbers 1..40
+    let n = 0;
+    GROUPS.forEach(g => g.items = g.items.map(([title, question]) => ({ n: ++n, title, question })));
+
+    const $ = s => document.querySelector(s);
+    const content = $("#content"), chips = $("#chips"), q = $("#q"), count = $("#count"), empty = $("#empty");
+    let activeGroup = null;
+
+    const pad = x => String(x).padStart(2, "0");
+    const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const hi = (s, term) => {
+      const safe = esc(s);
+      if (!term) return safe;
+      const re = new RegExp("(" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
+      return safe.replace(re, "<mark>$1</mark>");
+    };
+
+    function renderChips() {
+      chips.innerHTML = "";
+      const all = document.createElement("button");
+      all.className = "chip"; all.type = "button";
+      all.innerHTML = '<span class="dot"></span>All';
+      all.setAttribute("aria-pressed", activeGroup === null);
+      all.onclick = () => { activeGroup = null; render(); };
+      chips.appendChild(all);
+      GROUPS.forEach((g, i) => {
+        const b = document.createElement("button");
+        b.className = "chip"; b.type = "button";
+        b.style.setProperty("--c", g.color);
+        b.innerHTML = '<span class="dot"></span>' + esc(g.short);
+        b.title = g.title;
+        b.setAttribute("aria-pressed", activeGroup === g.id);
+        b.onclick = () => { activeGroup = activeGroup === g.id ? null : g.id; render(); };
+        chips.appendChild(b);
+      });
+    }
+
+    function render() {
+      const term = q.value.trim();
+      const lc = term.toLowerCase();
+      let shown = 0;
+      content.innerHTML = "";
+      GROUPS.forEach((g, gi) => {
+        if (activeGroup && activeGroup !== g.id) return;
+        const items = g.items.filter(it => !lc || (it.title + " " + it.question).toLowerCase().includes(lc));
+        if (!items.length) return;
+        shown += items.length;
+        const sec = document.createElement("section");
+        sec.className = "group"; sec.id = g.id;
+        sec.style.setProperty("--c", g.color);
+        sec.innerHTML =
+          '<div class="group-head">' +
+            '<div class="group-badge">' + (gi + 1) + '</div>' +
+            '<div><h2>' + esc(g.title) + '</h2>' +
+            '<div class="range">Dimensions ' + pad(g.items[0].n) + '&ndash;' + pad(g.items[g.items.length - 1].n) + '</div></div>' +
+          '</div>' +
+          '<div class="grid">' + items.map(it =>
+            '<article class="card">' +
+              '<span class="num">' + pad(it.n) + '</span>' +
+              '<h3>' + hi(it.title, term) + '</h3>' +
+              '<p>' + hi(it.question, term) + '</p>' +
+            '</article>').join("") +
+          '</div>';
+        content.appendChild(sec);
+      });
+      count.textContent = shown + " / 40";
+      empty.classList.toggle("show", shown === 0);
+      renderChips();
+    }
+
+    q.addEventListener("input", render);
+    render();
+  </script>
+</body>
+</html>
