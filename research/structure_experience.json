@@ -510,6 +510,18 @@
           "directness": "adjacent",
           "relevance": "Tests whether past group experiences or personality shape perceptions of collaboration.",
           "finding": "SEM results showed students' perceptions of group work were determined by their relevant past experiences, not by their personalities."
+        },
+        {
+          "authors": "Merolla, A. J., Hansia, A., Hall, J. A., & Zhang, S.",
+          "year": 2021,
+          "title": "Moments of connection for the disconnected: People with negative relations with others experience less, but benefit more from, positive everyday interaction",
+          "venue": "Communication Research, 49(6), 838-862",
+          "doi": "10.1177/00936502211005890",
+          "url": "https://doi.org/10.1177/00936502211005890",
+          "design": "experience sampling (over 2,000 interaction moments, one week)",
+          "directness": "adjacent",
+          "relevance": "Shows how a history of negative relationships shapes what people perceive and experience in later interactions, a mechanism by which accumulated experiences color beliefs about others. Not a work sample.",
+          "finding": "People with more negative relations with others perceived less partner responsiveness and more stress in interactions, yet gained outsized well-being benefits when positive interaction did occur."
         }
       ]
     },

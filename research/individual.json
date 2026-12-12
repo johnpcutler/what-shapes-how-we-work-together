@@ -250,6 +250,18 @@
           "directness": "adjacent",
           "relevance": "Environmental/sensory conditions of the workspace changed how employees interacted; adjacent to individual environmental needs because it shows spatial design affects collaboration behaviour on average.",
           "finding": "After moving to open office architectures, face-to-face interaction decreased significantly (approximately 70%) in both cases, with an associated increase in email and instant messaging."
+        },
+        {
+          "authors": "Hall, J. A., Dominguez, J., Merolla, A. J., & Otmar, C. D.",
+          "year": 2023,
+          "title": "Social bandwidth: When and why are social interactions energy intensive?",
+          "venue": "Journal of Social and Personal Relationships, 40(8), 2614-2636",
+          "doi": "10.1177/02654075231154937",
+          "url": "https://doi.org/10.1177/02654075231154937",
+          "design": "two studies: inductive survey (N = 309) and experience sampling (N = 120; 3,092 conversations)",
+          "directness": "adjacent",
+          "relevance": "Identifies which kinds of interactions drain energy and how people recover, relevant to the conditions under which people can sustain collaboration. Studied in everyday life, not workplaces.",
+          "finding": "More choice to interact, less familiar partners, and greater feelings of connection and disconnection predicted energy-intensive interactions; people sought solitude afterward to recover."
         }
       ]
     },
@@ -410,6 +422,30 @@
           "directness": "direct",
           "relevance": "Maps dispositional, attitudinal, belief, leader, and contextual antecedents of voice and distinguishes promotive from prohibitive voice.",
           "finding": "Constructive voice was associated with antecedents in five categories (dispositions, attitudes, emotions/beliefs, leader behavior, context), with personal initiative and felt responsibility among the dominant variables; promotive voice was positively associated with job performance and prohibitive voice negatively."
+        },
+        {
+          "authors": "Merolla, A. J.",
+          "year": 2017,
+          "title": "Further testing hope's role in constructive conflict communication",
+          "venue": "Communication Quarterly, 65(4), 481-501",
+          "doi": "10.1080/01463373.2017.1291529",
+          "url": "https://doi.org/10.1080/01463373.2017.1291529",
+          "design": "three-wave longitudinal survey (cross-lagged panel)",
+          "directness": "adjacent",
+          "relevance": "Tests whether hope (an agency-plus-pathways disposition) predicts speaking up constructively ('voice') during conflict, a collaboration behavior, though in romantic rather than work relationships.",
+          "finding": "Dispositional hope directly predicted constructive conflict 'voice' behaviors across waves, even when controlling for optimism, general self-efficacy and commitment."
+        },
+        {
+          "authors": "Merolla, A. J., Bernhold, Q., & Peterson, C.",
+          "year": 2021,
+          "title": "Pathways to connection: An intensive longitudinal examination of state and dispositional hope, day quality, and everyday interpersonal interaction",
+          "venue": "Journal of Social and Personal Relationships, 38(7), 1961-1986",
+          "doi": "10.1177/02654075211001933",
+          "url": "https://doi.org/10.1177/02654075211001933",
+          "design": "daily diary study (N = 127 adults), multilevel modeling",
+          "directness": "adjacent",
+          "relevance": "Splits hope into pathways thinking (devising routes to goals) and agency thinking (motivation to pursue them) and links both to how people handle everyday interpersonal conflict.",
+          "finding": "State hope was negatively associated with the amount of daily interpersonal conflict and positively associated with constructive conflict management when conflict occurred."
         }
       ]
     },
