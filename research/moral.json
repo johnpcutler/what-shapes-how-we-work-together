@@ -1,0 +1,725 @@
+{
+  "group": "moral",
+  "dimensions": [
+    {
+      "n": 29,
+      "title": "Care orientation",
+      "synthesis": "Evidence linking care/harm concern to workplace outcomes is real but indirect: individualizing foundations (care + fairness) relate to work-related prosocial intentions and firm-level ESG outcomes, and organizational/team-level compassion and ethics of care relate to commitment, involvement and team safety outcomes. Direct tests of individual care *orientation* on collaboration are sparse, and one dyadic study found no congruence effect for the care foundation on ethical-leadership perceptions.",
+      "evidence_note": "Few studies measure the individual care foundation against collaboration outcomes; most evidence is on compassion/ethic-of-care as an organizational or team property, or on the combined 'individualizing' foundations.",
+      "studies": [
+        {
+          "authors": "Nowakowska, I., Duda, E., Szulawski, M., et al.",
+          "year": 2024,
+          "title": "Heading for the better future with my company: Work-related prosocial intentions as a function of moral foundations and consideration of future consequences",
+          "venue": "Journal of Community & Applied Social Psychology, 34(4)",
+          "doi": "10.1002/casp.2825",
+          "url": "https://doi.org/10.1002/casp.2825",
+          "design": "cross-sectional survey of 440 employees",
+          "directness": "direct",
+          "relevance": "Tests whether individualizing moral foundations (care and fairness) relate to prosocial intentions and behaviours in the workplace.",
+          "finding": "Individualising moral foundations were positively linked to corporate volunteering intentions and pro-environmental behaviours and practices at work; binding foundations showed a more mixed pattern."
+        },
+        {
+          "authors": "Egorov, M., Kalshoven, K., Pircher Verdorfer, A., & Peus, C.",
+          "year": 2020,
+          "title": "It's a match: Moralization and the effects of moral foundations congruence on ethical and unethical leadership perception",
+          "venue": "Journal of Business Ethics, 167(4), 707-723",
+          "doi": "10.1007/s10551-019-04178-9",
+          "url": "https://doi.org/10.1007/s10551-019-04178-9",
+          "design": "67 leader-follower dyads, polynomial regression with response surface analysis",
+          "directness": "direct",
+          "relevance": "Measures all five moral foundations in leaders and followers and tests whether (mis)match affects perceptions of ethical/unethical leadership at work.",
+          "finding": "Significant congruence effects were found for the fairness, loyalty and authority foundations but not for the care and sanctity foundations (a null result for care)."
+        },
+        {
+          "authors": "Ng, E. S., Phang, R., Kang, E., et al.",
+          "year": 2024,
+          "title": "CEO moral foundations and firms' environmental, social, and governance performance",
+          "venue": "Strategic Organization, 24(3), 489-516",
+          "doi": "10.1177/14761270241265553",
+          "url": "https://doi.org/10.1177/14761270241265553",
+          "design": "archival linguistic analysis of 1,860 S&P 1500 CEOs over 5 years",
+          "directness": "adjacent",
+          "relevance": "Shows how leaders' individualizing (care/fairness-focused) vs binding moral foundations relate to organizational social and environmental performance.",
+          "finding": "CEOs with higher individualizing moral foundations (focus on the well-being of individuals in general) were associated with higher ESG performance, whereas higher binding foundations were associated with lower ESG performance."
+        },
+        {
+          "authors": "Carmeli, A., Brammer, S., Gomes, E., & Tarba, S. Y.",
+          "year": 2017,
+          "title": "An organizational ethic of care and employee involvement in sustainability-related behaviors: A social identity perspective",
+          "venue": "Journal of Organizational Behavior, 38(9), 1380-1395",
+          "doi": "10.1002/job.2185",
+          "url": "https://doi.org/10.1002/job.2185",
+          "design": "two studies (experiment and time-lagged survey)",
+          "directness": "adjacent",
+          "relevance": "Builds on the moral theory of care to show how an organizational ethic of care shapes employees' involvement in discretionary work behaviours.",
+          "finding": "An organizational ethic of care was related, via employees' affective reaction and organizational identification, to involvement in sustainability-related behaviors and satisfaction with organizational sustainability."
+        },
+        {
+          "authors": "Lilius, J. M., Worline, M. C., Maitlis, S., Kanov, J., Dutton, J. E., & Frost, P.",
+          "year": 2008,
+          "title": "The contours and consequences of compassion at work",
+          "venue": "Journal of Organizational Behavior, 29(2), 193-218",
+          "doi": "10.1002/job.508",
+          "url": "https://doi.org/10.1002/job.508",
+          "design": "pilot survey plus narrative study",
+          "directness": "adjacent",
+          "relevance": "Documents how responses to colleagues' suffering at work relate to positive emotion, commitment and views of co-workers and the organization.",
+          "finding": "A pilot survey found experienced compassion at work related to positive emotion, and both were related to higher affective commitment; narratives showed compassion reshaping how employees understand co-workers, themselves and their organizations."
+        },
+        {
+          "authors": "Wang, K. L., de Montemas, W., Dey, S., et al.",
+          "year": 2024,
+          "title": "Not just a 'nice to have': Team compassionate care behaviours and patient safety",
+          "venue": "Australian Journal of Management, 50(3), 810-835",
+          "doi": "10.1177/03128962241270743",
+          "url": "https://doi.org/10.1177/03128962241270743",
+          "design": "mixed methods: survey of 2,437 nurses/midwives in 188 teams, plus 25 interviews",
+          "directness": "adjacent",
+          "relevance": "Treats compassionate care as a team-level behaviour and links it to team psychological safety and team outcomes.",
+          "finding": "Team compassionate care behaviours mediated the relationship between team psychological safety and fewer hospital-associated infections; the safety-to-compassion link was weakened when team workload demands were high."
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "title": "Fairness orientation",
+      "synthesis": "Fairness concerns are among the best-evidenced moral variables at work: organizational justice meta-analyses tie fairness perceptions to commitment, citizenship and performance, team-level justice climate predicts team performance, and reciprocity-based punishment of free riders sustains cooperation in experiments. Evidence on fairness as a stable individual orientation (rather than perceived justice) is thinner, though equity sensitivity and the fairness foundation provide the conceptual bridge.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Colquitt, J. A., Conlon, D. E., Wesson, M. J., Porter, C. O. L. H., & Ng, K. Y.",
+          "year": 2001,
+          "title": "Justice at the millennium: A meta-analytic review of 25 years of organizational justice research",
+          "venue": "Journal of Applied Psychology, 86(3), 425-445",
+          "doi": "10.1037/0021-9010.86.3.425",
+          "url": "https://doi.org/10.1037/0021-9010.86.3.425",
+          "design": "meta-analysis of 183 justice studies",
+          "directness": "direct",
+          "relevance": "Establishes how distributive, procedural, interpersonal and informational fairness relate to work attitudes and behaviours.",
+          "finding": "Justice dimensions are moderately to highly related but contribute incremental variance in fairness perceptions, and show relationships with job satisfaction, organizational commitment, evaluation of authority, OCB, withdrawal and performance."
+        },
+        {
+          "authors": "Colquitt, J. A., Noe, R. A., & Jackson, C. L.",
+          "year": 2002,
+          "title": "Justice in teams: Antecedents and consequences of procedural justice climate",
+          "venue": "Personnel Psychology, 55(1), 83-109",
+          "doi": "10.1111/j.1744-6570.2002.tb00104.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2002.tb00104.x",
+          "design": "field study of manufacturing teams (88 teams)",
+          "directness": "direct",
+          "relevance": "Tests fairness at the team level: shared perceptions of procedural fairness and team effectiveness.",
+          "finding": "Procedural justice climate level was significantly related to team performance and team absenteeism, with more beneficial relationships in stronger climates; team size and team collectivism were antecedents of climate level."
+        },
+        {
+          "authors": "Colquitt, J. A., Zapata-Phelan, C. P., & Roberson, Q. M.",
+          "year": 2005,
+          "title": "Justice in teams: A review of fairness effects in collective contexts",
+          "venue": "Research in Personnel and Human Resources Management, 24, 53-94",
+          "doi": "10.1016/s0742-7301(05)24002-1",
+          "url": "https://doi.org/10.1016/s0742-7301(05)24002-1",
+          "design": "narrative review (almost 30 studies)",
+          "directness": "direct",
+          "relevance": "Reviews whether fairness effects generalize to team contexts and teammate-directed reactions.",
+          "finding": "The review of almost 30 studies concludes that justice effects observed in individual contexts generalize to team contexts, that teammates' justice can affect members' reactions, and that team-level justice affects team-level outcomes, suggesting team contexts can magnify the importance of justice."
+        },
+        {
+          "authors": "Fehr, E., & Gächter, S.",
+          "year": 2000,
+          "title": "Cooperation and punishment in public goods experiments",
+          "venue": "American Economic Review, 90(4), 980-994",
+          "doi": "10.1257/aer.90.4.980",
+          "url": "https://doi.org/10.1257/aer.90.4.980",
+          "design": "laboratory public-goods experiments (112 subjects)",
+          "directness": "adjacent",
+          "relevance": "Demonstrates strong reciprocity: people sanction free riders at personal cost, which sustains group cooperation.",
+          "finding": "Free riders were heavily punished even when punishment was costly and brought no material benefit; the opportunity to punish caused a large increase in cooperation, and free riding caused strong negative emotions among cooperators."
+        },
+        {
+          "authors": "Huseman, R. C., Hatfield, J. D., & Miles, E. W.",
+          "year": 1987,
+          "title": "A new perspective on equity theory: The equity sensitivity construct",
+          "venue": "Academy of Management Review, 12(2), 222-234",
+          "doi": "10.2307/258531",
+          "url": "https://doi.org/10.2307/258531",
+          "design": "theoretical/conceptual paper",
+          "directness": "theoretical",
+          "relevance": "Introduces equity sensitivity: individual differences in preferred outcome/input ratios that shape reactions to fairness in organizations.",
+          "finding": "Proposes that reactions to equity/inequity are a function of individuals' preferences for different outcome/input ratios, rather than a uniform response to under- or over-reward."
+        },
+        {
+          "authors": "Graham, J., Haidt, J., & Nosek, B. A.",
+          "year": 2009,
+          "title": "Liberals and conservatives rely on different sets of moral foundations",
+          "venue": "Journal of Personality and Social Psychology, 96(5), 1029-1046",
+          "doi": "10.1037/a0015141",
+          "url": "https://doi.org/10.1037/a0015141",
+          "design": "four studies (surveys, judgment tasks, taboo trade-offs, text analysis)",
+          "directness": "adjacent",
+          "relevance": "Seminal measurement of the Fairness/reciprocity foundation within moral foundations theory; provides the construct behind fairness 'orientation'.",
+          "finding": "Liberals consistently endorsed Harm/care and Fairness/reciprocity more than the other three foundations, whereas conservatives endorsed the five foundations more equally (a non-work context)."
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "title": "Loyalty orientation",
+      "synthesis": "Loyalty-related evidence is consistent that group attachment fosters commitment and in-group favoritism, and that loyalty can trade off against fairness-driven voice such as whistleblowing. Findings on the loyalty moral foundation itself at work are limited, and in-group favoritism cuts both ways for collaboration (cohesion within, bias between groups).",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Waytz, A., Dungan, J., & Young, L.",
+          "year": 2013,
+          "title": "The whistleblower's dilemma and the fairness-loyalty tradeoff",
+          "venue": "Journal of Experimental Social Psychology, 49(6), 1027-1033",
+          "doi": "10.1016/j.jesp.2013.07.002",
+          "url": "https://doi.org/10.1016/j.jesp.2013.07.002",
+          "design": "five studies incl. individual-difference survey, priming experiments and an online-marketplace work task",
+          "directness": "direct",
+          "relevance": "Shows how valuing loyalty versus fairness affects willingness to report a peer's wrongdoing, including with real co-workers on an online work platform.",
+          "finding": "Individual differences in valuing fairness over loyalty predicted willingness to report unethical behavior, and experimentally manipulating fairness versus loyalty endorsement changed reporting, including whistleblowing in an online marketplace."
+        },
+        {
+          "authors": "Meyer, J. P., Stanley, D. J., Herscovitch, L., & Topolnytsky, L.",
+          "year": 2002,
+          "title": "Affective, continuance, and normative commitment to the organization: A meta-analysis of antecedents, correlates, and consequences",
+          "venue": "Journal of Vocational Behavior, 61(1), 20-52",
+          "doi": "10.1006/jvbe.2001.1842",
+          "url": "https://doi.org/10.1006/jvbe.2001.1842",
+          "design": "meta-analysis (155 samples, 50,146 employees)",
+          "directness": "adjacent",
+          "relevance": "Normative commitment (felt obligation to the organization) is the organizational analogue of group loyalty; the meta-analysis tracks its work correlates.",
+          "finding": "All three commitment forms related negatively to withdrawal cognition and turnover; affective commitment had the strongest favorable correlations with attendance, performance and OCB, and normative commitment was also associated with desirable outcomes, albeit less strongly."
+        },
+        {
+          "authors": "Egorov, M., Kalshoven, K., Pircher Verdorfer, A., & Peus, C.",
+          "year": 2020,
+          "title": "It's a match: Moralization and the effects of moral foundations congruence on ethical and unethical leadership perception",
+          "venue": "Journal of Business Ethics, 167(4), 707-723",
+          "doi": "10.1007/s10551-019-04178-9",
+          "url": "https://doi.org/10.1007/s10551-019-04178-9",
+          "design": "67 leader-follower dyads, polynomial regression",
+          "directness": "direct",
+          "relevance": "Measures the loyalty foundation in leaders and followers and tests the effect of their (mis)match on leadership perceptions.",
+          "finding": "Significant congruence effects were found for the fairness, loyalty and authority moral foundations (but not care or sanctity) on followers' perceptions of ethical and unethical leadership."
+        },
+        {
+          "authors": "Hennessy, J., & West, M. A.",
+          "year": 1999,
+          "title": "Intergroup behavior in organizations: A field test of social identity theory",
+          "venue": "Small Group Research, 30(3), 361-382",
+          "doi": "10.1177/104649649903000305",
+          "url": "https://doi.org/10.1177/104649649903000305",
+          "design": "field survey of 112 members of 17 work groups in a health care organization",
+          "directness": "direct",
+          "relevance": "Examines in-group favoritism between work groups in a team-based organization, a workplace expression of group loyalty.",
+          "finding": "Strong identification with the work group (rather than the organization) was related to high levels of in-group favoritism; in-group identification did not predict between-group discrimination in resource distribution, although such discrimination was demonstrated."
+        },
+        {
+          "authors": "Brewer, M. B.",
+          "year": 1979,
+          "title": "In-group bias in the minimal intergroup situation: A cognitive-motivational analysis",
+          "venue": "Psychological Bulletin, 86(2), 307-324",
+          "doi": "10.1037/0033-2909.86.2.307",
+          "url": "https://doi.org/10.1037/0033-2909.86.2.307",
+          "design": "literature review of experimental research",
+          "directness": "adjacent",
+          "relevance": "Classic account of how group membership produces in-group favoritism, underlying loyalty-driven partiality in teams and organizations.",
+          "finding": "Concludes that enhancement of in-group bias is more related to increased favoritism toward in-group members than to increased hostility toward out-group members."
+        },
+        {
+          "authors": "Hewstone, M., Rubin, M., & Willis, H.",
+          "year": 2002,
+          "title": "Intergroup bias",
+          "venue": "Annual Review of Psychology, 53, 575-604",
+          "doi": "10.1146/annurev.psych.53.100901.135109",
+          "url": "https://doi.org/10.1146/annurev.psych.53.100901.135109",
+          "design": "narrative review",
+          "directness": "adjacent",
+          "relevance": "Reviews how group allegiance shapes trust, cooperation and evaluation of in-group versus out-group members.",
+          "finding": "Reviews the literature on bias in favor of in-groups, noting that the bias uncovered predominantly takes the mild form of in-group favoritism rather than out-group derogation, and that bias is general but not universal."
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "title": "Authority orientation",
+      "synthesis": "Individual-level power-distance orientation tends to be associated with less upward voice and more silence, and with moderated reactions to leaders; deference to authority also shapes compliance with unethical requests, though authoritarianism's effects are context-dependent (it helped resist unethical requests in one accounting study). The authority moral foundation per se is rarely measured in workplace studies, so much of the evidence is on closely related constructs.",
+      "evidence_note": "Direct tests of the MFT authority/respect foundation at work are limited (one leader-follower congruence study); most evidence concerns power distance orientation, voice/silence and obedience, which are adjacent constructs.",
+      "studies": [
+        {
+          "authors": "Kirkman, B. L., Chen, G., Farh, J.-L., Chen, Z. X., & Lowe, K. B.",
+          "year": 2009,
+          "title": "Individual power distance orientation and follower reactions to transformational leaders: A cross-level, cross-cultural examination",
+          "venue": "Academy of Management Journal, 52(4), 744-764",
+          "doi": "10.5465/AMJ.2009.43669971",
+          "url": "https://doi.org/10.5465/AMJ.2009.43669971",
+          "design": "multilevel field study, 560 followers and 174 leaders in China and the US",
+          "directness": "direct",
+          "relevance": "Tests how followers' own orientation toward hierarchy shapes their reactions to leaders and their citizenship behaviour.",
+          "finding": "Follower power distance orientation and shared perceptions of transformational leadership were positively related to procedural justice perceptions; the leadership-justice relationship was more positive when power distance orientation was lower, and procedural justice linked these to OCB."
+        },
+        {
+          "authors": "Botero, I. C., & Van Dyne, L.",
+          "year": 2009,
+          "title": "Employee voice behavior: Interactive effects of LMX and power distance in the United States and Colombia",
+          "venue": "Management Communication Quarterly, 23(1), 84-104",
+          "doi": "10.1177/0893318909335415",
+          "url": "https://doi.org/10.1177/0893318909335415",
+          "design": "two field studies (US and Colombia)",
+          "directness": "direct",
+          "relevance": "Tests individual power distance orientation as a predictor of whether employees speak up to supervisors.",
+          "finding": "In the US study, LMX was positively and power distance negatively related to voice, and power distance mattered more when LMX was high; in Colombia both were related to voice but did not interact."
+        },
+        {
+          "authors": "Hsiung, H.-H., & Tsai, W.-C.",
+          "year": 2017,
+          "title": "The joint moderating effects of activated negative moods and group voice climate on the relationship between power distance orientation and employee voice behavior",
+          "venue": "Applied Psychology, 66(3), 487-514",
+          "doi": "10.1111/apps.12096",
+          "url": "https://doi.org/10.1111/apps.12096",
+          "design": "multilevel field study of 305 sales agents in 66 work groups in Taiwan",
+          "directness": "direct",
+          "relevance": "Links deference to hierarchy (power distance orientation) with promotive and prohibitive voice in work groups.",
+          "finding": "Power distance orientation had a negative relationship with promotive voice but no significant relationship with prohibitive voice; the negative promotive-voice relationship disappeared when both activated negative mood and group voice climate were high."
+        },
+        {
+          "authors": "Knoll, M., Götz, M., Adriasola, E., et al.",
+          "year": 2021,
+          "title": "International differences in employee silence motives: Scale validation, prevalence, and relationships with culture characteristics across 33 countries",
+          "venue": "Journal of Organizational Behavior, 42(5), 619-648",
+          "doi": "10.1002/job.2512",
+          "url": "https://doi.org/10.1002/job.2512",
+          "design": "validation and cross-national survey (33 countries, N = 8,222)",
+          "directness": "adjacent",
+          "relevance": "Relates societal-level power distance to employees' reasons for withholding concerns from those who could effect change.",
+          "finding": "Relationships were found between silence motives and power distance, institutional collectivism and uncertainty avoidance, but the authors conclude that relationships between silence and cultural dimensions are more complex than commonly assumed."
+        },
+        {
+          "authors": "Carsten, M. K., & Uhl-Bien, M.",
+          "year": 2012,
+          "title": "Ethical followership: An examination of followership beliefs and crimes of obedience",
+          "venue": "Journal of Leadership & Organizational Studies, 20(1), 49-61",
+          "doi": "10.1177/1548051812465890",
+          "url": "https://doi.org/10.1177/1548051812465890",
+          "design": "vignette study of 161 working adults",
+          "directness": "direct",
+          "relevance": "Examines how followers' beliefs about leadership relate to obeying versus challenging a leader's unethical request, a behavioural expression of deference to authority.",
+          "finding": "Individuals with weaker coproduction beliefs showed stronger intent to obey unethical requests, whereas stronger coproduction beliefs were associated with constructive resistance; the relationship was partially mediated by displacement of responsibility."
+        },
+        {
+          "authors": "Mowchan, M., Lowe, D. J., & Reckers, P. M. J.",
+          "year": 2015,
+          "title": "Antecedents to unethical corporate conduct: Characteristics of the complicit follower",
+          "venue": "Behavioral Research in Accounting, 27(2), 95-126",
+          "doi": "10.2308/bria-51186",
+          "url": "https://doi.org/10.2308/bria-51186",
+          "design": "two quasi-experiments in an accounting context",
+          "directness": "direct",
+          "relevance": "Tests authoritarianism (deference to authority) as a follower characteristic in complying with or resisting supervisors' requests for misconduct.",
+          "finding": "High impulsivity and low authoritarianism led to greater intention for unethical complicity and reduced ability to identify ethical dilemmas; high proactivity and high authoritarianism interactively led to the greatest intention to resist supervisors' requests."
+        },
+        {
+          "authors": "Egorov, M., Kalshoven, K., Pircher Verdorfer, A., & Peus, C.",
+          "year": 2020,
+          "title": "It's a match: Moralization and the effects of moral foundations congruence on ethical and unethical leadership perception",
+          "venue": "Journal of Business Ethics, 167(4), 707-723",
+          "doi": "10.1007/s10551-019-04178-9",
+          "url": "https://doi.org/10.1007/s10551-019-04178-9",
+          "design": "67 leader-follower dyads, polynomial regression",
+          "directness": "direct",
+          "relevance": "Measures the authority foundation in leaders and followers and tests (mis)match effects on leadership perceptions.",
+          "finding": "Significant congruence effects were found for the fairness, loyalty and authority foundations (but not care or sanctity) on perceptions of ethical and unethical leadership."
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "title": "Sanctity orientation",
+      "synthesis": "Direct evidence on the purity/sanctity foundation in workplaces is thin; the more developed adjacent evidence suggests that sacred values and strong moral convictions can reduce flexibility, cooperation and trade-off willingness in groups and negotiations, while workplace spirituality is generally associated with positive work attitudes. These adjacent literatures differ in construct and should be read cautiously.",
+      "evidence_note": "No study found that directly relates the individual sanctity/purity foundation to collaboration outcomes in teams; evidence is from sacred-values, moral-conviction and workplace-spirituality literatures. The workplace-spirituality meta-analysis is in a Korean-language journal and reports pooled associations only in the abstract.",
+      "studies": [
+        {
+          "authors": "Graham, J., Haidt, J., & Nosek, B. A.",
+          "year": 2009,
+          "title": "Liberals and conservatives rely on different sets of moral foundations",
+          "venue": "Journal of Personality and Social Psychology, 96(5), 1029-1046",
+          "doi": "10.1037/a0015141",
+          "url": "https://doi.org/10.1037/a0015141",
+          "design": "four studies",
+          "directness": "adjacent",
+          "relevance": "Seminal measurement of Purity/sanctity as a distinct moral foundation, including 'sacredness' reactions to taboo trade-offs.",
+          "finding": "Across four studies, liberals endorsed Harm/care and Fairness/reciprocity more than other foundations, whereas conservatives endorsed the five foundations (including Purity/sanctity) more equally; differences appeared in 'sacredness' reactions to taboo trade-offs (non-work context)."
+        },
+        {
+          "authors": "Tetlock, P. E., Kristel, O. V., Elson, S. B., Green, M. C., & Lerner, J. S.",
+          "year": 2000,
+          "title": "The psychology of the unthinkable: Taboo trade-offs, forbidden base rates, and heretical counterfactuals",
+          "venue": "Journal of Personality and Social Psychology, 78(5), 853-870",
+          "doi": "10.1037/0022-3514.78.5.853",
+          "url": "https://doi.org/10.1037/0022-3514.78.5.853",
+          "design": "five experiments",
+          "directness": "theoretical",
+          "relevance": "Seminal evidence on sacred values: how people respond when sacred values are monetized or compared, relevant to how 'sacred' organizational values constrain trade-offs.",
+          "finding": "People responded to taboo trade-offs that monetized sacred values with moral outrage and cleansing; results fit the sacred-value-protection model better than rival formulations."
+        },
+        {
+          "authors": "Skitka, L. J., Bauman, C. W., & Sargis, E. G.",
+          "year": 2005,
+          "title": "Moral conviction: Another contributor to attitude strength or something more?",
+          "venue": "Journal of Personality and Social Psychology, 88(6), 895-917",
+          "doi": "10.1037/0022-3514.88.6.895",
+          "url": "https://doi.org/10.1037/0022-3514.88.6.895",
+          "design": "four studies including group interaction and decision-making experiment",
+          "directness": "adjacent",
+          "relevance": "Shows how strongly moralized ('sacred-like') attitudes shape cooperation and conflict resolution in groups.",
+          "finding": "Stronger moral conviction led to lower levels of good will and cooperativeness in attitudinally heterogeneous groups and a greater inability to generate procedural solutions to resolve disagreements, as well as preferred social distance from dissimilar others."
+        },
+        {
+          "authors": "Tenbrunsel, A. E., Wade-Benzoni, K. A., Tost, L. P., Medvec, V. H., Thompson, L. L., & Bazerman, M. H.",
+          "year": 2009,
+          "title": "The reality and myth of sacred issues in negotiations",
+          "venue": "Negotiation and Conflict Management Research, 2(3), 263-284",
+          "doi": "10.1111/j.1750-4716.2009.00040.x",
+          "url": "https://doi.org/10.1111/j.1750-4716.2009.00040.x",
+          "design": "dyadic negotiation experiment",
+          "directness": "adjacent",
+          "relevance": "Tests how a focus on sacred issues affects negotiated outcomes between parties, a collaboration-relevant context.",
+          "finding": "A focus on sacred issues produced more impasses, lower joint outcomes and more negative perceptions of the opponent, but only when both parties perceived a strong alternative to agreement; with weak alternatives sacred issues had no effect."
+        },
+        {
+          "authors": "Milliman, J., Czaplewski, A. J., & Ferguson, J.",
+          "year": 2003,
+          "title": "Workplace spirituality and employee work attitudes: An exploratory empirical assessment",
+          "venue": "Journal of Organizational Change Management, 16(4), 426-447",
+          "doi": "10.1108/09534810310484172",
+          "url": "https://doi.org/10.1108/09534810310484172",
+          "design": "cross-sectional survey study",
+          "directness": "adjacent",
+          "relevance": "Relates spirituality at work (community, alignment with organizational values, meaningful work) to job attitudes.",
+          "finding": "Each of the three spirituality dimensions examined had a significant relationship with two or more of five job attitude variables, giving early empirical support for a positive association between spirituality at work and employee job outcomes."
+        },
+        {
+          "authors": "Kim, H.-K., & Jo, H.-i.",
+          "year": 2017,
+          "title": "A meta-analysis on the relationship between workplace spirituality and work related variables: Insights for workplace counseling",
+          "venue": "The Korean Journal of Counseling and Psychotherapy, 29(1), 1-31",
+          "doi": "10.23844/kjcp.2017.02.29.1.1",
+          "url": "https://doi.org/10.23844/kjcp.2017.02.29.1.1",
+          "design": "meta-analysis of 118 studies (2004-2015)",
+          "directness": "adjacent",
+          "relevance": "Aggregates evidence linking workplace spirituality (personal and organizational) to job-related outcomes.",
+          "finding": "Workplace spirituality and its sub-variables were positively related to positive job variables (e.g., job satisfaction, organizational commitment) and negatively related to negative job variables (e.g., turnover intention, burnout, job stress)."
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "title": "Justice sensitivity",
+      "synthesis": "Justice sensitivity (victim, observer, beneficiary, perpetrator) is a validated individual difference: victim sensitivity is associated with reluctance to cooperate under threat of exploitation and stronger reactions to unfair work demands, while observer/beneficiary/perpetrator sensitivities are associated with cooperation. Workplace-specific evidence is still limited to a few studies, several using student samples.",
+      "evidence_note": "Only one study here uses an employee sample (Schulte-Braucks et al.); other studies use student or representative general-population samples or are theoretical.",
+      "studies": [
+        {
+          "authors": "Schmitt, M., Baumert, A., Gollwitzer, M., & Maes, J.",
+          "year": 2010,
+          "title": "The Justice Sensitivity Inventory: Factorial validity, location in the personality facet space, demographic pattern, and normative data",
+          "venue": "Social Justice Research, 23(2-3), 211-238",
+          "doi": "10.1007/s11211-010-0115-2",
+          "url": "https://doi.org/10.1007/s11211-010-0115-2",
+          "design": "validation study (representative N = 2,510; convenience N = 327)",
+          "directness": "adjacent",
+          "relevance": "Validated four-perspective instrument used to measure justice sensitivity in subsequent work and organizational research.",
+          "finding": "Confirmatory factor analyses supported the factorial validity of victim, observer, beneficiary and perpetrator sensitivity scales, and justice sensitivity could not be reduced to combinations of personality facets; demographic effects were small."
+        },
+        {
+          "authors": "Schulte-Braucks, J., Baethge, A., Dormann, C., & Vahle-Hinz, T.",
+          "year": 2019,
+          "title": "Get even and feel good? Moderating effects of justice sensitivity and counterproductive work behavior on the relationship between illegitimate tasks and self-esteem",
+          "venue": "Journal of Occupational Health Psychology, 24(2), 241-255",
+          "doi": "10.1037/ocp0000112",
+          "url": "https://doi.org/10.1037/ocp0000112",
+          "design": "diary study of 241 employees over five workdays plus follow-up",
+          "directness": "direct",
+          "relevance": "Tests how trait justice sensitivity shapes employees' reactions to illegitimate (unreasonable/unnecessary) work tasks.",
+          "finding": "Unreasonable tasks decreased self-esteem and increased counterproductive work behavior the same day, especially among employees high in trait justice sensitivity; justice sensitivity also moderated some weekly effects."
+        },
+        {
+          "authors": "Haines, V. Y., Patient, D., & Guerrero, S.",
+          "year": 2024,
+          "title": "The fairness of human resource management practices: An assessment by the justice sensitive",
+          "venue": "Frontiers in Psychology, 15, 1355378",
+          "doi": "10.3389/fpsyg.2024.1355378",
+          "url": "https://doi.org/10.3389/fpsyg.2024.1355378",
+          "design": "two-wave survey of 283 university students in two countries",
+          "directness": "adjacent",
+          "relevance": "Links justice sensitivity to how fair HR practices (e.g., pay-for-performance) are perceived to be.",
+          "finding": "Justice sensitivity (Schmitt et al. 40-item inventory) was positively associated with subsequent assessments of the justice contents of HRM practices, and the self-oriented versus other-oriented distinction helped explain perceptions of these practices."
+        },
+        {
+          "authors": "Baumert, A., Maltese, S., Reis, D., MacLeod, C., Tan-Mansukhani, R., Galang, A. J. R., Salanga, M. G. C., & Schmitt, M.",
+          "year": 2020,
+          "title": "A cross-cultural study of justice sensitivity and its consequences for cooperation",
+          "venue": "Social Psychological and Personality Science, 11(7), 899-907",
+          "doi": "10.1177/1948550619896895",
+          "url": "https://doi.org/10.1177/1948550619896895",
+          "design": "cross-cultural comparison (Philippines, Germany, Australia; N = 677 students) with trust game",
+          "directness": "adjacent",
+          "relevance": "Tests how the four justice-sensitivity perspectives predict cooperative decisions in a social-dilemma game across cultures.",
+          "finding": "Measurement invariance was supported; across cultures, victim sensitivity predicted reluctance to cooperate under threat of exploitation, and observer, beneficiary and perpetrator sensitivities predicted cooperation under temptation."
+        },
+        {
+          "authors": "Baumert, A., Adra, A., Li, M., et al.",
+          "year": 2022,
+          "title": "Justice sensitivity in intergroup contexts: A theoretical framework",
+          "venue": "Social Justice Research, 35(1), 7-32",
+          "doi": "10.1007/s11211-021-00378-9",
+          "url": "https://doi.org/10.1007/s11211-021-00378-9",
+          "design": "theoretical framework with literature review",
+          "directness": "theoretical",
+          "relevance": "Summarises evidence on how self- versus other-oriented justice sensitivities relate to cooperation, prosocial behaviour and counterproductive work behavior.",
+          "finding": "The framework reviews evidence that victim sensitivity is negatively correlated with cooperation in economic games and, in a work context, associated with counterproductive work behaviours when tasks are perceived as illegitimate, while beneficiary and perpetrator sensitivity are associated with more equal sharing and greater contributions to a public good."
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "title": "Conception of justice",
+      "synthesis": "What people deem fair varies by rule (equity, equality, need, process rules) and by context: team settings appear to raise the importance of equality and consistency in vignette work, equality-based team pay can elicit more helping in outcome-interdependent teams, yet other experiments find a strong preference for performance-based pay. Evidence is largely experimental or vignette-based and sometimes contradictory, so conceptions of justice look context-sensitive rather than fixed.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Deutsch, M.",
+          "year": 1975,
+          "title": "Equity, equality, and need: What determines which value will be used as the basis of distributive justice?",
+          "venue": "Journal of Social Issues, 31(3), 137-149",
+          "doi": "10.1111/j.1540-4560.1975.tb01000.x",
+          "url": "https://doi.org/10.1111/j.1540-4560.1975.tb01000.x",
+          "design": "theoretical/conceptual paper",
+          "directness": "theoretical",
+          "relevance": "Seminal account of which distributive-justice principle groups adopt, foundational to research on team reward preferences.",
+          "finding": "Advances the thesis that equity is only one of many values that may underlie a system of justice, and proposes hypotheses about conditions leading a group to emphasize equity, equality or need."
+        },
+        {
+          "authors": "Colquitt, J. A., Conlon, D. E., Wesson, M. J., Porter, C. O. L. H., & Ng, K. Y.",
+          "year": 2001,
+          "title": "Justice at the millennium: A meta-analytic review of 25 years of organizational justice research",
+          "venue": "Journal of Applied Psychology, 86(3), 425-445",
+          "doi": "10.1037/0021-9010.86.3.425",
+          "url": "https://doi.org/10.1037/0021-9010.86.3.425",
+          "design": "meta-analysis of 183 justice studies",
+          "directness": "direct",
+          "relevance": "Distinguishes distributive, procedural, interpersonal and informational justice and their unique relations to work outcomes.",
+          "finding": "Justice dimensions are moderately to highly related but contribute incremental variance in fairness perceptions, with overall and unique relationships to job satisfaction, commitment, evaluation of authority, OCB, withdrawal and performance."
+        },
+        {
+          "authors": "Colquitt, J. A., & Jackson, C. L.",
+          "year": 2006,
+          "title": "Justice in teams: The context sensitivity of justice rules across individual and team contexts",
+          "venue": "Journal of Applied Social Psychology, 36(4), 868-899",
+          "doi": "10.1111/j.0021-9029.2006.00047.x",
+          "url": "https://doi.org/10.1111/j.0021-9029.2006.00047.x",
+          "design": "two vignette studies",
+          "directness": "direct",
+          "relevance": "Directly compares the importance people attach to equity, equality and need and to procedural rules in individual versus team contexts.",
+          "finding": "Team contexts enhanced the importance of equality, consistency and decision control; accuracy mattered more in small teams, while consistency and bias suppression mattered more in diverse teams."
+        },
+        {
+          "authors": "Bamberger, P. A., & Levi, R.",
+          "year": 2009,
+          "title": "Team-based reward allocation structures and the helping behaviors of outcome-interdependent team members",
+          "venue": "Journal of Managerial Psychology, 24(4), 300-327",
+          "doi": "10.1108/02683940910952705",
+          "url": "https://doi.org/10.1108/02683940910952705",
+          "design": "laboratory simulation, 180 undergraduates, 2 x 3 experiment",
+          "directness": "direct",
+          "relevance": "Tests how equity versus equality reward allocation rules affect teammates' helping behaviour.",
+          "finding": "Relative to equity-oriented group-based pay, equality-oriented pay structures were associated with significantly more help giving in general and more autonomous help; incentive intensity strengthened the effect on the amount of help."
+        },
+        {
+          "authors": "Hegtvedt, K. A.",
+          "year": 1987,
+          "title": "When rewards are scarce: Equal or equitable distributions?",
+          "venue": "Social Forces, 66(1), 183ff.",
+          "doi": "10.1093/sf/66.1.183",
+          "url": "https://doi.org/10.1093/sf/66.1.183",
+          "design": "laboratory experiment with three-person performance-differentiated groups",
+          "directness": "adjacent",
+          "relevance": "Shows that preferences for equality versus equity depend on reward scarcity and performance level in small groups.",
+          "finding": "Under reward scarcity, performance level was positively related to a preference for equality and negatively related to a preference for equity; the reverse, self-interested pattern emerged when rewards were sufficient."
+        },
+        {
+          "authors": "Fochmann, M., Sachs, F., & Weimann, J.",
+          "year": 2019,
+          "title": "Managing wages: Fairness norms of low- and high-performing team members",
+          "venue": "SSRN working paper (University of Cologne / University of Magdeburg)",
+          "doi": "10.2139/ssrn.3410205",
+          "url": "https://doi.org/10.2139/ssrn.3410205",
+          "design": "three-step laboratory experiment (476 subjects); working paper, not peer reviewed",
+          "directness": "direct",
+          "relevance": "Examines which fairness norm high- and low-performing team members choose for pay within a group.",
+          "finding": "Both high- and low-performing group members preferred the performance pay principle and support for equal pay was negligible; low performers used bargaining power to improve their position without deviating substantially from the performance principle."
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "title": "Moral consistency",
+      "synthesis": "Behavioral integrity (word-deed alignment) is meta-analytically linked to follower trust, commitment and citizenship, while moral disengagement, ethical fading and moral hypocrisy research shows how principles are readily relaxed under cost, incentives or self-serving framing. Together they suggest consistency is both highly valued in leaders and fragile in practice.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Simons, T.",
+          "year": 2002,
+          "title": "Behavioral integrity: The perceived alignment between managers' words and deeds as a research focus",
+          "venue": "Organization Science, 13(1), 18-35",
+          "doi": "10.1287/orsc.13.1.18.543",
+          "url": "https://doi.org/10.1287/orsc.13.1.18.543",
+          "design": "theoretical/conceptual model",
+          "directness": "theoretical",
+          "relevance": "Seminal definition of behavioral integrity and its proposed consequences for trust and organizational outcomes.",
+          "finding": "Defines behavioral integrity as the perceived pattern of alignment between a manager's words and deeds and argues that trust, psychological contract and credibility literatures suggest important consequences for it."
+        },
+        {
+          "authors": "Simons, T., Leroy, H., Collewaert, V., & Masschelein, S.",
+          "year": 2015,
+          "title": "How leader alignment of words and deeds affects followers: A meta-analysis of behavioral integrity research",
+          "venue": "Journal of Business Ethics, 132(4), 831-844",
+          "doi": "10.1007/s10551-014-2332-3",
+          "url": "https://doi.org/10.1007/s10551-014-2332-3",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Quantitatively links leaders' word-deed consistency to follower attitudes and behaviour.",
+          "finding": "Behavioral integrity had stronger effects on trust, in-role task performance and citizenship behavior than moral integrity, and stronger effects on commitment and OCB than psychological contract breach."
+        },
+        {
+          "authors": "Detert, J. R., Treviño, L. K., & Sweitzer, V. L.",
+          "year": 2008,
+          "title": "Moral disengagement in ethical decision making: A study of antecedents and outcomes",
+          "venue": "Journal of Applied Psychology, 93(2), 374-391",
+          "doi": "10.1037/0021-9010.93.2.374",
+          "url": "https://doi.org/10.1037/0021-9010.93.2.374",
+          "design": "three-wave survey of 307 undergraduates",
+          "directness": "adjacent",
+          "relevance": "Identifies individual differences that make it easier to set aside moral principles and links that to unethical decisions.",
+          "finding": "Empathy and moral identity were negatively, and trait cynicism and chance locus of control positively, related to moral disengagement; moral disengagement was positively related to unethical decision making and partially mediated the individual-difference effects."
+        },
+        {
+          "authors": "Moore, C., Detert, J. R., Klebe Treviño, L., Baker, V. L., & Mayer, D. M.",
+          "year": 2012,
+          "title": "Why employees do bad things: Moral disengagement and unethical organizational behavior",
+          "venue": "Personnel Psychology, 65(1), 1-48",
+          "doi": "10.1111/j.1744-6570.2011.01237.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2011.01237.x",
+          "design": "five studies (laboratory and field, including supervisor- and coworker-reported behavior)",
+          "directness": "direct",
+          "relevance": "Shows that propensity to morally disengage predicts unethical behavior at work, including as rated by supervisors and coworkers.",
+          "finding": "The propensity to morally disengage predicted self-reported unethical behavior, a decision to commit fraud, a self-serving workplace decision, and supervisor- and coworker-reported unethical work behaviors beyond other established antecedents."
+        },
+        {
+          "authors": "Batson, C. D., & Thompson, E. R.",
+          "year": 2001,
+          "title": "Why don't moral people act morally? Motivational considerations",
+          "venue": "Current Directions in Psychological Science, 10(2), 54-57",
+          "doi": "10.1111/1467-8721.00114",
+          "url": "https://doi.org/10.1111/1467-8721.00114",
+          "design": "research review/synthesis",
+          "directness": "theoretical",
+          "relevance": "Distinguishes moral integrity from moral hypocrisy and 'overpowered integrity' when principles become costly.",
+          "finding": "The authors report evidence of both moral hypocrisy (appearing moral while avoiding the cost) and overpowered integrity (initial moral intent abandoned when costs become clear), each of which can lead ostensibly moral people to act immorally."
+        },
+        {
+          "authors": "Tenbrunsel, A. E., & Messick, D. M.",
+          "year": 2004,
+          "title": "Ethical fading: The role of self-deception in unethical behavior",
+          "venue": "Social Justice Research, 17(2), 223-236",
+          "doi": "10.1023/B:SORE.0000027411.35832.53",
+          "url": "https://doi.org/10.1023/B:SORE.0000027411.35832.53",
+          "design": "theoretical/conceptual paper",
+          "directness": "theoretical",
+          "relevance": "Explains how ethical aspects of decisions fade from view in organizations so that principles are not applied.",
+          "finding": "Identifies four enablers of self-deception (language euphemisms, the slippery slope of decision-making, errors in perceptual causation, and self-representation constraints) and argues that ethics training and similar solutions that ignore them have limited effectiveness."
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "title": "Moral impartiality",
+      "synthesis": "Evidence on particularism and relational favoritism suggests that organizations perceived as particularistic show lower employee trust and commitment, and differential leader treatment (LMX differentiation) tends to hurt coworker relations and justice climate unless justice climate is high. The construct is mostly studied at culture, practice or leader-behavior level rather than as an individual belief about applying principles impartially.",
+      "evidence_note": "Few studies measure individual-level moral impartiality directly; the evidence relies on cross-cultural universalism-particularism research and LMX differentiation (partiality by leaders), which are adjacent constructs. An additional candidate (Chen et al., 2015, J. Business Ethics) was excluded because no abstract could be read.",
+      "studies": [
+        {
+          "authors": "Pearce, J. L., Branyiczki, I., & Bigley, G. A.",
+          "year": 2000,
+          "title": "Insufficient bureaucracy: Trust and commitment in particularistic organizations",
+          "venue": "Organization Science, 11(2), 148-162",
+          "doi": "10.1287/orsc.11.2.148.12508",
+          "url": "https://doi.org/10.1287/orsc.11.2.148.12508",
+          "design": "field samples of large manufacturing and service organizations in the US and Hungary",
+          "directness": "direct",
+          "relevance": "Tests how employees react to workplaces where evaluation and reward depend on who they are (particularism) rather than on impersonal performance judgments.",
+          "finding": "Employees in the US reported more universalistic personnel practices than those in Hungary, and this perception mediated the relationship between political system and employees' trust in one another, perceptions of coworker shirking, and organizational commitment."
+        },
+        {
+          "authors": "Smith, P. B., Dugan, S., & Trompenaars, F.",
+          "year": 1996,
+          "title": "National culture and the values of organizational employees: A dimensional analysis across 43 nations",
+          "venue": "Journal of Cross-Cultural Psychology, 27(2), 231-264",
+          "doi": "10.1177/0022022196272006",
+          "url": "https://doi.org/10.1177/0022022196272006",
+          "design": "survey of 8,841 managers and employees in 43 countries",
+          "directness": "direct",
+          "relevance": "Empirical basis for Trompenaars' universalism-particularism dimension among organizational employees.",
+          "finding": "Surveyed items on universalism-particularism, achievement-ascription and individualism-collectivism; multidimensional scaling of country means revealed three interpretable dimensions and continuing substantial differences in modal cultural values of organization employees."
+        },
+        {
+          "authors": "Chen, C. C., Gaspar, J. P., Friedman, R., et al.",
+          "year": 2012,
+          "title": "Taking the next step: A cross-national comparison of universalism-particularism",
+          "venue": "Academy of Management Proceedings, 2012(1), 17871",
+          "doi": "10.5465/ambpp.2012.17871abstract",
+          "url": "https://doi.org/10.5465/ambpp.2012.17871abstract",
+          "design": "cross-national managerial samples (Brazil, China, Germany, US) with scenario manipulations; conference proceedings",
+          "directness": "direct",
+          "relevance": "Measures particularistic orientation and relational favoritism in promotion decisions, including perceived procedural justice.",
+          "finding": "Particularistic orientation was stronger in Brazil and China than in Germany and the US, yet Brazilian and Chinese managers also perceived more negative consequences of relational favoritism and held a more critical attitude toward it."
+        },
+        {
+          "authors": "Im, H., & Chen, C.",
+          "year": 2020,
+          "title": "Cultural dimensions as correlates of favoritism and the mediating role of trust",
+          "venue": "Cross Cultural & Strategic Management, 27(3), 417-445",
+          "doi": "10.1108/ccsm-09-2019-0165",
+          "url": "https://doi.org/10.1108/ccsm-09-2019-0165",
+          "design": "country-level analysis across 97 cultures",
+          "directness": "adjacent",
+          "relevance": "Relates cultural values to favoritism and nepotism/cronyism in workplace and institutional decision-making.",
+          "finding": "Collectivism, familism, uncertainty avoidance and power distance were positive correlates of favoritism and nepotism/cronyism, while institutional collectivism, future orientation and trust were negative correlates; trust fully mediated the culture-favoritism relation."
+        },
+        {
+          "authors": "Erdogan, B., & Bauer, T. N.",
+          "year": 2010,
+          "title": "Differentiated leader-member exchanges: The buffering role of justice climate",
+          "venue": "Journal of Applied Psychology, 95(6), 1104-1120",
+          "doi": "10.1037/a0020578",
+          "url": "https://doi.org/10.1037/a0020578",
+          "design": "field survey of 276 employees in 25 retail stores in Turkey",
+          "directness": "adjacent",
+          "relevance": "Examines consequences of leaders applying different treatment to different followers (partiality), conditional on justice climate.",
+          "finding": "LMX differentiation was related to more negative work attitudes and coworker relations and higher withdrawal behaviors only when justice climate was low."
+        },
+        {
+          "authors": "Cobb, A. T., & Lau, R. S.",
+          "year": 2015,
+          "title": "Trouble at the next level: Effects of differential leader-member exchange on group-level processes and justice climate",
+          "venue": "Human Relations, 68(9), 1437-1459",
+          "doi": "10.1177/0018726714557873",
+          "url": "https://doi.org/10.1177/0018726714557873",
+          "design": "field study of 87 intact teams",
+          "directness": "adjacent",
+          "relevance": "Shows team-level effects of leaders treating members differently (in-group vs out-group) on coordination and fairness climate.",
+          "finding": "Group-level LMX differentiation had a sizable negative impact on co-worker communications, relationship conflict and team-member exchange, and decreased the strength of interactional, procedural and distributive justice climates."
+        }
+      ]
+    }
+  ]
+}

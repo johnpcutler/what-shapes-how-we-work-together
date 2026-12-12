@@ -1,0 +1,661 @@
+{
+  "group": "values",
+  "dimensions": [
+    {
+      "n": 7,
+      "title": "Personal values",
+      "synthesis": "Schwartz-type personal values reliably relate to cooperative versus self-interested behaviour: benevolence (and, in some studies, self-direction and achievement) tend to predict group-directed citizenship, contribution and team performance, whereas power/hedonism values predict less cooperation in social dilemmas. Evidence is mostly from student teams and lab games, effects are modest, and some findings are mixed (e.g., an unexpected negative individual-level link for 'sense of accomplishment'), so values should be treated as one probabilistic influence rather than a determinant.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Schwartz, S. H.",
+          "year": 1992,
+          "title": "Universals in the Content and Structure of Values: Theoretical Advances and Empirical Tests in 20 Countries",
+          "venue": "Advances in Experimental Social Psychology, 25, 1-65",
+          "doi": "10.1016/S0065-2601(08)60281-6",
+          "url": "https://doi.org/10.1016/S0065-2601(08)60281-6",
+          "design": "theory + multi-country empirical tests (book chapter)",
+          "directness": "theoretical",
+          "relevance": "Seminal source of the ten basic personal values and their circular structure of compatible/conflicting motivations (e.g., self-enhancement vs self-transcendence), the framework used in most values-and-teamwork research.",
+          "finding": "Identifies ten motivationally distinct value types that are recognised across cultures, shows with data from 20 countries that their meanings are reasonably equivalent across most groups, and finds two basic dimensions organising values into a structure with consistent conflicts and compatibilities."
+        },
+        {
+          "authors": "Arthaud-Day, M. L., Rode, J. C., & Turnley, W. H.",
+          "year": 2012,
+          "title": "Direct and contextual effects of individual values on organizational citizenship behavior in teams",
+          "venue": "Journal of Applied Psychology, 97(4), 792-807",
+          "doi": "10.1037/a0027352",
+          "url": "https://doi.org/10.1037/a0027352",
+          "design": "multilevel field study (582 students in 135 class project teams, peer-reported OCB)",
+          "directness": "direct",
+          "relevance": "Tests how individuals' Schwartz values predict helping and group-directed citizenship behaviour in teams, and whether the value mix of teammates changes those effects.",
+          "finding": "Benevolence predicted citizenship directed toward the group, achievement predicted citizenship toward individuals and the group, and self-direction predicted both; team mean power values weakened the link between individual power and individual-directed OCB, while team mean self-direction strengthened the self-direction effects."
+        },
+        {
+          "authors": "Sagiv, L., Sverdlik, N., & Schwarz, N.",
+          "year": 2011,
+          "title": "To compete or to cooperate? Values' impact on perception and action in social dilemma games",
+          "venue": "European Journal of Social Psychology, 41(1), 64-77",
+          "doi": "10.1002/ejsp.729",
+          "url": "https://doi.org/10.1002/ejsp.729",
+          "design": "two experiments (social-dilemma games)",
+          "directness": "adjacent",
+          "relevance": "Shows that personal values shape whether people frame and act on a situation as cooperative or competitive, a core mechanism behind collaboration behaviour (lab games, not workplaces).",
+          "finding": "Contributions in a charity game correlated positively with universalism and benevolence values and negatively with power, achievement and hedonism values; values (but not traits) predicted contribution, and the effect was stronger when values were made accessible."
+        },
+        {
+          "authors": "Woehr, D. J., Arciniega, L. M., & Poling, T. L.",
+          "year": 2012,
+          "title": "Exploring the Effects of Value Diversity on Team Effectiveness",
+          "venue": "Journal of Business and Psychology, 28(1), 107-121",
+          "doi": "10.1007/s10869-012-9267-4",
+          "url": "https://doi.org/10.1007/s10869-012-9267-4",
+          "design": "laboratory team study (306 participants randomly assigned to 60 interdependent teams)",
+          "directness": "direct",
+          "relevance": "Examines how similarity or diversity of teammates' basic human values affects team processes and performance.",
+          "finding": "Value diversity had no significant effect on task performance, but less diversity on several value dimensions was associated with better team process outcomes (more cohesion and efficacy, less conflict)."
+        },
+        {
+          "authors": "Glew, D. J.",
+          "year": 2009,
+          "title": "Personal Values and Performance in Teams: An Individual and Team-Level Analysis",
+          "venue": "Small Group Research, 40(6), 670-693",
+          "doi": "10.1177/1046496409346577",
+          "url": "https://doi.org/10.1177/1046496409346577",
+          "design": "two studies of 107 undergraduate and 54 MBA teams",
+          "directness": "direct",
+          "relevance": "Tests whether team-relevant personal values predict individual and team performance in real project teams, relative to prior performance.",
+          "finding": "At the individual level, valuing a sense of accomplishment had an unexpected negative relationship with peer-evaluated performance and prior performance was a stronger predictor than values; at the team level, the average importance of the value 'equality' was positively related to team performance."
+        },
+        {
+          "authors": "Parks-Leduc, L., et al.",
+          "year": 2024,
+          "title": "Team values and team performance: A two-study investigation",
+          "venue": "Applied Psychology, 73(4), 2263-2292",
+          "doi": "10.1111/apps.12553",
+          "url": "https://doi.org/10.1111/apps.12553",
+          "design": "two studies: scale development, then team composition study (48 teams reported in the abstract)",
+          "directness": "direct",
+          "relevance": "Recent test of whether the configuration of members' and leaders' personal values predicts team performance.",
+          "finding": "Team member benevolence values and achievement values were related to team performance, and the achievement values of the team leader had an effect above and beyond other members' values."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Work values",
+      "synthesis": "Work values (intrinsic, extrinsic, social, prestige) can be understood as expressions of basic values, and value congruence between person and organization is moderately to strongly related to attitudes (satisfaction, commitment, intent to quit) but only weakly to task performance. Claims of large generational differences in work values are not well supported by the most recent meta-analysis, though older time-lag evidence points to some shifts in leisure and extrinsic values.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Ros, M., Schwartz, S. H., & Surkiss, S.",
+          "year": 1999,
+          "title": "Basic Individual Values, Work Values, and the Meaning of Work",
+          "venue": "Applied Psychology, 48(1), 49-71",
+          "doi": "10.1080/026999499377664",
+          "url": "https://doi.org/10.1080/026999499377664",
+          "design": "theory plus two surveys (representative Israeli sample N=999; Spanish teachers and students)",
+          "directness": "direct",
+          "relevance": "Grounds work values (what people want from work and workplaces) in basic personal values and tests the structure of work values.",
+          "finding": "Argues work values are expressions of basic values and implies four types (intrinsic, extrinsic, social, prestige), which emerged in re-examined past research and in a representative Israeli sample; in Spain, teachers linked work to social stability and close relations, while students also linked it to personal interests, independence and excitement."
+        },
+        {
+          "authors": "Kristof-Brown, A. L., Zimmerman, R. D., & Johnson, E. C.",
+          "year": 2005,
+          "title": "Consequences of individuals' fit at work: A meta-analysis of person-job, person-organization, person-group, and person-supervisor fit",
+          "venue": "Personnel Psychology, 58(2), 281-342",
+          "doi": "10.1111/j.1744-6570.2005.00672.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2005.00672.x",
+          "design": "meta-analysis (172 studies, 836 effect sizes)",
+          "directness": "direct",
+          "relevance": "Quantifies how fit between a person's values/needs and the job, organization, group and supervisor relates to attitudes and performance.",
+          "finding": "Credibility intervals for nearly all fit-outcome relations excluded zero, indicating broad generalizability; for person-organization fit, measures using values only produced slightly weaker effects than measures spanning multiple content dimensions."
+        },
+        {
+          "authors": "Verquer, M. L., Beehr, T. A., & Wagner, S. H.",
+          "year": 2003,
+          "title": "A meta-analysis of relations between person-organization fit and work attitudes",
+          "venue": "Journal of Vocational Behavior, 63(3), 473-489",
+          "doi": "10.1016/S0001-8791(02)00036-2",
+          "url": "https://doi.org/10.1016/S0001-8791(02)00036-2",
+          "design": "meta-analysis (21 studies)",
+          "directness": "direct",
+          "relevance": "Shows how value congruence between person and organization relates to attitudes toward work.",
+          "finding": "Mean effect sizes ranged from -.18 (intent to turnover) to .28 (organizational commitment); subjective fit measures, correlational calculation of fit, and value congruence as the fit dimension increased effect sizes."
+        },
+        {
+          "authors": "Cable, D. M., & Edwards, J. R.",
+          "year": 2004,
+          "title": "Complementary and Supplementary Fit: A Theoretical and Empirical Integration",
+          "venue": "Journal of Applied Psychology, 89(5), 822-834",
+          "doi": "10.1037/0021-9010.89.5.822",
+          "url": "https://doi.org/10.1037/0021-9010.89.5.822",
+          "design": "field survey (963 adult employees)",
+          "directness": "direct",
+          "relevance": "Tests whether value congruence (supplementary fit) and need fulfilment (complementary fit), including what people want from work, each explain work outcomes.",
+          "finding": "An integrative model dominated alternatives: both traditions (psychological need fulfilment and value congruence) simultaneously predicted outcomes, in different ways."
+        },
+        {
+          "authors": "Twenge, J. M., Campbell, S. M., Hoffman, B. J., & Lance, C. E.",
+          "year": 2010,
+          "title": "Generational Differences in Work Values: Leisure and Extrinsic Values Increasing, Social and Intrinsic Values Decreasing",
+          "venue": "Journal of Management, 36(5), 1117-1142",
+          "doi": "10.1177/0149206309352246",
+          "url": "https://doi.org/10.1177/0149206309352246",
+          "design": "time-lag study of a nationally representative sample of U.S. high school seniors in 1976, 1991 and 2006 (N = 16,507)",
+          "directness": "direct",
+          "relevance": "Examines whether intrinsic, extrinsic, social and leisure work values differ by generation, separating generation from age.",
+          "finding": "Leisure values rose across generations (d = .57 Boomers vs GenMe) and work centrality declined; extrinsic values peaked with GenX but were higher in GenMe than Boomers (d = .26); social and intrinsic values were rated lower by GenMe than Boomers, and altruistic values were not higher."
+        },
+        {
+          "authors": "Ravid, D. M., Costanza, D. P., et al.",
+          "year": 2024,
+          "title": "Generational differences at work? A meta-analysis and qualitative investigation",
+          "venue": "Journal of Organizational Behavior, 46(1), 43-65",
+          "doi": "10.1002/job.2827",
+          "url": "https://doi.org/10.1002/job.2827",
+          "design": "meta-analysis plus qualitative investigation",
+          "directness": "direct",
+          "relevance": "Tests whether generational cohorts differ in intrinsic, extrinsic, social and prestige work values, a common assumption in discussions of workplace expectations.",
+          "finding": "No statistically significant generational differences were observed in intrinsic/cognitive, prestige or social/altruistic work values; small differences appeared for extrinsic/instrumental values (e.g., Gen X vs Baby Boomers) that shrank when one flagged outlier study was excluded, with the authors concluding there was little evidence that generations differ in work values."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Social trust / cynicism",
+      "synthesis": "Dispositional trust and trust in teammates relate positively to cooperation and team performance, with the trust-performance link stronger when members are interdependent and differentiated, and social cynicism relates negatively to job satisfaction and conditions how employees react to organizational practices. Most evidence is correlational, trust propensity effects are smaller and more situational than trust in specific others, and the social-cynicism evidence is concentrated in a few labs and Chinese samples.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "De Jong, B. A., Dirks, K. T., & Gillespie, N.",
+          "year": 2016,
+          "title": "Trust and team performance: A meta-analysis of main effects, moderators, and covariates",
+          "venue": "Journal of Applied Psychology, 101(8), 1134-1150",
+          "doi": "10.1037/apl0000110",
+          "url": "https://doi.org/10.1037/apl0000110",
+          "design": "meta-analysis (112 independent studies, N = 7,763 teams)",
+          "directness": "direct",
+          "relevance": "Evaluates whether trust among team members is associated with team performance and when it matters most.",
+          "finding": "Intrateam trust was positively related to team performance (rho = .30), holding after controlling for trust in the leader and past performance, and the relationship depended on task interdependence, authority differentiation and skill differentiation."
+        },
+        {
+          "authors": "Colquitt, J. A., Scott, B. A., & LePine, J. A.",
+          "year": 2007,
+          "title": "Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance",
+          "venue": "Journal of Applied Psychology, 92(4), 909-927",
+          "doi": "10.1037/0021-9010.92.4.909",
+          "url": "https://doi.org/10.1037/0021-9010.92.4.909",
+          "design": "meta-analysis (132 independent samples)",
+          "directness": "direct",
+          "relevance": "Separates dispositional trust propensity (a general willingness to rely on others) from trust in a specific person and tests their links to risk taking and job performance, including citizenship and counterproductive behaviour.",
+          "finding": "Meta-analytic structural equation modelling supported partial mediation: trustworthiness and trust propensity explained incremental variance in behavioural outcomes beyond trust, and results generalised across trust measures and referents (leaders, coworkers)."
+        },
+        {
+          "authors": "Costa, A. C., & Anderson, N.",
+          "year": 2011,
+          "title": "Measuring trust in teams: Development and validation of a multifaceted measure of formative and reflective indicators of team trust",
+          "venue": "European Journal of Work and Organizational Psychology, 20(1), 119-154",
+          "doi": "10.1080/13594320903272083",
+          "url": "https://doi.org/10.1080/13594320903272083",
+          "design": "scale development and validation (98 hospital professionals; 112 teams / 395 individuals)",
+          "directness": "direct",
+          "relevance": "Treats propensity to trust and perceived trustworthiness as formative components of team trust that lead to cooperation and monitoring behaviours between members.",
+          "finding": "Developed a 21-item, four-factor measure with acceptable reliability and validity in which propensity to trust and perceived trustworthiness are formative indicators and cooperation and monitoring are reflective indicators of team trust."
+        },
+        {
+          "authors": "Costa, A. C., Fulmer, C. A., & Anderson, N. R.",
+          "year": 2017,
+          "title": "Trust in work teams: An integrative review, multilevel model, and future directions",
+          "venue": "Journal of Organizational Behavior, 39(2), 169-184 (online 2017; issue 2018)",
+          "doi": "10.1002/job.2213",
+          "url": "https://doi.org/10.1002/job.2213",
+          "design": "integrative review",
+          "directness": "theoretical",
+          "relevance": "Synthesises how individual trust propensity, team-level trust and interpersonal trust shape performance and other outcomes in work teams.",
+          "finding": "Concludes that trust in teams resides at multiple levels of analysis simultaneously, is subject to cross-level factors in organizations, and affects performance and other outcomes at both individual and team levels."
+        },
+        {
+          "authors": "Balliet, D., & Van Lange, P. A. M.",
+          "year": 2013,
+          "title": "Trust, conflict, and cooperation: A meta-analysis",
+          "venue": "Psychological Bulletin, 139(5), 1090-1112",
+          "doi": "10.1037/a0030939",
+          "url": "https://doi.org/10.1037/a0030939",
+          "design": "meta-analysis (212 effect sizes; mostly social-dilemma experiments)",
+          "directness": "adjacent",
+          "relevance": "Tests how both dispositional trust in others and state expectations of partners relate to cooperation when self-interest and collective interest conflict; evidence is from social dilemmas rather than workplaces.",
+          "finding": "The positive relation between trust and cooperation was stronger when conflict between self-interest and collective interest was larger, was stronger in individual than intergroup interactions, and did not differ between one-shot and repeated interactions."
+        },
+        {
+          "authors": "Leung, K., Ip, O. K. M., & Leung, K.",
+          "year": 2010,
+          "title": "Social Cynicism and Job Satisfaction: A Longitudinal Analysis",
+          "venue": "Applied Psychology, 59(2), 318-338",
+          "doi": "10.1111/j.1464-0597.2009.00392.x",
+          "url": "https://doi.org/10.1111/j.1464-0597.2009.00392.x",
+          "design": "three-wave longitudinal survey in Shanghai plus preliminary Hong Kong study",
+          "directness": "direct",
+          "relevance": "Tests whether a generalised negative view of people and institutions (social cynicism, a social axiom) predicts later work attitudes.",
+          "finding": "Social cynicism correlated negatively with concurrent job satisfaction and predicted job satisfaction measured later; the negative relationship was significant only when perceived well-being was low."
+        },
+        {
+          "authors": "Deng, H., Guan, Y., Bond, M. H., et al.",
+          "year": 2011,
+          "title": "The Interplay Between Social Cynicism Beliefs and Person-Organization Fit on Work-Related Attitudes Among Chinese Employees",
+          "venue": "Journal of Applied Social Psychology, 41(1), 160-178",
+          "doi": "10.1111/j.1559-1816.2010.00707.x",
+          "url": "https://doi.org/10.1111/j.1559-1816.2010.00707.x",
+          "design": "survey of Chinese employees",
+          "directness": "direct",
+          "relevance": "Examines whether employees' cynical worldview changes how person-organization fit translates into job satisfaction.",
+          "finding": "The authors surveyed Chinese employees to examine the interaction between their social beliefs (social cynicism) and person-organization fit on job satisfaction, arguing that worldview may moderate the effect of fit beyond personality and other fit-related moderators."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Social complexity",
+      "synthesis": "The social-axiom of social complexity (situational, multi-path views of behaviour) has been linked to compromise, collaboration and problem-solving in conflict and coping, and related constructs (attributional complexity, tolerance of ambiguity, integrative/cognitive complexity) show contingent benefits for leadership, team adaptation and firm-level outcomes. Direct tests of the social-complexity axiom in workplaces and teams are sparse, so much of the support is adjacent, and complexity is not uniformly beneficial (it depends on context, e.g., dynamic vs stable industries).",
+      "evidence_note": "Direct evidence on the 'social complexity' axiom in work and team settings is thin (the Bond et al. 2004 study uses conflict-resolution and coping measures, not teams); several entries are adjacent constructs (attributional complexity, tolerance of ambiguity, integrative/cognitive complexity) and are labelled accordingly.",
+      "studies": [
+        {
+          "authors": "Leung, K., Bond, M. H., de Carrasquel, S. R., et al.",
+          "year": 2002,
+          "title": "Social Axioms: The Search for Universal Dimensions of General Beliefs About How the World Functions",
+          "venue": "Journal of Cross-Cultural Psychology, 33(3), 286-302",
+          "doi": "10.1177/0022022102033003005",
+          "url": "https://doi.org/10.1177/0022022102033003005",
+          "design": "two cross-cultural factor-analytic studies (five cultures; replication in Japan, US, Germany)",
+          "directness": "theoretical",
+          "relevance": "Original source defining 'social complexity' as the belief that there are multiple ways of achieving an outcome and that behaviour varies across situations.",
+          "finding": "Factor analyses revealed a pancultural five-factor structure of beliefs: cynicism, social complexity, reward for application, spirituality and fate control, with the structure (except possibly fate control) replicated in students from Japan, the United States and Germany."
+        },
+        {
+          "authors": "Bond, M. H., Leung, K., Au, A., Tong, K.-K., et al.",
+          "year": 2004,
+          "title": "Combining social axioms with values in predicting social behaviours",
+          "venue": "European Journal of Personality, 18(3), 177-191",
+          "doi": "10.1002/per.509",
+          "url": "https://doi.org/10.1002/per.509",
+          "design": "survey study with hierarchical regression, controlling for Schwartz values",
+          "directness": "direct",
+          "relevance": "Links social complexity (and other axioms) to conflict-resolution style and coping, which are core collaboration behaviours.",
+          "finding": "Social axioms added moderate predictive power over values; social complexity was related to compromise and to collaboration in conflict resolution and to problem-solving as a coping strategy."
+        },
+        {
+          "authors": "Fletcher, G. J. O., Danilovics, P., Fernandez, G., Peterson, D., & Reeder, G. D.",
+          "year": 1986,
+          "title": "Attributional complexity: An individual differences measure",
+          "venue": "Journal of Personality and Social Psychology, 51(4), 875-884",
+          "doi": "10.1037/0022-3514.51.4.875",
+          "url": "https://doi.org/10.1037/0022-3514.51.4.875",
+          "design": "five-study scale development and validation",
+          "directness": "adjacent",
+          "relevance": "Validated measure of how complex people's causal explanations of human behaviour are (e.g., more situational and interactive causes), closely related to believing behaviour is situational.",
+          "finding": "The Attributional Complexity Scale had adequate reliability, was unrelated to social desirability, academic ability or locus of control but positively related to need for cognition, and attributionally complex participants spontaneously produced more causes for personality dispositions and chose more complex causal attributions."
+        },
+        {
+          "authors": "O'Connor, Jimmieson, Bergin, & Wiewiora",
+          "year": 2021,
+          "title": "Leader Tolerance of Ambiguity: Implications for Follower Performance Outcomes in High and Low Ambiguous Work Situations",
+          "venue": "The Journal of Applied Behavioral Science, 58(1), 65-96",
+          "doi": "10.1177/00218863211053676",
+          "url": "https://doi.org/10.1177/00218863211053676",
+          "design": "two survey studies (employees n = 423; managerial employees n = 326)",
+          "directness": "adjacent",
+          "relevance": "Tolerance of ambiguity is related to comfort with multiple legitimate approaches and uncertain situations; this study shows how a leader's level affects followers at work.",
+          "finding": "Leader tolerance of ambiguity was associated with follower learning goal orientation and job performance, most pronounced when followers perceived low role ambiguity, and with situational coping when ambiguity was a challenge rather than a hindrance."
+        },
+        {
+          "authors": "Wong, E. M., Ormiston, M. E., & Tetlock, P. E.",
+          "year": 2011,
+          "title": "The Effects of Top Management Team Integrative Complexity and Decentralized Decision Making on Corporate Social Performance",
+          "venue": "Academy of Management Journal, 54(6), 1207-1228",
+          "doi": "10.5465/amj.2008.0762",
+          "url": "https://doi.org/10.5465/amj.2008.0762",
+          "design": "Q-sort study of 61 Fortune 500 firms",
+          "directness": "adjacent",
+          "relevance": "Integrative complexity (differentiating and integrating multiple perspectives) in a management team, and its interaction with decentralised decision making.",
+          "finding": "Both TMT integrative complexity and decentralisation were associated with higher corporate social performance, and decentralisation moderated the relationship so that it was stronger under centralisation."
+        },
+        {
+          "authors": "Malhotra, S., & Harrison, J. S.",
+          "year": 2022,
+          "title": "A blessing and a curse: How chief executive officer cognitive complexity influences firm performance under varying industry conditions",
+          "venue": "Strategic Management Journal, 43(13), 2809-2828",
+          "doi": "10.1002/smj.3415",
+          "url": "https://doi.org/10.1002/smj.3415",
+          "design": "archival study of S&P 1500 CEOs",
+          "directness": "adjacent",
+          "relevance": "Shows the contingent value of seeing situations through many differentiated perspectives, a boundary condition for assuming complexity is always beneficial.",
+          "finding": "CEO cognitive complexity benefited firm performance in more complex, stable and munificent industry conditions but hurt performance in simpler, more dynamic and more constrained conditions."
+        },
+        {
+          "authors": "Wilms, Winnen, & Lanwehr",
+          "year": 2019,
+          "title": "Top Managers' cognition facilitates organisational ambidexterity: The mediating role of cognitive processes",
+          "venue": "European Management Journal, 37(5), 589-600",
+          "doi": "10.1016/j.emj.2019.03.006",
+          "url": "https://doi.org/10.1016/j.emj.2019.03.006",
+          "design": "cross-sectional survey of 101 top managers (PLS-SEM)",
+          "directness": "adjacent",
+          "relevance": "Cognitive differentiation and integration (integrative complexity) as the mechanism by which holding multiple legitimate perspectives translates into organisational outcomes.",
+          "finding": "Top managers' paradoxical frames encouraged cognitive differentiation and integration, which mediated the relationship between paradoxical frames and organisational ambidexterity; paradoxical frames alone were not significantly related to ambidexterity."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "title": "Reward for application",
+      "synthesis": "Beliefs that effort, knowledge and persistence pay off (reward for application, just-world beliefs, work ethic) are associated with more positive work attitudes such as satisfaction, commitment and trust, partly through perceived fairness, while growth (malleable-ability) beliefs among managers and organizations are linked to more coaching, collaboration and trust. Evidence is mostly self-report and correlational and spans several related-but-distinct constructs; reward-for-application effects can also be conditional (e.g., employees high on it responded differently to CSR).",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Leung, K., Bond, M. H., de Carrasquel, S. R., et al.",
+          "year": 2002,
+          "title": "Social Axioms: The Search for Universal Dimensions of General Beliefs About How the World Functions",
+          "venue": "Journal of Cross-Cultural Psychology, 33(3), 286-302",
+          "doi": "10.1177/0022022102033003005",
+          "url": "https://doi.org/10.1177/0022022102033003005",
+          "design": "two cross-cultural factor-analytic studies",
+          "directness": "theoretical",
+          "relevance": "Defines reward for application as the general belief that effort, knowledge and careful planning lead to positive results, and positions it relative to the Protestant work ethic and just-world belief.",
+          "finding": "A pancultural five-factor structure of social beliefs was found, with a dimension labelled reward for application whose items represent a general belief that effort, knowledge and careful planning lead to positive results."
+        },
+        {
+          "authors": "Bond, M. H., Leung, K., Au, A., Tong, K.-K., et al.",
+          "year": 2004,
+          "title": "Combining social axioms with values in predicting social behaviours",
+          "venue": "European Journal of Personality, 18(3), 177-191",
+          "doi": "10.1002/per.509",
+          "url": "https://doi.org/10.1002/per.509",
+          "design": "survey study with hierarchical regression, controlling for Schwartz values",
+          "directness": "direct",
+          "relevance": "Tests whether reward-for-application beliefs predict vocational preferences and conflict-handling style beyond personal values.",
+          "finding": "Reward for application was related to a preference for conventional jobs and to accommodation in conflict resolution."
+        },
+        {
+          "authors": "West, B. J., Hillenbrand, C., & Money, K. G.",
+          "year": 2014,
+          "title": "Building Employee Relationships Through Corporate Social Responsibility",
+          "venue": "Group & Organization Management, 40(3), 295-322 (online 2014; issue 2015)",
+          "doi": "10.1177/1059601114560062",
+          "url": "https://doi.org/10.1177/1059601114560062",
+          "design": "survey of 130 retail employees",
+          "directness": "direct",
+          "relevance": "Tests how employees' reward-for-application beliefs change how work experiences and organisational practices affect their attitudes and distrust of the firm.",
+          "finding": "Employees with strong reward for application were less positively affected by CSR, whereas their experiences of other work-related factors were more likely to reduce distrust; social cynicism had its own moderating effects."
+        },
+        {
+          "authors": "Heslin, P. A., VandeWalle, D., & Latham, G. P.",
+          "year": 2006,
+          "title": "Keen to help? Managers' implicit person theories and their subsequent employee coaching",
+          "venue": "Personnel Psychology, 59(4), 871-902",
+          "doi": "10.1111/j.1744-6570.2006.00057.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2006.00057.x",
+          "design": "two field studies (one longitudinal) and one experiment",
+          "directness": "direct",
+          "relevance": "Shows that managers' beliefs about whether ability can be developed (growth vs fixed mindset) affect how much they invest in helping others improve.",
+          "finding": "Managers' implicit person theories predicted employee-rated coaching in a longitudinal field study (replicated in a second), and inducing incremental theories increased entity-theorist managers' willingness to coach a poorly performing employee."
+        },
+        {
+          "authors": "Murphy, M. C., & Dweck, C. S.",
+          "year": 2009,
+          "title": "A Culture of Genius: How an Organization's Lay Theory Shapes People's Cognition, Affect, and Behavior",
+          "venue": "Personality and Social Psychology Bulletin, 36(3), 283-296 (online 2009; issue 2010)",
+          "doi": "10.1177/0146167209347380",
+          "url": "https://doi.org/10.1177/0146167209347380",
+          "design": "five experimental studies",
+          "directness": "adjacent",
+          "relevance": "Examines how an organisation's fixed vs malleable view of ability changes what people think is valued and how they present themselves and hire.",
+          "finding": "People shifted self-presentation toward 'smarts' for entity (fixed) organisations and 'motivation' for incremental organisations, with downstream effects on self-concepts and hiring decisions."
+        },
+        {
+          "authors": "Canning, E. A., Murphy, M. C., Emerson, K. T. U., Chatman, J. A., Dweck, C. S., & Kray, L. J.",
+          "year": 2019,
+          "title": "Cultures of Genius at Work: Organizational Mindsets Predict Cultural Norms, Trust, and Commitment",
+          "venue": "Personality and Social Psychology Bulletin, 46(4), 626-642 (online 2019; issue 2020)",
+          "doi": "10.1177/0146167219872473",
+          "url": "https://doi.org/10.1177/0146167219872473",
+          "design": "three studies (archival coding of Fortune 500 mission statements with Glassdoor data; experiment; survey of 500+ employees)",
+          "directness": "direct",
+          "relevance": "Links organisational beliefs about whether talent is developed through effort or fixed to perceived collaboration, trust and commitment.",
+          "finding": "Employees who perceived their organisation to endorse a fixed (vs growth) mindset reported less collaboration, innovation and integrity in their company's culture and less organisational trust and commitment."
+        },
+        {
+          "authors": "Miller, M. J., Woehr, D. J., & Hudspeth, N.",
+          "year": 2002,
+          "title": "The Meaning and Measurement of Work Ethic: Construction and Initial Validation of a Multidimensional Inventory",
+          "venue": "Journal of Vocational Behavior, 60(3), 451-489",
+          "doi": "10.1006/jvbe.2001.1838",
+          "url": "https://doi.org/10.1006/jvbe.2001.1838",
+          "design": "six-study measure development and validation (student and working samples)",
+          "directness": "direct",
+          "relevance": "Validated multidimensional measure of work-ethic beliefs (belief in the value of hard work), including relations to organisational attitudes.",
+          "finding": "Introduces the 65-item Multidimensional Work Ethic Profile measuring seven distinct facets, and examines its relations to cognitive ability, personality, needs, and organisationally relevant attitudes such as job satisfaction and organisational commitment."
+        },
+        {
+          "authors": "Otto, K., Glaser, D., & Dalbert, C.",
+          "year": 2009,
+          "title": "Mental Health, Occupational Trust, and Quality of Working Life: Does Belief in a Just World Matter?",
+          "venue": "Journal of Applied Social Psychology, 39(6), 1288-1315",
+          "doi": "10.1111/j.1559-1816.2009.00482.x",
+          "url": "https://doi.org/10.1111/j.1559-1816.2009.00482.x",
+          "design": "three studies with employed and unemployed individuals (total N = 593)",
+          "directness": "adjacent",
+          "relevance": "Just-world belief (people get what they deserve) is a close relative of the belief that effort pays off; this study links it to work attitudes and occupational confidence.",
+          "finding": "Belief in a just world was positively related to mental health and occupational trust in all groups and to subjective quality of working life in employed individuals, including after controlling for objective success and personality traits."
+        },
+        {
+          "authors": "Johnston, C. S., Krings, F., Maggiori, C., Meier, L. L., et al.",
+          "year": 2016,
+          "title": "Believing in a personal just world helps maintain well-being at work by coloring organizational justice perceptions",
+          "venue": "European Journal of Work and Organizational Psychology, 25(6), 945-959",
+          "doi": "10.1080/1359432x.2016.1192132",
+          "url": "https://doi.org/10.1080/1359432x.2016.1192132",
+          "design": "two-wave survey of a large random sample of working adults in Switzerland",
+          "directness": "adjacent",
+          "relevance": "Shows that beliefs about justice and deservingness colour perceptions of workplace fairness, which in turn shape satisfaction.",
+          "finding": "Personal belief in a just world at time 1 increased perceptions of overall organisational justice, which increased job satisfaction a year later; the effect was found for personal but not general just-world belief."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "title": "Beliefs about control",
+      "synthesis": "Internal locus of control and perceived control at work are consistently associated with favourable work outcomes (satisfaction, motivation, commitment, lower strain), and work-control beliefs appear to relate to well-being similarly across many cultures. Direct evidence tying control beliefs to collaboration, voice or team outcomes is thinner; most studies concern individual attitudes and well-being, and the learned-helplessness literature cited here is non-work and non-human.",
+      "evidence_note": "Strong evidence for control beliefs and individual work attitudes/well-being, but limited direct evidence for team collaboration or voice behaviours in the papers verified here; entries on those links are theoretical or adjacent.",
+      "studies": [
+        {
+          "authors": "Spector, P. E.",
+          "year": 1982,
+          "title": "Behavior in organizations as a function of employee's locus of control",
+          "venue": "Psychological Bulletin, 91(3), 482-497",
+          "doi": "10.1037/0033-2909.91.3.482",
+          "url": "https://doi.org/10.1037/0033-2909.91.3.482",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Seminal organisational treatment of how locus of control shapes behaviour at work, including responses to authority and supervisory style.",
+          "finding": "Suggests locus of control is related to motivation, effort, performance, satisfaction, perception of the job, compliance with authority and supervisory style, and may moderate the relation between incentives and motivation and between satisfaction and turnover."
+        },
+        {
+          "authors": "Spector, P. E.",
+          "year": 1986,
+          "title": "Perceived control by employees: A meta-analysis of studies concerning autonomy and participation at work",
+          "venue": "Human Relations, 39(11), 1005-1016",
+          "doi": "10.1177/001872678603901104",
+          "url": "https://doi.org/10.1177/001872678603901104",
+          "design": "meta-analysis of studies on autonomy and participative decision making against 19 outcomes",
+          "directness": "direct",
+          "relevance": "Connects employees' perceived control over their work, including participation in decisions, with attitudes, motivation and behaviour.",
+          "finding": "High perceived control was associated with higher job satisfaction, commitment, involvement, performance and motivation and with lower physical symptoms, emotional distress, role stress, absenteeism, intent to turnover and turnover."
+        },
+        {
+          "authors": "Ng, T. W. H., Sorensen, K. L., & Eby, L. T.",
+          "year": 2006,
+          "title": "Locus of control at work: a meta-analysis",
+          "venue": "Journal of Organizational Behavior, 27(8), 1057-1087",
+          "doi": "10.1002/job.416",
+          "url": "https://doi.org/10.1002/job.416",
+          "design": "meta-analysis across well-being, motivation and behavioural-orientation outcomes",
+          "directness": "direct",
+          "relevance": "Comprehensive test of how internal versus external control beliefs relate to a wide range of work outcomes.",
+          "finding": "Internal locus of control was positively associated with favourable work outcomes, such as positive task and social experiences and greater job motivation."
+        },
+        {
+          "authors": "Judge, T. A., & Bono, J. E.",
+          "year": 2001,
+          "title": "Relationship of core self-evaluations traits - self-esteem, generalized self-efficacy, locus of control, and emotional stability - with job satisfaction and job performance: A meta-analysis",
+          "venue": "Journal of Applied Psychology, 86(1), 80-92",
+          "doi": "10.1037/0021-9010.86.1.80",
+          "url": "https://doi.org/10.1037/0021-9010.86.1.80",
+          "design": "meta-analysis (274 correlations)",
+          "directness": "direct",
+          "relevance": "Provides effect sizes for locus of control, alongside self-efficacy and related traits, with job satisfaction and performance.",
+          "finding": "Estimated true-score correlations for internal locus of control were .32 with job satisfaction and .22 with job performance, and the authors describe these traits as among the best dispositional predictors of satisfaction and performance."
+        },
+        {
+          "authors": "Spector, P. E., Cooper, C. L., Sanchez, J. I., O'Driscoll, M., et al.",
+          "year": 2002,
+          "title": "Locus of control and well-being at work: How generalizable are Western findings?",
+          "venue": "Academy of Management Journal, 45(2), 453-466",
+          "doi": "10.2307/3069359",
+          "url": "https://doi.org/10.2307/3069359",
+          "design": "cross-national survey of managers in 24 geopolitical entities",
+          "directness": "direct",
+          "relevance": "Tests whether beliefs about control at work relate to well-being similarly across cultures, including individualist and collectivist contexts.",
+          "finding": "Work locus of control related to well-being at work similarly in almost all sampled areas, and the individualism/collectivism level of each sample did not moderate the correlations, supporting a universal salutary effect of control beliefs."
+        },
+        {
+          "authors": "Karasek, R. A.",
+          "year": 1979,
+          "title": "Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign",
+          "venue": "Administrative Science Quarterly, 24(2), 285-308",
+          "doi": "10.2307/2392498",
+          "url": "https://doi.org/10.2307/2392498",
+          "design": "national survey data from Sweden and the United States",
+          "directness": "adjacent",
+          "relevance": "Seminal evidence that actual control (decision latitude) over work interacts with demands to shape strain and dissatisfaction, informing job design for agency and voice.",
+          "finding": "The combination of low job decision latitude and heavy job demands was associated with mental strain and job dissatisfaction; the author concludes that redesigning work to increase decision latitude could reduce strain without reducing demands tied to output."
+        },
+        {
+          "authors": "Maier, S. F., & Seligman, M. E. P.",
+          "year": 2016,
+          "title": "Learned helplessness at fifty: Insights from neuroscience",
+          "venue": "Psychological Review, 123(4), 349-367",
+          "doi": "10.1037/rev0000033",
+          "url": "https://doi.org/10.1037/rev0000033",
+          "design": "theoretical/neuroscience review (non-work, mostly animal research)",
+          "directness": "theoretical",
+          "relevance": "Updates the learned-helplessness account relevant to beliefs that effort makes no difference; not a work or team study.",
+          "finding": "Reports that passivity after uncontrollable aversive events is the default, unlearned response, and that what is learned is control, with detection and expectation of control mediated by the medial prefrontal cortex."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "title": "Individualism / collectivism",
+      "synthesis": "Collectivistic orientation tends to be associated with more cooperative behaviour in groups, but meta-analytic reviews find no simple main effect on performance or satisfaction: effects depend on context (group size, identifiability, accountability, task interdependence, cultural setting, level of analysis). Individual-level measures (e.g., psychological collectivism) predict citizenship and performance in groups, while evidence for mixed or situation-matched orientations is more tentative.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Earley, P. C.",
+          "year": 1989,
+          "title": "Social Loafing and Collectivism: A Comparison of the United States and the People's Republic of China",
+          "venue": "Administrative Science Quarterly, 34(4), 565-581",
+          "doi": "10.2307/2393567",
+          "url": "https://doi.org/10.2307/2393567",
+          "design": "experiment with 48 managerial trainees from the US and China",
+          "directness": "direct",
+          "relevance": "Classic test of whether collectivistic beliefs reduce social loafing when responsibility is shared.",
+          "finding": "Examining accountability and shared-responsibility conditions, collectivistic beliefs influenced the incidence of social loafing."
+        },
+        {
+          "authors": "Wagner, J. A., III",
+          "year": 1995,
+          "title": "Studies of individualism-collectivism: Effects on cooperation in groups",
+          "venue": "Academy of Management Journal, 38(1), 152-173",
+          "doi": "10.2307/256731",
+          "url": "https://doi.org/10.2307/256731",
+          "design": "study of 492 college students in classroom groups with peer-rated cooperation",
+          "directness": "direct",
+          "relevance": "Shows that individual-level individualism or collectivism changes how group size, identifiability and shared responsibility affect cooperation.",
+          "finding": "Individualism-collectivism moderated the effects of group size and identifiability on cooperation but not those of shared responsibility, suggesting free-riding and social-loafing models explain individualists' cooperation better than collectivists'."
+        },
+        {
+          "authors": "Eby, L. T., & Dobbins, G. H.",
+          "year": 1997,
+          "title": "Collectivistic orientation in teams: an individual and group-level analysis",
+          "venue": "Journal of Organizational Behavior, 18(3), 275-295",
+          "doi": "10.1002/(sici)1099-1379(199705)18:3<275::aid-job796>3.0.co;2-c",
+          "url": "https://doi.org/10.1002/(SICI)1099-1379(199705)18:3<275::AID-JOB796>3.0.CO;2-C",
+          "design": "team study (148 individuals in 33 groups on an interdependent task)",
+          "directness": "direct",
+          "relevance": "Treats collectivism as both an individual difference and a team composition variable and links it to cooperative team behaviour and performance.",
+          "finding": "Self-efficacy for teamwork, need for social approval and positive past team experience were related to self-reported collectivism; team collectivistic orientation was related to cooperative team behaviours, which mediated its relationship with team performance."
+        },
+        {
+          "authors": "Kirkman, B. L., & Shapiro, D. L.",
+          "year": 2001,
+          "title": "The Impact of Team Members' Cultural Values on Productivity, Cooperation, and Empowerment in Self-Managing Work Teams",
+          "venue": "Journal of Cross-Cultural Psychology, 32(5), 597-617",
+          "doi": "10.1177/0022022101032005005",
+          "url": "https://doi.org/10.1177/0022022101032005005",
+          "design": "field survey of 81 self-managing work teams in Belgium, Finland, the Philippines and the United States",
+          "directness": "direct",
+          "relevance": "Links team-level collectivism to productivity, cooperation and empowerment in self-managing teams.",
+          "finding": "Teams higher in collectivism were more productive, cooperative and empowered, and these relationships were fully mediated by the level of team resistance to the team-related aspect of self-managing work teams."
+        },
+        {
+          "authors": "Oyserman, D., Coon, H. M., & Kemmelmeier, M.",
+          "year": 2002,
+          "title": "Rethinking individualism and collectivism: Evaluation of theoretical assumptions and meta-analyses",
+          "venue": "Psychological Bulletin, 128(1), 3-72",
+          "doi": "10.1037/0033-2909.128.1.3",
+          "url": "https://doi.org/10.1037/0033-2909.128.1.3",
+          "design": "meta-analysis and literature review",
+          "directness": "adjacent",
+          "relevance": "Authoritative review of individualism-collectivism, including a section on working in groups and job satisfaction.",
+          "finding": "Reviewing eight studies on working in groups and job satisfaction, the authors report no simple main effect of individualism or collectivism on job performance or satisfaction but an interaction between social context and the effects of individualism-collectivism."
+        },
+        {
+          "authors": "Jackson, C. L., Colquitt, J. A., Wesson, M. J., & Zapata-Phelan, C. P.",
+          "year": 2006,
+          "title": "Psychological collectivism: A measurement validation and linkage to group member performance",
+          "venue": "Journal of Applied Psychology, 91(4), 884-899",
+          "doi": "10.1037/0021-9010.91.4.884",
+          "url": "https://doi.org/10.1037/0021-9010.91.4.884",
+          "design": "three-study measure validation including a field study in a software firm",
+          "directness": "direct",
+          "relevance": "Individual-level collectivism measure (preference for, reliance on, concern for, norm acceptance and goal priority of in-groups) linked to group member behaviour.",
+          "finding": "Validated a 15-item five-facet measure with strong reliability and convergent validity with existing collectivism measures, and linked it to task performance, citizenship, counterproductive and withdrawal behaviour in a software firm."
+        },
+        {
+          "authors": "Marcus, J., & Le, H.",
+          "year": 2013,
+          "title": "Interactive effects of levels of individualism-collectivism on cooperation: A meta-analysis",
+          "venue": "Journal of Organizational Behavior, 34(6), 813-834",
+          "doi": "10.1002/job.1875",
+          "url": "https://doi.org/10.1002/job.1875",
+          "design": "meta-analysis (201 studies, 225 independent samples)",
+          "directness": "direct",
+          "relevance": "Directly meta-analyses individualism-collectivism at individual, organisational and societal levels against cooperative behaviour and performance at work.",
+          "finding": "Individual-level and organisational-level I-C, but not societal-level I-C, were moderately related to outcomes; the individual-level correlation with cooperation/performance was stronger in collectivistic than individualistic societies, and effects were larger when I-C and outcomes were measured at the same level."
+        },
+        {
+          "authors": "Taras, V., Kirkman, B. L., & Steel, P.",
+          "year": 2010,
+          "title": "Examining the impact of Culture's consequences: A three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions",
+          "venue": "Journal of Applied Psychology, 95(3), 405-439",
+          "doi": "10.1037/a0018938",
+          "url": "https://doi.org/10.1037/a0018938",
+          "design": "meta-analysis (598 studies, over 200,000 individuals)",
+          "directness": "adjacent",
+          "relevance": "Quantifies how Hofstede's cultural values, including individualism-collectivism, relate to organisational outcomes such as citizenship and team-related attitudes.",
+          "finding": "Across Hofstede's four dimensions combined, cultural values predicted outcomes with an overall absolute weighted effect size of rho = 0.18 at the individual level, and were stronger predictors than personality traits and demographics for outcomes including organisational commitment, citizenship behaviour and team-related attitudes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "group": "philosophies",
+  "dimensions": [
+    {
+      "n": 14,
+      "title": "Team orientation",
+      "synthesis": "Across individual-difference, team-composition and meta-analytic work, a stronger preference for collective work is generally associated with more cooperation, coordination and team-level performance, and with more favorable attitudes toward teams. The picture is not uniformly positive: the most recent meta-analysis reports a negative relationship with individual-level performance, and much of the primary evidence comes from student teams or from a few labs.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Driskell, J. E., Salas, E., & Hughes, S.",
+          "year": 2010,
+          "title": "Collective orientation and team performance: Development of an individual differences measure",
+          "venue": "Human Factors, 52(2), 316-328",
+          "doi": "10.1177/0018720809359522",
+          "url": "https://doi.org/10.1177/0018720809359522",
+          "design": "scale development and validation with team-task performance data",
+          "directness": "direct",
+          "relevance": "Develops a measure of individual differences in how team-oriented (collectively oriented) a person is and tests whether it predicts team performance, i.e. a direct operationalization of preference for working collectively.",
+          "finding": "The Collective Orientation Scale was reliable, correlated with cognate measures, and predicted performance on a variety of team tasks."
+        },
+        {
+          "authors": "Eby, L. T., & Dobbins, G. H.",
+          "year": 1997,
+          "title": "Collectivistic orientation in teams: An individual and group-level analysis",
+          "venue": "Journal of Organizational Behavior, 18(3), 275-295",
+          "doi": "10.1002/(SICI)1099-1379(199705)18:3<275::AID-JOB796>3.0.CO;2-C",
+          "url": "https://doi.org/10.1002/(SICI)1099-1379(199705)18:3<275::AID-JOB796>3.0.CO;2-C",
+          "design": "study of 148 student participants in 33 teams working on an interdependent task, individual and group level",
+          "directness": "direct",
+          "relevance": "Examines collectivistic orientation toward group goals as both an individual difference and a team composition variable, linking it to cooperative behavior and performance.",
+          "finding": "Self-efficacy for teamwork, need for social approval and positive past team experience were related to self-reported collectivism; team collectivistic orientation was related to cooperative team behaviors, which mediated the relationship between team collectivistic orientation and team performance."
+        },
+        {
+          "authors": "Kilcullen, M., Bisbey, T. M., Rosen, M., & Salas, E.",
+          "year": 2022,
+          "title": "Does team orientation matter? A state-of-the-science review, meta-analysis, and multilevel framework",
+          "venue": "Journal of Organizational Behavior, 44(2), 355-375",
+          "doi": "10.1002/job.2622",
+          "url": "https://doi.org/10.1002/job.2622",
+          "design": "meta-analysis (39 articles, 210 effects)",
+          "directness": "direct",
+          "relevance": "Most recent meta-analytic synthesis of team orientation at the organizational, team and individual levels and its links to teamwork processes and outcomes.",
+          "finding": "Team orientation had significant positive relationships with communication, coordination, cooperation, trust, shared mental models, backup behaviors, cohesion, innovation, satisfaction, leadership and team performance, a negative relationship with conflict, and a negative relationship with individual-level performance."
+        },
+        {
+          "authors": "Jackson, C. L., Colquitt, J. A., Wesson, M. J., & Zapata-Phelan, C. P.",
+          "year": 2006,
+          "title": "Psychological collectivism: A measurement validation and linkage to group member performance",
+          "venue": "Journal of Applied Psychology, 91(4), 884-899",
+          "doi": "10.1037/0021-9010.91.4.884",
+          "url": "https://doi.org/10.1037/0021-9010.91.4.884",
+          "design": "three-study scale validation including a field sample of group members",
+          "directness": "direct",
+          "relevance": "Introduces a five-facet measure of the individual-difference form of collectivism (preference for, reliance on, concern for, norm acceptance of, and goal priority of in-groups) and links it to group-member performance.",
+          "finding": "The 15-item measure showed strong reliability and factor structure, convergent validity with existing collectivism scales, and discriminant validity from the Big Five; in a software-firm sample it predicted task performance, citizenship, counterproductive behavior and withdrawal."
+        },
+        {
+          "authors": "Wagner, J. A., III",
+          "year": 1995,
+          "title": "Studies of individualism-collectivism: Effects on cooperation in groups",
+          "venue": "Academy of Management Journal, 38(1), 152-173",
+          "doi": "10.2307/256731",
+          "url": "https://doi.org/10.2307/256731",
+          "design": "classroom group study, 492 college students",
+          "directness": "adjacent",
+          "relevance": "Tests how individual-level individualism vs. collectivism shapes peer-rated cooperation in groups, alongside group size, identifiability and shared responsibility.",
+          "finding": "Group size, identifiability, sense of shared responsibility and individualism-collectivism influenced peer-rated cooperation; individualism-collectivism moderated the effects of size and identifiability but not shared responsibility, and the authors concluded that free-riding/social-loafing models are limited in explaining collectivists' cooperation."
+        },
+        {
+          "authors": "Kirkman, B. L., & Shapiro, D. L.",
+          "year": 2001,
+          "title": "The impact of cultural values on job satisfaction and organizational commitment in self-managing work teams: The mediating role of employee resistance",
+          "venue": "Academy of Management Journal, 44(3), 557-569",
+          "doi": "10.2307/3069370",
+          "url": "https://doi.org/10.2307/3069370",
+          "design": "field survey, 461 self-managing team members in four countries",
+          "directness": "adjacent",
+          "relevance": "Shows how cultural values such as collectivism relate to employees' resistance to team-based work and, through it, to job attitudes in team settings.",
+          "finding": "Employee resistance (to teams or to self-management) mediated the relationships between cultural values and job attitudes, sometimes fully and sometimes partially depending on the type of resistance and value examined."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "title": "Instrumental beliefs about collaboration",
+      "synthesis": "Evidence on what makes teams work converges on a set of teamwork processes (coordination, mutual support, communication, effort) and on shared beliefs such as psychological safety and shared mental models, all of which relate to team performance and learning. Most of this work measures teams' actual teamwork or shared cognition rather than individuals' lay theories of what makes collaboration effective, so the link to personal belief systems is largely inferential.",
+      "evidence_note": "Few studies directly measure individuals' lay theories of teamwork effectiveness; the studies below measure shared beliefs (psychological safety), shared mental models, and teamwork quality/processes, which are adjacent to the 'what do I believe makes collaboration effective' framing.",
+      "studies": [
+        {
+          "authors": "Edmondson, A.",
+          "year": 1999,
+          "title": "Psychological safety and learning behavior in work teams",
+          "venue": "Administrative Science Quarterly, 44(2), 350-383",
+          "doi": "10.2307/2666999",
+          "url": "https://doi.org/10.2307/2666999",
+          "design": "multimethod field study of 51 work teams",
+          "directness": "direct",
+          "relevance": "Introduces team psychological safety, a shared belief that the team is safe for interpersonal risk taking, as a belief that shapes how teams collaborate and learn.",
+          "finding": "Team psychological safety was associated with learning behavior (team efficacy was not, when controlling for psychological safety), and learning behavior mediated between psychological safety and team performance."
+        },
+        {
+          "authors": "Frazier, M. L., Fainshmidt, S., Klinger, R. L., Pezeshkan, A., & Vracheva, V.",
+          "year": 2017,
+          "title": "Psychological safety: A meta-analytic review and extension",
+          "venue": "Personnel Psychology, 70(1), 113-165",
+          "doi": "10.1111/peps.12183",
+          "url": "https://doi.org/10.1111/peps.12183",
+          "design": "meta-analysis (136 independent samples, >22,000 individuals, ~5,000 groups)",
+          "directness": "direct",
+          "relevance": "Maps antecedents and outcomes of psychological safety, a belief about whether interpersonal risk-taking is safe in one's team or workplace.",
+          "finding": "Positive leader relations, supportive work contexts, autonomy, role clarity and interdependence predicted psychological safety, which in turn predicted outcomes such as engagement, task performance, information sharing, learning behaviors and satisfaction."
+        },
+        {
+          "authors": "DeChurch, L. A., & Mesmer-Magnus, J. R.",
+          "year": 2010,
+          "title": "Measuring shared team mental models: A meta-analysis",
+          "venue": "Group Dynamics: Theory, Research, and Practice, 14(1), 1-14",
+          "doi": "10.1037/a0017455",
+          "url": "https://doi.org/10.1037/a0017455",
+          "design": "meta-analysis (23 independent studies)",
+          "directness": "adjacent",
+          "relevance": "Synthesizes evidence on teammates' shared mental models (shared understanding of task and team), which are the cognitive counterpart of shared beliefs about how the team should work together.",
+          "finding": "Knowledge structure was predictive of team process, and both knowledge content and structure were predictive of team performance across measurement approaches."
+        },
+        {
+          "authors": "Mathieu, J. E., Heffner, T. S., Goodwin, G. F., Salas, E., & Cannon-Bowers, J. A.",
+          "year": 2000,
+          "title": "The influence of shared mental models on team process and performance",
+          "venue": "Journal of Applied Psychology, 85(2), 273-283",
+          "doi": "10.1037/0021-9010.85.2.273",
+          "url": "https://doi.org/10.1037/0021-9010.85.2.273",
+          "design": "lab study of 56 undergraduate dyads in a flight-combat simulation",
+          "directness": "adjacent",
+          "relevance": "Distinguishes task-based from team-based mental models (shared understanding of teammates' roles and interaction) and tests how their convergence affects team process and performance.",
+          "finding": "Both shared team-based and task-based mental models related positively to subsequent team process and performance, and team processes fully mediated the relationship between mental-model convergence and team effectiveness."
+        },
+        {
+          "authors": "Hoegl, M., & Gemuenden, H. G.",
+          "year": 2001,
+          "title": "Teamwork quality and the success of innovative projects: A theoretical concept and empirical evidence",
+          "venue": "Organization Science, 12(4), 435-449",
+          "doi": "10.1287/orsc.12.4.435.10635",
+          "url": "https://doi.org/10.1287/orsc.12.4.435.10635",
+          "design": "survey of 575 team members, leaders and managers in 145 software teams",
+          "directness": "adjacent",
+          "relevance": "Specifies which facets of collaboration (communication, coordination, balance of member contributions, mutual support, effort, cohesion) constitute 'good teamwork' and tests whether they relate to outcomes.",
+          "finding": "Teamwork quality as rated by team members was significantly associated with team performance rated by members, leaders and external managers (with magnitude varying by rater), and strongly associated with members' work satisfaction and learning."
+        },
+        {
+          "authors": "Salas, E., Sims, D. E., & Burke, C. S.",
+          "year": 2005,
+          "title": "Is there a \"Big Five\" in teamwork?",
+          "venue": "Small Group Research, 36(5), 555-599",
+          "doi": "10.1177/1046496405277134",
+          "url": "https://doi.org/10.1177/1046496405277134",
+          "design": "theoretical/integrative review",
+          "directness": "theoretical",
+          "relevance": "Proposes a synthesized account of what effective teamwork consists of (and the coordinating mechanisms that support it), a scholarly analogue of lay beliefs about what makes collaboration effective.",
+          "finding": "Proposes five core teamwork components (team leadership, mutual performance monitoring, backup behavior, adaptability, team orientation) supported by shared mental models, closed-loop communication and mutual trust, whose importance varies across team life and task."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "title": "Implicit leadership theory",
+      "synthesis": "People hold stable prototypes of what good leaders are like; these prototypes shape how leaders are perceived and, when actual managers match them, are associated with better leader-member exchange and employee attitudes. Some attributes (e.g., charismatic/transformational ones) are widely endorsed across cultures while others vary culturally, so content and consequences are both context-dependent.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Lord, R. G., Foti, R. J., & De Vader, C. L.",
+          "year": 1984,
+          "title": "A test of leadership categorization theory: Internal structure, information processing, and leadership perceptions",
+          "venue": "Organizational Behavior and Human Performance, 34(3), 343-378",
+          "doi": "10.1016/0030-5073(84)90043-6",
+          "url": "https://doi.org/10.1016/0030-5073(84)90043-6",
+          "design": "three laboratory studies",
+          "directness": "theoretical",
+          "relevance": "Seminal test of the idea that people judge who is a leader by comparing others to a mental prototype of leadership, the basis of implicit leadership theory.",
+          "finding": "Leader family resemblance, cue validity and prototypicality were strongly correlated, more prototypical behaviors were accessed faster, and prototypicality manipulations strongly affected leadership ratings, behavioral expectations and causal ascriptions."
+        },
+        {
+          "authors": "Epitropaki, O., & Martin, R.",
+          "year": 2004,
+          "title": "Implicit leadership theories in applied settings: Factor structure, generalizability, and stability over time",
+          "venue": "Journal of Applied Psychology, 89(2), 293-310",
+          "doi": "10.1037/0021-9010.89.2.293",
+          "url": "https://doi.org/10.1037/0021-9010.89.2.293",
+          "design": "scale validation in two employee samples (N = 500 and 439)",
+          "directness": "direct",
+          "relevance": "Validates a measure of employees' implicit leadership theories in organizations and examines whether they generalize across groups and remain stable.",
+          "finding": "A six-factor structure (Sensitivity, Intelligence, Dedication, Dynamism, Tyranny, Masculinity) best represented ILTs; the structure was consistent across employee groups with only partial support for full factorial invariance, and ILTs were stable over time."
+        },
+        {
+          "authors": "Epitropaki, O., & Martin, R.",
+          "year": 2005,
+          "title": "From ideal to real: A longitudinal study of the role of implicit leadership theories on leader-member exchanges and employee outcomes",
+          "venue": "Journal of Applied Psychology, 90(4), 659-676",
+          "doi": "10.1037/0021-9010.90.4.659",
+          "url": "https://doi.org/10.1037/0021-9010.90.4.659",
+          "design": "two-wave longitudinal survey, 439 employees at time 1",
+          "directness": "direct",
+          "relevance": "Tests whether congruence between the leader attributes employees endorse (ILTs) and the attributes they see in their actual manager relates to relationship quality and work attitudes.",
+          "finding": "The closer employees perceived their actual manager's profile to the ILTs they endorsed, the better the leader-member exchange quality, with indirect effects on organizational commitment, job satisfaction and well-being; cross-lagged analyses supported the hypothesized causal direction."
+        },
+        {
+          "authors": "Den Hartog, D. N., House, R. J., Hanges, P. J., Ruiz-Quintanilla, S. A., Dorfman, P. W., & GLOBE Associates",
+          "year": 1999,
+          "title": "Culture specific and cross-culturally generalizable implicit leadership theories: Are attributes of charismatic/transformational leadership universally endorsed?",
+          "venue": "The Leadership Quarterly, 10(2), 219-256",
+          "doi": "10.1016/S1048-9843(99)00018-1",
+          "url": "https://doi.org/10.1016/S1048-9843(99)00018-1",
+          "design": "cross-cultural survey (GLOBE program, dozens of cultures)",
+          "directness": "direct",
+          "relevance": "Examines culturally endorsed leadership prototypes (GLOBE) and which beliefs about good leadership are shared versus culture-specific.",
+          "finding": "Specific aspects of charismatic/transformational leadership were strongly and universally endorsed across the cultures studied; the paper also identifies attributes seen universally as impediments and attributes that are culturally contingent."
+        },
+        {
+          "authors": "Junker, N. M., & van Dick, R.",
+          "year": 2014,
+          "title": "Implicit theories in organizational settings: A systematic review and research agenda of implicit leadership and followership theories",
+          "venue": "The Leadership Quarterly, 25(6), 1154-1173",
+          "doi": "10.1016/j.leaqua.2014.09.002",
+          "url": "https://doi.org/10.1016/j.leaqua.2014.09.002",
+          "design": "systematic review",
+          "directness": "direct",
+          "relevance": "Organizes the literature on implicit leadership (and followership) theories, including the effects of comparing actual leaders with activated prototypes and contextual influences on prototype fit.",
+          "finding": "Reviews which prototypes of leaders and followers have been studied, the effects of prototype-actual comparisons and the contextual factors affecting prototype activation and fit, and sets out a research agenda."
+        },
+        {
+          "authors": "Epitropaki, O., Sy, T., Martin, R., Tram-Quon, S., & Topakas, A.",
+          "year": 2013,
+          "title": "Implicit leadership and followership theories \"in the wild\": Taking stock of information-processing approaches to leadership and followership in organizational settings",
+          "venue": "The Leadership Quarterly, 24(6), 858-881",
+          "doi": "10.1016/j.leaqua.2013.10.005",
+          "url": "https://doi.org/10.1016/j.leaqua.2013.10.005",
+          "design": "narrative review",
+          "directness": "direct",
+          "relevance": "Synthesizes organizational research on ILTs and IFTs, their measurement, practical utility and multilevel (individual, dyadic, collective) treatment.",
+          "finding": "Reviews direct and indirect measures of ILTs/IFTs, synthesizes organizational research on them, clarifies misperceptions about the 'implicit' nature of these theories, and proposes multilevel directions for future research."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "title": "Implicit followership theory",
+      "synthesis": "Leaders and employees carry schemas about what good followers are like (industriousness, enthusiasm, good citizenship vs. conformity, insubordination, incompetence); leaders' schemas predict liking, relationship quality and trust, and in one dyadic study positive conceptions were linked to higher performance expectations and follower performance. The field is much younger than ILT research, and interview work shows followers themselves differ widely (e.g., deference vs. constructive challenge) in what they think a good follower does.",
+      "evidence_note": "IFT is a young literature: only a handful of primary studies are well established. Two of the five studies (Epitropaki et al. 2013; Junker & van Dick 2014) are reviews that also appear under dimension 16 because they cover both ILT and IFT.",
+      "studies": [
+        {
+          "authors": "Sy, T.",
+          "year": 2010,
+          "title": "What do you think of followers? Examining the content, structure, and consequences of implicit followership theories",
+          "venue": "Organizational Behavior and Human Decision Processes, 113(2), 73-84",
+          "doi": "10.1016/j.obhdp.2010.06.001",
+          "url": "https://doi.org/10.1016/j.obhdp.2010.06.001",
+          "design": "five studies, seven samples, 1,362 participants",
+          "directness": "direct",
+          "relevance": "Introduces and validates the IFT construct and links leaders' beliefs about followers to leader-follower relationship outcomes.",
+          "finding": "IFTs showed a first-order structure of Industry, Enthusiasm, Good Citizen, Conformity, Insubordination and Incompetence, and a second-order Followership Prototype and Antiprototype; leaders' IFTs predicted liking, relationship quality, trust and job satisfaction."
+        },
+        {
+          "authors": "Epitropaki, O., Sy, T., Martin, R., Tram-Quon, S., & Topakas, A.",
+          "year": 2013,
+          "title": "Implicit leadership and followership theories \"in the wild\": Taking stock of information-processing approaches to leadership and followership in organizational settings",
+          "venue": "The Leadership Quarterly, 24(6), 858-881",
+          "doi": "10.1016/j.leaqua.2013.10.005",
+          "url": "https://doi.org/10.1016/j.leaqua.2013.10.005",
+          "design": "narrative review",
+          "directness": "direct",
+          "relevance": "Reviews organizational research on IFTs alongside ILTs, including follower schemas and their multilevel treatment.",
+          "finding": "Notes that a newer line of research on IFTs has re-ignited interest in socio-cognitive approaches to leadership and followership, and reviews measures, organizational findings and future directions for both ILTs and IFTs."
+        },
+        {
+          "authors": "Carsten, M. K., Uhl-Bien, M., West, B. J., Patera, J. L., & McGregor, R.",
+          "year": 2010,
+          "title": "Exploring social constructions of followership: A qualitative study",
+          "venue": "The Leadership Quarterly, 21(3), 543-562",
+          "doi": "10.1016/j.leaqua.2010.03.015",
+          "url": "https://doi.org/10.1016/j.leaqua.2010.03.015",
+          "design": "qualitative interview study (31 participants)",
+          "directness": "direct",
+          "relevance": "Examines how employees in subordinate roles construct what followership means and which personal qualities they think make followers effective.",
+          "finding": "Some individuals constructed followership around passivity, deference and obedience while others emphasized constructively questioning and challenging leaders; themes of obedience, expressing opinions and taking initiative differed most across groups, and contextual factors appeared to affect both constructions and behavior."
+        },
+        {
+          "authors": "Whiteley, P., Sy, T., & Johnson, S. K.",
+          "year": 2012,
+          "title": "Leaders' conceptions of followers: Implications for naturally occurring Pygmalion effects",
+          "venue": "The Leadership Quarterly, 23(5), 822-834",
+          "doi": "10.1016/j.leaqua.2012.03.006",
+          "url": "https://doi.org/10.1016/j.leaqua.2012.03.006",
+          "design": "field study of 151 leader-follower dyads",
+          "directness": "direct",
+          "relevance": "Tests whether leaders' implicit followership theories shape their expectations of, and relationships with, followers and thereby follower performance.",
+          "finding": "Positive leader IFTs led to higher performance expectations, liking and relationship quality from leaders, which impacted follower performance; supervisory experience moderated the effect of IFTs on expectations, with less experienced leaders more strongly influenced."
+        },
+        {
+          "authors": "Junker, N. M., & van Dick, R.",
+          "year": 2014,
+          "title": "Implicit theories in organizational settings: A systematic review and research agenda of implicit leadership and followership theories",
+          "venue": "The Leadership Quarterly, 25(6), 1154-1173",
+          "doi": "10.1016/j.leaqua.2014.09.002",
+          "url": "https://doi.org/10.1016/j.leaqua.2014.09.002",
+          "design": "systematic review",
+          "directness": "direct",
+          "relevance": "Systematically reviews the types of follower prototypes studied, the effects of comparing actual followers with activated prototypes, and contextual influences on prototype fit.",
+          "finding": "Provides a framework for categorizing research on implicit leadership and followership theories, shows the state of research and gaps, and outlines implications for HR management and future research."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "title": "Role orientation",
+      "synthesis": "How broadly people define their role (and feel capable of acting beyond it) is linked to whether they engage in extra-role, proactive behavior, and work design and workplace trust appear to shape those role definitions. Several key results rest on a few studies from one research tradition, and the best-known structural model has failed to replicate in full in a later independent test.",
+      "evidence_note": "Core results are concentrated in Parker's research program; a 2024 independent re-test of the Parker et al. (2006) model (included below) did not replicate several of its relationships, so effects of flexible role orientation should be treated with caution.",
+      "studies": [
+        {
+          "authors": "Parker, S. K., Williams, H. M., & Turner, N.",
+          "year": 2006,
+          "title": "Modeling the antecedents of proactive behavior at work",
+          "venue": "Journal of Applied Psychology, 91(3), 636-652",
+          "doi": "10.1037/0021-9010.91.3.636",
+          "url": "https://doi.org/10.1037/0021-9010.91.3.636",
+          "design": "field survey of 282 U.K. wire makers, subsample validated against rater assessments",
+          "directness": "direct",
+          "relevance": "Tests flexible role orientation (how broadly one defines one's role) and role breadth self-efficacy as cognitive-motivational mediators of proactive work behavior.",
+          "finding": "Proactive personality was associated with proactive work behavior via role breadth self-efficacy and flexible role orientation; job autonomy was linked via these processes as well as directly; coworker trust was associated with proactive behavior via flexible role orientation; the processes differed from those for the more passive outcome of generalized compliance."
+        },
+        {
+          "authors": "Parker, S. K.",
+          "year": 1998,
+          "title": "Enhancing role breadth self-efficacy: The roles of job enrichment and other organizational interventions",
+          "venue": "Journal of Applied Psychology, 83(6), 835-852",
+          "doi": "10.1037/0021-9010.83.6.835",
+          "url": "https://doi.org/10.1037/0021-9010.83.6.835",
+          "design": "two cross-sectional studies (N = 580, N = 622) plus longitudinal analysis (N = 459)",
+          "directness": "direct",
+          "relevance": "Develops the role breadth self-efficacy scale (perceived capability to carry out a broader, proactive set of tasks beyond prescribed ones) and tests how work design shapes it.",
+          "finding": "The scale was internally consistent and distinct from proactive personality and self-esteem; job enrichment, job enlargement and improvement-group membership predicted it cross-sectionally, and increased job enrichment and communication quality predicted greater self-efficacy over time."
+        },
+        {
+          "authors": "Morrison, E. W.",
+          "year": 1994,
+          "title": "Role definitions and organizational citizenship behavior: The importance of the employee's perspective",
+          "venue": "Academy of Management Journal, 37(6), 1543-1567",
+          "doi": "10.2307/256798",
+          "url": "https://doi.org/10.2307/256798",
+          "design": "survey of 317 clerical workers",
+          "directness": "direct",
+          "relevance": "Shows that employees differ in where they draw the line between in-role and extra-role work and that this boundary predicts citizenship behavior.",
+          "finding": "Employees differed in what they defined as in-role versus extra-role, these differences were related to commitment and social cues, and employees were more likely to display OCB if they defined the behavior as in-role; the boundary between in-role and extra-role is not clearly defined."
+        },
+        {
+          "authors": "Griffin, M. A., Neal, A., & Parker, S. K.",
+          "year": 2007,
+          "title": "A new model of work role performance: Positive behavior in uncertain and interdependent contexts",
+          "venue": "Academy of Management Journal, 50(2), 327-347",
+          "doi": "10.5465/amj.2007.24634438",
+          "url": "https://doi.org/10.5465/amj.2007.24634438",
+          "design": "supervisor ratings (491 supervisors, 32 organizations) and employee self-ratings in two organizations",
+          "directness": "direct",
+          "relevance": "Reconceptualizes what falls within a work role by crossing individual, team and organization levels with proficiency, adaptivity and proactivity.",
+          "finding": "Cross-classifying task, team-member and organization-member behaviors with proficiency, adaptivity and proactivity produced nine subdimensions of work role performance that were supported empirically; self-reports of proactivity correlated positively with two external measures of proactivity."
+        },
+        {
+          "authors": "Parker, S. K., Bindl, U. K., & Strauss, K.",
+          "year": 2010,
+          "title": "Making things happen: A model of proactive motivation",
+          "venue": "Journal of Management, 36(4), 827-856",
+          "doi": "10.1177/0149206310363732",
+          "url": "https://doi.org/10.1177/0149206310363732",
+          "design": "theoretical model/review",
+          "directness": "theoretical",
+          "relevance": "Proposes that proactive action beyond one's prescribed role arises from 'can do' (self-efficacy, control), 'reason to' and 'energized to' motivational states shaped by individual differences and contextual factors such as work design and leadership.",
+          "finding": "Frames proactivity as a goal-driven process of goal generation and striving prompted by can-do, reason-to and energized-to motivational states, influenced by distal individual and contextual antecedents."
+        },
+        {
+          "authors": "Hawthorne, B. N.",
+          "year": 2024,
+          "title": "Re-exploring the antecedents of proactivity at work",
+          "venue": "Management Review Quarterly, 75(2), 1143-1183 (online 2024)",
+          "doi": "10.1007/s11301-023-00404-x",
+          "url": "https://doi.org/10.1007/s11301-023-00404-x",
+          "design": "two structural-equation studies (N = 521 and N = 479) re-testing the Parker et al. (2006) model",
+          "directness": "adjacent",
+          "relevance": "Independent re-test of the model linking proactive personality, job autonomy and coworker trust to proactivity via role breadth self-efficacy and flexible role orientation; serves as a calibration check on the role-orientation evidence.",
+          "finding": "The replication did not confirm multiple previously reported relationships; the 'Modified Model' removed flexible role orientation as a posited antecedent (its path from coworker trust was significant but negative) and fit well in both datasets."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "title": "Individual vs. collective responsibility",
+      "synthesis": "Evidence suggests that when contributions are unidentifiable or rewards are decoupled from individual input, effort tends to drop (social loafing), while task and outcome structures that are aligned with the level of responsibility, and shared leadership, are associated with better team functioning and effectiveness. The literature measures structures and behavior far more than people's beliefs about who should be responsible, and 'collective felt responsibility' itself has little direct evidence here.",
+      "evidence_note": "No verified study found that directly measures people's beliefs about the division of individual vs. collective responsibility or 'collective felt responsibility' as a construct; the included studies address diffusion of responsibility/social loafing, shared responsibility, outcome interdependence, shared leadership and individual felt responsibility for change.",
+      "studies": [
+        {
+          "authors": "Latané, B., Williams, K., & Harkins, S.",
+          "year": 1979,
+          "title": "Many hands make light the work: The causes and consequences of social loafing",
+          "venue": "Journal of Personality and Social Psychology, 37(6), 822-832",
+          "doi": "10.1037/0022-3514.37.6.822",
+          "url": "https://doi.org/10.1037/0022-3514.37.6.822",
+          "design": "two laboratory experiments (84 undergraduates)",
+          "directness": "adjacent",
+          "relevance": "Classic demonstration that individuals exert less effort when responsibility for output is diffused across a group.",
+          "finding": "Per-person sound output decreased as group size increased in clapping and shouting tasks; the loss persisted in pseudo-groups where coordination loss could not operate, which the authors attributed to social loafing."
+        },
+        {
+          "authors": "Karau, S. J., & Williams, K. D.",
+          "year": 1993,
+          "title": "Social loafing: A meta-analytic review and theoretical integration",
+          "venue": "Journal of Personality and Social Psychology, 65(4), 681-706",
+          "doi": "10.1037/0022-3514.65.4.681",
+          "url": "https://doi.org/10.1037/0022-3514.65.4.681",
+          "design": "meta-analysis (78 studies)",
+          "directness": "adjacent",
+          "relevance": "Quantifies how much individual effort falls in collective settings and which conditions (e.g., evaluation potential, task meaningfulness, culture) moderate it.",
+          "finding": "Social loafing was robust and generalized across tasks and populations; evaluation potential, expectations of coworker performance, task meaningfulness and culture were especially strong moderators, interpreted via a Collective Effort Model."
+        },
+        {
+          "authors": "Wagner, J. A., III",
+          "year": 1995,
+          "title": "Studies of individualism-collectivism: Effects on cooperation in groups",
+          "venue": "Academy of Management Journal, 38(1), 152-173",
+          "doi": "10.2307/256731",
+          "url": "https://doi.org/10.2307/256731",
+          "design": "classroom group study, 492 college students",
+          "directness": "direct",
+          "relevance": "Measures sense of shared responsibility, identifiability and group size as drivers of cooperation and tests whether individualism-collectivism changes their effects.",
+          "finding": "Group size, identifiability and sense of shared responsibility influenced peer-rated cooperation; individualism-collectivism moderated the effects of size and identifiability but not those of shared responsibility."
+        },
+        {
+          "authors": "Wageman, R.",
+          "year": 1995,
+          "title": "Interdependence and group effectiveness",
+          "venue": "Administrative Science Quarterly, 40(1), 145-180",
+          "doi": "10.2307/2393703",
+          "url": "https://doi.org/10.2307/2393703",
+          "design": "longitudinal quasi-experimental field study of 150 technician groups",
+          "directness": "direct",
+          "relevance": "Examines whether tasks and rewards structured at the individual, group or hybrid level (i.e., who is accountable for outcomes) affect cooperation and performance.",
+          "finding": "Task interdependence was associated with cooperation, group processes, learning and satisfaction, while reward/outcome interdependence mainly affected effort norms and motivation; groups with hybrid task or reward designs fared worse than purely individual or purely group designs."
+        },
+        {
+          "authors": "Wang, D., Waldman, D. A., & Zhang, Z.",
+          "year": 2014,
+          "title": "A meta-analysis of shared leadership and team effectiveness",
+          "venue": "Journal of Applied Psychology, 99(2), 181-198",
+          "doi": "10.1037/a0034531",
+          "url": "https://doi.org/10.1037/a0034531",
+          "design": "meta-analysis (42 independent samples)",
+          "directness": "direct",
+          "relevance": "Tests whether sharing leadership responsibility across team members is associated with team effectiveness.",
+          "finding": "Shared leadership was positively related to team effectiveness overall (rho = .34), with stronger effects for shared new-genre leadership than traditional leadership, and stronger effects when team work was more complex."
+        },
+        {
+          "authors": "D'Innocenzo, L., Mathieu, J. E., & Kukenberger, M. R.",
+          "year": 2016,
+          "title": "A meta-analysis of different forms of shared leadership-team performance relations",
+          "venue": "Journal of Management, 42(7), 1964-1991",
+          "doi": "10.1177/0149206314525205",
+          "url": "https://doi.org/10.1177/0149206314525205",
+          "design": "meta-analysis (50 effect sizes, 3,198 teams)",
+          "directness": "direct",
+          "relevance": "Replicates and extends the shared-leadership meta-analysis, showing that how responsibility for leadership is distributed and measured matters.",
+          "finding": "Provides meta-analytic support for a positive relationship between shared leadership and team performance; network-based (density, centralization) measures yielded larger effects than aggregated ratings, and task complexity moderated the relationship."
+        },
+        {
+          "authors": "Morrison, E. W., & Phelps, C. C.",
+          "year": 1999,
+          "title": "Taking charge at work: Extrarole efforts to initiate workplace change",
+          "venue": "Academy of Management Journal, 42(4), 403-419",
+          "doi": "10.2307/257011",
+          "url": "https://doi.org/10.2307/257011",
+          "design": "survey with self-report and coworker data, 275 white-collar employees",
+          "directness": "adjacent",
+          "relevance": "Shows that employees' felt responsibility for change at work predicts discretionary effort to improve how work is done.",
+          "finding": "Taking charge, as reported by coworkers, was related to felt responsibility, self-efficacy and perceptions of top management openness."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "title": "Collective efficacy",
+      "synthesis": "Meta-analyses consistently find that shared confidence in a team's ability (collective efficacy and potency) is positively related to team performance, with stronger relationships at the team level than the individual level and when task interdependence is high. Longitudinal work suggests the relationship is partly reciprocal (teamwork behavior builds subsequent efficacy), and efficacy may add little beyond team psychological safety for some learning outcomes.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Gully, S. M., Incalcaterra, K. A., Joshi, A., & Beaubien, J. M.",
+          "year": 2002,
+          "title": "A meta-analysis of team-efficacy, potency, and performance: Interdependence and level of analysis as moderators of observed relationships",
+          "venue": "Journal of Applied Psychology, 87(5), 819-832",
+          "doi": "10.1037/0021-9010.87.5.819",
+          "url": "https://doi.org/10.1037/0021-9010.87.5.819",
+          "design": "meta-analysis (67 studies, 256 effect sizes)",
+          "directness": "direct",
+          "relevance": "Quantifies how team efficacy and potency relate to performance and how task interdependence and level of analysis moderate this.",
+          "finding": "Effect sizes were stronger at the team level (rho = .39) than the individual level (.20); team efficacy (.41) and potency (.37) were both positively related to performance, and interdependence moderated the team-efficacy-performance relationship (.45 high vs .34 low) but not potency-performance."
+        },
+        {
+          "authors": "Stajkovic, A. D., Lee, D., & Nyberg, A. J.",
+          "year": 2009,
+          "title": "Collective efficacy, group potency, and group performance: Meta-analyses of their relationships, and test of a mediation model",
+          "venue": "Journal of Applied Psychology, 94(3), 814-828",
+          "doi": "10.1037/a0015659",
+          "url": "https://doi.org/10.1037/a0015659",
+          "design": "meta-analyses (96 studies, 6,128 groups) and meta-analytic SEM",
+          "directness": "direct",
+          "relevance": "Separates collective efficacy from group potency and tests which better accounts for group performance.",
+          "finding": "Collective efficacy was significantly related to group performance (.35); group potency was related to performance (.29) and to collective efficacy (.65), and collective efficacy fully mediated the relationship between potency and performance; task interdependence strengthened the aggregation-based efficacy-performance relationship."
+        },
+        {
+          "authors": "Tasa, K., Taggar, S., & Seijts, G. H.",
+          "year": 2007,
+          "title": "The development of collective efficacy in teams: A multilevel and longitudinal perspective",
+          "venue": "Journal of Applied Psychology, 92(1), 17-27",
+          "doi": "10.1037/0021-9010.92.1.17",
+          "url": "https://doi.org/10.1037/0021-9010.92.1.17",
+          "design": "longitudinal multilevel study of 50 self-managing student teams",
+          "directness": "direct",
+          "relevance": "Shows how collective efficacy forms from individual and team-level factors and observed teamwork behavior.",
+          "finding": "Self-efficacy for teamwork, task-relevant knowledge and collective efficacy predicted individual teamwork behaviors (peer-rated); aggregated teamwork behavior was related to subsequent collective efficacy, which was significantly related to final team performance."
+        },
+        {
+          "authors": "Bandura, A.",
+          "year": 2000,
+          "title": "Exercise of human agency through collective efficacy",
+          "venue": "Current Directions in Psychological Science, 9(3), 75-78",
+          "doi": "10.1111/1467-8721.00064",
+          "url": "https://doi.org/10.1111/1467-8721.00064",
+          "design": "theoretical/review article",
+          "directness": "theoretical",
+          "relevance": "Core statement of collective efficacy as a shared belief in a group's power to produce results, and of its role in collective agency.",
+          "finding": "Argues that perceived collective efficacy fosters groups' motivational commitment to their missions, resilience to adversity and performance accomplishments, and is an emergent group-level property rather than a simple sum of members' individual efficacy beliefs."
+        },
+        {
+          "authors": "Guzzo, R. A., Yost, P. R., Campbell, R. J., & Shea, G. P.",
+          "year": 1993,
+          "title": "Potency in groups: Articulating a construct",
+          "venue": "British Journal of Social Psychology, 32(1), 87-106",
+          "doi": "10.1111/j.2044-8309.1993.tb00987.x",
+          "url": "https://doi.org/10.1111/j.2044-8309.1993.tb00987.x",
+          "design": "conceptual paper with review of origins and measurement",
+          "directness": "theoretical",
+          "relevance": "Defines group potency (the collective belief that a group can be effective) and distinguishes it from self-efficacy and related collective constructs.",
+          "finding": "Examines potency, its distinctiveness from efficacy and other collective and motivational constructs, how to measure it, and presents a framework of its determinants."
+        },
+        {
+          "authors": "Edmondson, A.",
+          "year": 1999,
+          "title": "Psychological safety and learning behavior in work teams",
+          "venue": "Administrative Science Quarterly, 44(2), 350-383",
+          "doi": "10.2307/2666999",
+          "url": "https://doi.org/10.2307/2666999",
+          "design": "multimethod field study of 51 work teams",
+          "directness": "adjacent",
+          "relevance": "Models team efficacy and team psychological safety together as shared beliefs shaping team learning and performance, providing a boundary condition for efficacy effects.",
+          "finding": "Team psychological safety was associated with learning behavior but team efficacy was not, when controlling for psychological safety."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "title": "Philosophy of agency",
+      "synthesis": "Theory and evidence point to agency as arising from the interplay of personal beliefs (efficacy, a sense of choice and impact) and enabling contexts (autonomy, work design, leader and team structures): empowerment is more strongly related to contextual than individual antecedents and is associated with better attitudes and performance. Much of the underlying theory is conceptual (psychology and sociology), and empirical tests of people's implicit theories of where agency comes from are scarce.",
+      "evidence_note": "No verified study found directly measuring 'implicit theories of agency' as lay beliefs; evidence is from agency theory (Bandura; Emirbayer & Mische) and empirical research on empowerment and autonomous motivation, which inform the construct.",
+      "studies": [
+        {
+          "authors": "Bandura, A.",
+          "year": 2001,
+          "title": "Social cognitive theory: An agentic perspective",
+          "venue": "Annual Review of Psychology, 52, 1-26",
+          "doi": "10.1146/annurev.psych.52.1.1",
+          "url": "https://doi.org/10.1146/annurev.psych.52.1.1",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Seminal account of human agency, including how personal agency operates within sociostructural influences and extends to proxy and collective agency.",
+          "finding": "Characterizes agency through intentionality, forethought, self-regulation and self-reflectiveness, notes that personal agency operates within a network of sociostructural influences, and distinguishes direct personal, proxy and collective agency."
+        },
+        {
+          "authors": "Emirbayer, M., & Mische, A.",
+          "year": 1998,
+          "title": "What is agency?",
+          "venue": "American Journal of Sociology, 103(4), 962-1023",
+          "doi": "10.1086/231294",
+          "url": "https://doi.org/10.1086/231294",
+          "design": "theoretical/sociological analysis",
+          "directness": "theoretical",
+          "relevance": "Structure-agency account that conceives agency as temporally embedded and interpenetrating with structure, informing beliefs about where agency comes from.",
+          "finding": "Conceptualizes agency as a temporally embedded process of social engagement informed by the past (iteration), oriented to the future (projectivity) and to the present (practical evaluation), and analyzes how these dimensions interpenetrate with forms of structure."
+        },
+        {
+          "authors": "Spreitzer, G. M.",
+          "year": 1995,
+          "title": "Psychological empowerment in the workplace: Dimensions, measurement, and validation",
+          "venue": "Academy of Management Journal, 38(5), 1442-1465",
+          "doi": "10.5465/256865",
+          "url": "https://doi.org/10.5465/256865",
+          "design": "scale development and validation in two samples",
+          "directness": "direct",
+          "relevance": "Operationalizes felt agency at work as four cognitions (meaning, competence, self-determination, impact) reflecting an active orientation to one's work role.",
+          "finding": "Defines psychological empowerment as four cognitions (meaning, competence, self-determination, impact) and validates a multidimensional measure, using second-order confirmatory factor analysis, in two samples."
+        },
+        {
+          "authors": "Seibert, S. E., Wang, G., & Courtright, S. H.",
+          "year": 2011,
+          "title": "Antecedents and consequences of psychological and team empowerment in organizations: A meta-analytic review",
+          "venue": "Journal of Applied Psychology, 96(5), 981-1003",
+          "doi": "10.1037/a0022676",
+          "url": "https://doi.org/10.1037/a0022676",
+          "design": "meta-analysis (142 articles, 151 samples)",
+          "directness": "direct",
+          "relevance": "Shows which conditions (individual versus contextual) enable people and teams to feel empowered and what follows.",
+          "finding": "Contextual antecedents (high-performance managerial practices, socio-political support, leadership, work design) were all positively related to psychological empowerment and, as a set, more strongly related than individual characteristics; empowerment was related to attitudinal and behavioral outcomes such as job satisfaction."
+        },
+        {
+          "authors": "Gagné, M., & Deci, E. L.",
+          "year": 2005,
+          "title": "Self-determination theory and work motivation",
+          "venue": "Journal of Organizational Behavior, 26(4), 331-362",
+          "doi": "10.1002/job.322",
+          "url": "https://doi.org/10.1002/job.322",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Applies self-determination theory to work, distinguishing autonomous from controlled motivation and the conditions that support autonomy.",
+          "finding": "Describes self-determination theory as a theory of work motivation, centered on the distinction between autonomous and controlled motivation and on differentiating extrinsic motivation by its degree of autonomy, and shows its relevance to organizational behavior."
+        },
+        {
+          "authors": "Kirkman, B. L., & Rosen, B.",
+          "year": 1999,
+          "title": "Beyond self-management: Antecedents and consequences of team empowerment",
+          "venue": "Academy of Management Journal, 42(1), 58-74",
+          "doi": "10.2307/256874",
+          "url": "https://doi.org/10.2307/256874",
+          "design": "field study of 111 work teams in four organizations",
+          "directness": "direct",
+          "relevance": "Identifies team-level conditions (leader actions, assigned responsibilities, HR policies, team social structure) that enable collective empowerment.",
+          "finding": "External leaders' actions, production/service responsibilities given to teams, team-based HR policies and team social structure enhanced team empowerment; more empowered teams were more productive and proactive and had higher customer service, job satisfaction and organizational and team commitment."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "title": "Philosophy of work design",
+      "synthesis": "Decades of work design research support the view that job and social characteristics (autonomy, meaningfulness, feedback, interdependence, support) explain substantial variance in motivation, attitudes and some performance outcomes, and the field is shifting toward relational, proactive and team-oriented perspectives. Direct empirical evidence on managers' beliefs about people's nature (McGregor's Theory X/Y) is thin: the main contribution found is a measurement paper.",
+      "evidence_note": "Managerial Theory X/Y beliefs have little verified empirical research beyond a scale-validation paper (McGregor's 1960 book was not independently verified and is not cited). Work-design evidence is strong but concerns job features' effects rather than managers' beliefs about them.",
+      "studies": [
+        {
+          "authors": "Hackman, J. R., & Oldham, G. R.",
+          "year": 1976,
+          "title": "Motivation through the design of work: Test of a theory",
+          "venue": "Organizational Behavior and Human Performance, 16(2), 250-279",
+          "doi": "10.1016/0030-5073(76)90016-7",
+          "url": "https://doi.org/10.1016/0030-5073(76)90016-7",
+          "design": "survey of 658 employees across 62 jobs in seven organizations",
+          "directness": "theoretical",
+          "relevance": "Foundational Job Characteristics Model of the job conditions that foster internal work motivation, a basis for beliefs about what conditions to create for others.",
+          "finding": "Proposed and tested a model in which job characteristics create psychological states (experienced meaningfulness, responsibility and knowledge of results) leading to internal motivation, moderated by individual growth need; results supported the model's validity."
+        },
+        {
+          "authors": "Humphrey, S. E., Nahrgang, J. D., & Morgeson, F. P.",
+          "year": 2007,
+          "title": "Integrating motivational, social, and contextual work design features: A meta-analytic summary and theoretical extension of the work design literature",
+          "venue": "Journal of Applied Psychology, 92(5), 1332-1356",
+          "doi": "10.1037/0021-9010.92.5.1332",
+          "url": "https://doi.org/10.1037/0021-9010.92.5.1332",
+          "design": "meta-analysis (259 studies, 219,625 participants)",
+          "directness": "direct",
+          "relevance": "Quantifies how motivational, social and work-context design features relate to worker attitudes and behaviors.",
+          "finding": "Fourteen work characteristics explained on average 43% of the variance in 19 worker attitudes and behaviors; social characteristics added incremental variance beyond motivational ones (e.g., 40% for organizational commitment) and work context added incremental variance in stress and job satisfaction."
+        },
+        {
+          "authors": "Parker, S. K., Morgeson, F. P., & Johns, G.",
+          "year": 2017,
+          "title": "One hundred years of work design research: Looking back and looking forward",
+          "venue": "Journal of Applied Psychology, 102(3), 403-420",
+          "doi": "10.1037/apl0000106",
+          "url": "https://doi.org/10.1037/apl0000106",
+          "design": "scientific-mapping review",
+          "directness": "theoretical",
+          "relevance": "Maps major work design perspectives and argues where work design thinking should go, including team-oriented and more contextualized approaches.",
+          "finding": "Identifies five work design perspectives (sociotechnical systems/autonomous work groups, job characteristics model, job demands-control, job demands-resources, role theory), notes contemporary integrative perspectives, and suggests the field should become broader, more contextualized and team-oriented."
+        },
+        {
+          "authors": "Grant, A. M., & Parker, S. K.",
+          "year": 2009,
+          "title": "Redesigning work design theories: The rise of relational and proactive perspectives",
+          "venue": "Academy of Management Annals, 3(1), 317-375",
+          "doi": "10.1080/19416520903047327",
+          "url": "https://doi.org/10.1080/19416520903047327",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Argues that work design should account for social interdependence and for employees' initiative, shaping what conditions managers should create for others.",
+          "finding": "Traces relational perspectives (jobs and roles as socially embedded given interdependence) and proactive perspectives (employees taking initiative amid uncertainty, and jobs structured to facilitate it) as two emerging directions for work design theory."
+        },
+        {
+          "authors": "Kopelman, R. E., Prottas, D. J., & Falk, D. W.",
+          "year": 2010,
+          "title": "Construct validation of a Theory X/Y behavior scale",
+          "venue": "Leadership & Organization Development Journal, 31(2), 120-135",
+          "doi": "10.1108/01437731011024385",
+          "url": "https://doi.org/10.1108/01437731011024385",
+          "design": "scale development and validation, survey of 512 working adults",
+          "directness": "direct",
+          "relevance": "Develops a measure of managerial Theory X/Y behaviors (McGregor), i.e. of managers' control-oriented versus trust-oriented stance toward employees' work.",
+          "finding": "A 26-item pool was reduced to 13 items by factor analysis, and correlational and regression analyses provided evidence of convergent and discriminant validity of the new measure, with test-retest reliability assessed in a longitudinal subsample."
+        }
+      ]
+    }
+  ]
+}

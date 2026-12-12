@@ -1,0 +1,653 @@
+{
+  "group": "structure_experience",
+  "dimensions": [
+    {
+      "n": 23,
+      "title": "Degree",
+      "synthesis": "People differ measurably in their chronic desire for structure and in their tolerance of ambiguity, and these differences relate to how they process information and to team-related attitudes. At the team/organization level, the evidence suggests that formalization is not uniformly good or bad: its effects depend on whether it is enabling or coercive, and on task stability and creativity demands. Direct evidence linking individual structure preference to team outcomes is thinner than evidence on structure itself.",
+      "evidence_note": "Individual-level 'preference for structure' studies tied to team outcomes are sparse; several entries are about structure/formalization at the team or organizational level (adjacent) rather than individual preference, and the ambiguity-acceptance study is from Six Sigma project settings.",
+      "studies": [
+        {
+          "authors": "Neuberg, S. L., & Newsom, J. T.",
+          "year": 1993,
+          "title": "Personal need for structure: Individual differences in the desire for simple structure",
+          "venue": "Journal of Personality and Social Psychology, 65(1), 113-131",
+          "doi": "10.1037/0022-3514.65.1.113",
+          "url": "https://doi.org/10.1037/0022-3514.65.1.113",
+          "design": "validated scale + 5 studies (lab/survey)",
+          "directness": "direct",
+          "relevance": "Validated measure of the chronic desire for simple structure; foundational for treating preference for structure as an individual difference that shapes how people organize information and meet requirements.",
+          "finding": "The Personal Need for Structure scale showed sufficient reliability and convergent/discriminant validity. Participants high in PNS organized social and nonsocial information in less complex ways, stereotyped others more, and completed their research requirements on time."
+        },
+        {
+          "authors": "Adler, P. S., & Borys, B.",
+          "year": 1996,
+          "title": "Two types of bureaucracy: Enabling and coercive",
+          "venue": "Administrative Science Quarterly, 41(1), 61-89",
+          "doi": "10.2307/2393986",
+          "url": "https://doi.org/10.2307/2393986",
+          "design": "theoretical/conceptual",
+          "directness": "theoretical",
+          "relevance": "Distinguishes enabling from coercive formalization, which is central to how explicit and prescriptive structure is experienced by employees.",
+          "finding": "Argues that whether formalization has positive or negative effects on employee attitudes depends on whether it enables employees to master their tasks or is a means for management to coerce effort and compliance."
+        },
+        {
+          "authors": "Bunderson, J. S., & Boumgarden, P.",
+          "year": 2010,
+          "title": "Structure and learning in self-managed teams: Why \"bureaucratic\" teams can be better learners",
+          "venue": "Organization Science, 21(3), 609-624",
+          "doi": "10.1287/orsc.1090.0483",
+          "url": "https://doi.org/10.1287/orsc.1090.0483",
+          "design": "field study of self-managed production teams",
+          "directness": "direct",
+          "relevance": "Tests how team structure (specialization, formalization, hierarchy) relates to team learning processes such as psychological safety, information sharing and conflict.",
+          "finding": "In self-managed production teams at a Fortune 100 high-tech firm, higher team structure was linked to learning and improvement, mediated (in a more complex pattern than anticipated) by psychological safety, information sharing and conflict frequency; higher structure was also associated with productivity improvements in a subsample. The authors frame this for teams dealing with stable tasks."
+        },
+        {
+          "authors": "Gilson, L. L., Mathieu, J. E., Shalley, C. E., & Ruddy, T. M.",
+          "year": 2005,
+          "title": "Creativity and standardization: Complementary or conflicting drivers of team effectiveness?",
+          "venue": "Academy of Management Journal, 48(3), 521-531",
+          "doi": "10.5465/AMJ.2005.17407916",
+          "url": "https://doi.org/10.5465/AMJ.2005.17407916",
+          "design": "field survey, 90 empowered service-technician teams",
+          "directness": "direct",
+          "relevance": "Examines how team use of standardized work practices relates to team effectiveness and whether it conflicts with creativity.",
+          "finding": "Creativity and standardization can be complementary: standardization moderated the relationship between creativity and both team performance and customer satisfaction, with different patterns for the two outcomes."
+        },
+        {
+          "authors": "Kirkman, B. L., Lowe, K. B., & Gibson, C. B.",
+          "year": 2006,
+          "title": "A quarter century of Culture's Consequences: A review of empirical research incorporating Hofstede's cultural values framework",
+          "venue": "Journal of International Business Studies, 37(3), 285-320",
+          "doi": "10.1057/palgrave.jibs.8400202",
+          "url": "https://doi.org/10.1057/palgrave.jibs.8400202",
+          "design": "systematic review (180 studies)",
+          "directness": "adjacent",
+          "relevance": "Reviews empirical work using Hofstede's uncertainty avoidance (comfort with ambiguity, preference for formal rules) and other values, including at the individual level, as predictors of work-related outcomes.",
+          "finding": "Reviews 180 studies (1980 to mid-2002) using Hofstede's framework to consolidate what is empirically verifiable, and discusses limitations and recommendations for future use of the framework."
+        },
+        {
+          "authors": "Hagen, M., & Park, S.",
+          "year": 2013,
+          "title": "Ambiguity acceptance as a function of project management: A new critical success factor",
+          "venue": "Project Management Journal, 44(2), 52-66",
+          "doi": "10.1002/pmj.21329",
+          "url": "https://doi.org/10.1002/pmj.21329",
+          "design": "survey, Six Sigma improvement project context",
+          "directness": "direct",
+          "relevance": "Measures acceptance of ambiguity among project team leaders and members in relation to project outcomes, bearing on tolerance for ambiguity in team work.",
+          "finding": "Found a significant positive relationship between ambiguity acceptance and customer and organizational outcomes for team leaders, and likewise for team members, in Six Sigma improvement projects."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "title": "Authority",
+      "synthesis": "Individual power-distance orientation changes how people react to leaders and to who gets to set rules: lower power-distance individuals tend to respond more strongly to fairness and voice, while high power-distance individuals show weaker reactions. Legitimacy research suggests rules are followed voluntarily when authority is seen as appropriate and fair. Evidence is mostly about power distance and reactions to authority; direct tests of who 'should' set team structure are thinner.",
+      "evidence_note": "Few studies directly test top-down vs. bottom-up rule-setting preferences; evidence is largely about power-distance orientation moderating reactions to authority and voice, plus one legitimacy review.",
+      "studies": [
+        {
+          "authors": "Kirkman, B. L., Chen, G., Farh, J.-L., Chen, Z. X., & Lowe, K. B.",
+          "year": 2009,
+          "title": "Individual power distance orientation and follower reactions to transformational leaders: A cross-level, cross-cultural examination",
+          "venue": "Academy of Management Journal, 52(4), 744-764",
+          "doi": "10.5465/amj.2009.43669971",
+          "url": "https://doi.org/10.5465/amj.2009.43669971",
+          "design": "multilevel field study (560 followers, 174 leaders; China and US)",
+          "directness": "direct",
+          "relevance": "Treats power distance as an individual-level belief about authority and shows it conditions how followers react to leadership and fairness of procedures.",
+          "finding": "Follower power distance orientation and shared perceptions of transformational leadership were positively related to procedural justice perceptions; the leadership-justice relationship was more positive when power distance orientation was lower. Procedural justice in turn linked to organizational citizenship behavior, and country differences did not significantly affect these relationships."
+        },
+        {
+          "authors": "Tyler, T. R.",
+          "year": 2006,
+          "title": "Psychological perspectives on legitimacy and legitimation",
+          "venue": "Annual Review of Psychology, 57, 375-400",
+          "doi": "10.1146/annurev.psych.57.102904.190038",
+          "url": "https://doi.org/10.1146/annurev.psych.57.102904.190038",
+          "design": "review",
+          "directness": "theoretical",
+          "relevance": "Explains why people defer to authorities' rules and decisions voluntarily, bearing on who is seen as having legitimate authority to set and change structure.",
+          "finding": "Defines legitimacy as the belief that an authority, institution or arrangement is appropriate, proper and just, leading people to follow decisions and rules voluntarily out of obligation rather than fear of punishment or expectation of reward."
+        },
+        {
+          "authors": "Brockner, J., Ackerman, G., Greenberg, J., Gelfand, M. J., Francesco, A. M., Chen, Z. X., Leung, K., Bierbrauer, G., Gomez, C., Kirkman, B. L., & Shapiro, D.",
+          "year": 2001,
+          "title": "Culture and procedural justice: The influence of power distance on reactions to voice",
+          "venue": "Journal of Experimental Social Psychology, 37(4), 300-315",
+          "doi": "10.1006/jesp.2000.1451",
+          "url": "https://doi.org/10.1006/jesp.2000.1451",
+          "design": "four studies (cross-national samples plus single-culture employee study)",
+          "directness": "direct",
+          "relevance": "Shows power-distance beliefs moderate how much lack of voice in decision processes reduces commitment.",
+          "finding": "Lower voice reduced organizational commitment more in low power distance cultures (US, Germany) than in high power distance cultures (China, Mexico, Hong Kong); a single-culture study found a similar interaction of voice and individuals' power distance beliefs on work attitudes and job performance."
+        },
+        {
+          "authors": "Farh, J.-L., Hackett, R. D., & Liang, J.",
+          "year": 2007,
+          "title": "Individual-level cultural values as moderators of perceived organizational support-employee outcome relationships in China: Comparing the effects of power distance and traditionality",
+          "venue": "Academy of Management Journal, 50(3), 715-729",
+          "doi": "10.5465/amj.2007.25530866",
+          "url": "https://doi.org/10.5465/amj.2007.25530866",
+          "design": "field study, 163 supervisor-subordinate dyads in China",
+          "directness": "adjacent",
+          "relevance": "Individual power distance orientation shapes how employees respond to organizational treatment, informing who they treat as legitimate authority.",
+          "finding": "Relationships between perceived organizational support and work outcomes were stronger for individuals scoring low (vs. high) on power distance or traditionality, and power distance was a stronger and more consistent moderator than traditionality."
+        },
+        {
+          "authors": "Kirkman, B. L., & Shapiro, D. L.",
+          "year": 2001,
+          "title": "The impact of cultural values on job satisfaction and organizational commitment in self-managing work teams: The mediating role of employee resistance",
+          "venue": "Academy of Management Journal, 44(3), 557-569",
+          "doi": "10.2307/3069370",
+          "url": "https://doi.org/10.2307/3069370",
+          "design": "field survey, 461 self-managing team members in four countries",
+          "directness": "direct",
+          "relevance": "Examines employee resistance to teams and to self-management (a shift in who governs work), as a function of cultural values, in relation to job attitudes.",
+          "finding": "Resistance (to teams or to self-management) mediated the relationships between employee cultural values and job satisfaction/organizational commitment, sometimes fully and sometimes partially depending on the type of resistance and value."
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "title": "Participation",
+      "synthesis": "Meta-analytic evidence indicates participation relates positively but modestly to satisfaction and performance, with effect sizes small enough to raise practical-significance concerns and sensitive to measurement (e.g., single-source self-reports). Voice is a robust driver of perceived procedural fairness, suggesting a distinct 'voice effect' beyond outcomes.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Wagner, J. A., III",
+          "year": 1994,
+          "title": "Participation's effects on performance and satisfaction: A reconsideration of research evidence",
+          "venue": "Academy of Management Review, 19(2), 312-330",
+          "doi": "10.2307/258707",
+          "url": "https://doi.org/10.2307/258707",
+          "design": "reanalysis of prior review plus comparison with 10 other reviews",
+          "directness": "direct",
+          "relevance": "Synthesizes evidence on how participation in decisions relates to performance and satisfaction.",
+          "finding": "Across 11 reviews, participation can have statistically significant effects on performance and satisfaction, but the average size of these effects is small enough to raise concerns about practical significance."
+        },
+        {
+          "authors": "Wagner, J. A., III, Leana, C. R., Locke, E. A., & Schweiger, D. M.",
+          "year": 1997,
+          "title": "Cognitive and motivational frameworks in U.S. research on participation: A meta-analysis of primary effects",
+          "venue": "Journal of Organizational Behavior, 18(1), 49-65",
+          "doi": "10.1002/(SICI)1099-1379(199701)18:1<49::AID-JOB789>3.0.CO;2-P",
+          "url": "https://doi.org/10.1002/(SICI)1099-1379(199701)18:1<49::AID-JOB789>3.0.CO;2-P",
+          "design": "meta-analysis (86 studies, 124 correlations)",
+          "directness": "direct",
+          "relevance": "Tests whether participation effects on performance and satisfaction differ by the conceptual framework (cognitive vs. motivational) underlying studies.",
+          "finding": "Noticeable differences emerged in participation-satisfaction findings, but these diminished substantially once research based on single-source self-reports was eliminated, which the authors interpret as consistent with percept-percept inflation."
+        },
+        {
+          "authors": "Wagner, J. A., III, & LePine, J. A.",
+          "year": 1999,
+          "title": "Effects of participation on performance and satisfaction: Additional meta-analytic evidence",
+          "venue": "Psychological Reports, 84(3), 719-725",
+          "doi": "10.2466/pr0.1999.84.3.719",
+          "url": "https://doi.org/10.2466/pr0.1999.84.3.719",
+          "design": "meta-analysis (75 correlations)",
+          "directness": "direct",
+          "relevance": "Examines whether different forms of workplace participation have different effects on performance and satisfaction.",
+          "finding": "Relationships between participation and performance, and between participation and satisfaction, were similar in size and direction across different types of participation; effect sizes for performance and satisfaction were generally similar to each other."
+        },
+        {
+          "authors": "Folger, R.",
+          "year": 1977,
+          "title": "Distributive and procedural justice: Combined impact of \"voice\" and improvement on experienced inequity",
+          "venue": "Journal of Personality and Social Psychology, 35(2), 108-119",
+          "doi": "10.1037/0022-3514.35.2.108",
+          "url": "https://doi.org/10.1037/0022-3514.35.2.108",
+          "design": "laboratory experiment (sixth-grade boys as workers)",
+          "directness": "adjacent",
+          "relevance": "Classic demonstration of the 'voice effect': having a say in a process affects fairness perceptions and satisfaction with the process.",
+          "finding": "Voice workers (who stated the pay they considered fair) expressed more satisfaction with the allocation process than mute workers; a constant pay sequence was perceived as fairer given voice than without voice."
+        },
+        {
+          "authors": "Colquitt, J. A., Conlon, D. E., Wesson, M. J., Porter, C. O. L. H., & Ng, K. Y.",
+          "year": 2001,
+          "title": "Justice at the millennium: A meta-analytic review of 25 years of organizational justice research",
+          "venue": "Journal of Applied Psychology, 86(3), 425-445",
+          "doi": "10.1037/0021-9010.86.3.425",
+          "url": "https://doi.org/10.1037/0021-9010.86.3.425",
+          "design": "meta-analysis (183 justice studies)",
+          "directness": "adjacent",
+          "relevance": "Reviews procedural justice (including process control/voice) and its relationships with commitment, citizenship behavior, evaluation of authority and performance.",
+          "finding": "Distributive, procedural, interpersonal and informational justice are moderately to highly related yet each adds incremental variance in fairness perceptions, with relationships to outcomes such as job satisfaction, organizational commitment, evaluation of authority, OCB, withdrawal and performance. The paper describes the process-control (voice) effect as one of the most replicated findings in the justice literature."
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "title": "Utility",
+      "synthesis": "Evidence points to a contingent picture: structure and explicit coordination help when tasks are stable, interdependent or error-critical, and can coexist with creativity rather than simply suppress it, but fast-changing or novel conditions require flexibility such as protocol departures. Findings on formalization and innovation are mixed and stage-dependent rather than uniformly negative.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Wageman, R.",
+          "year": 1995,
+          "title": "Interdependence and group effectiveness",
+          "venue": "Administrative Science Quarterly, 40(1), 145-180",
+          "doi": "10.2307/2393703",
+          "url": "https://doi.org/10.2307/2393703",
+          "design": "longitudinal quasi-experimental field study (Xerox service technician groups)",
+          "directness": "direct",
+          "relevance": "Tests how task and outcome interdependence design affects group functioning, i.e., when structuring work as collective vs. individual pays off.",
+          "finding": "Groups performed best when tasks and outcomes were either purely group-based or purely individual; hybrid designs fared worse. The study also examined individuals' autonomy preferences as a moderator of responses to interdependence."
+        },
+        {
+          "authors": "Okhuysen, G. A., & Bechky, B. A.",
+          "year": 2009,
+          "title": "Coordination in organizations: An integrative perspective",
+          "venue": "Academy of Management Annals, 3(1), 463-502",
+          "doi": "10.1080/19416520903047533",
+          "url": "https://doi.org/10.1080/19416520903047533",
+          "design": "literature review/theory",
+          "directness": "theoretical",
+          "relevance": "Integrates research on coordination mechanisms (routines, meetings, plans, schedules) and what they accomplish for interdependent work.",
+          "finding": "Proposes that coordination mechanisms affect organizational work by creating three integrative conditions: accountability, predictability and common understanding."
+        },
+        {
+          "authors": "Faraj, S., & Xiao, Y.",
+          "year": 2006,
+          "title": "Coordination in fast-response organizations",
+          "venue": "Management Science, 52(8), 1155-1169",
+          "doi": "10.1287/mnsc.1060.0526",
+          "url": "https://doi.org/10.1287/mnsc.1060.0526",
+          "design": "in-depth qualitative study of a medical trauma center",
+          "directness": "direct",
+          "relevance": "Shows how protocol-based coordination and flexible, dialogic coordination (including protocol breaking) are used under high uncertainty.",
+          "finding": "Argues from a trauma-center study that expertise coordination (reliance on protocols, communities of practice, plug-and-play teaming, knowledge sharing) manages distributed expertise, while dialogic coordination (epistemic contestation, joint sensemaking, cross-boundary intervention, protocol breaking) handles novel events; dialogic practices are highly contested."
+        },
+        {
+          "authors": "Gilson, L. L., Mathieu, J. E., Shalley, C. E., & Ruddy, T. M.",
+          "year": 2005,
+          "title": "Creativity and standardization: Complementary or conflicting drivers of team effectiveness?",
+          "venue": "Academy of Management Journal, 48(3), 521-531",
+          "doi": "10.5465/AMJ.2005.17407916",
+          "url": "https://doi.org/10.5465/AMJ.2005.17407916",
+          "design": "field survey, 90 empowered service-technician teams",
+          "directness": "direct",
+          "relevance": "Tests when standardized practices help or hinder creative team work in relation to performance and customer satisfaction.",
+          "finding": "Despite seemingly contradictory natures, creativity and standardized procedures can be complementary; standardization moderated the creativity-effectiveness relationship, with different patterns for team performance and customer satisfaction."
+        },
+        {
+          "authors": "Damanpour, F.",
+          "year": 1991,
+          "title": "Organizational innovation: A meta-analysis of effects of determinants and moderators",
+          "venue": "Academy of Management Journal, 34(3), 555-590",
+          "doi": "10.2307/256406",
+          "url": "https://doi.org/10.2307/256406",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "Meta-analyzes structural determinants of organizational innovation, relevant to when structure helps or hinders innovation.",
+          "finding": "Statistically significant associations with innovation were found for specialization, functional differentiation, professionalism, centralization, managerial attitude toward change, technical knowledge resources, administrative intensity, slack resources, and internal/external communication; moderators such as organization type and scope mattered more than innovation type or adoption stage. (Formalization is not among the determinants listed as significant in the abstract.)"
+        },
+        {
+          "authors": "Gully, S. M., Incalcaterra, K. A., Joshi, A., & Beaubien, J. M.",
+          "year": 2002,
+          "title": "A meta-analysis of team-efficacy, potency, and performance: Interdependence and level of analysis as moderators of observed relationships",
+          "venue": "Journal of Applied Psychology, 87(5), 819-832",
+          "doi": "10.1037/0021-9010.87.5.819",
+          "url": "https://doi.org/10.1037/0021-9010.87.5.819",
+          "design": "meta-analysis (67 studies, 256 effect sizes)",
+          "directness": "adjacent",
+          "relevance": "Shows task interdependence conditions how team beliefs relate to performance, supporting a contingency view of collective structure.",
+          "finding": "The team-efficacy-performance relationship was stronger when interdependence was high (rho = .45) than low (rho = .34); interdependence did not significantly moderate the potency-performance relationship."
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "title": "Conception",
+      "synthesis": "How people conceive of obligations and rules (as contracts, informal norms, role boundaries, or agreed team charters) shapes their behavior and reactions. Employees differ in how broadly they define role duties, psychological contracts are individual beliefs about reciprocal obligations, and explicit teamwork charters can help team performance over time when paired with good strategies. Direct tests of 'rule vs. commitment vs. experiment' mindsets are scarce.",
+      "evidence_note": "No study was found that directly measures the rule/commitment/experiment/scaffold framing; evidence is from adjacent constructs (psychological contracts, norms, role definitions, team charters).",
+      "studies": [
+        {
+          "authors": "Rousseau, D. M.",
+          "year": 1989,
+          "title": "Psychological and implied contracts in organizations",
+          "venue": "Employee Responsibilities and Rights Journal, 2(2), 121-139",
+          "doi": "10.1007/BF01384942",
+          "url": "https://doi.org/10.1007/BF01384942",
+          "design": "theoretical/conceptual",
+          "directness": "theoretical",
+          "relevance": "Foundational account of how individuals conceive of unwritten obligations at work.",
+          "finding": "Distinguishes psychological contracts (individual beliefs in reciprocal obligation between individual and organization) from implied contracts (mutual obligations at the level of the relationship), and describes their development, maintenance and violation."
+        },
+        {
+          "authors": "Morrison, E. W., & Robinson, S. L.",
+          "year": 1997,
+          "title": "When employees feel betrayed: A model of how psychological contract violation develops",
+          "venue": "Academy of Management Review, 22(1), 226-256",
+          "doi": "10.5465/amr.1997.9707180265",
+          "url": "https://doi.org/10.5465/amr.1997.9707180265",
+          "design": "theoretical model",
+          "directness": "theoretical",
+          "relevance": "Models the sensemaking by which employees interpret unmet obligations, i.e., how commitments are construed and when they feel violated.",
+          "finding": "Defines psychological contract as beliefs about reciprocal obligations and violation as the anger and betrayal felt when the organization is believed to have failed to fulfill obligations; outlines the sensemaking processes that precede violation and factors affecting them."
+        },
+        {
+          "authors": "Feldman, D. C.",
+          "year": 1984,
+          "title": "The development and enforcement of group norms",
+          "venue": "Academy of Management Review, 9(1), 47-53",
+          "doi": "10.5465/amr.1984.4277934",
+          "url": "https://doi.org/10.5465/amr.1984.4277934",
+          "design": "theoretical",
+          "directness": "theoretical",
+          "relevance": "Explains norms as informal rules and why groups enforce them, bearing on conceiving structure as shared expectations versus formal rules.",
+          "finding": "Argues groups bring under normative control only behaviors that ensure group survival, increase predictability of members' behavior, avoid embarrassing interpersonal situations, or express central group values; norms develop via explicit statements, critical events, primacy, or carry-over behaviors."
+        },
+        {
+          "authors": "Mathieu, J. E., & Rapp, T. L.",
+          "year": 2009,
+          "title": "Laying the foundation for successful team performance trajectories: The roles of team charters and performance strategies",
+          "venue": "Journal of Applied Psychology, 94(1), 90-103",
+          "doi": "10.1037/a0013257",
+          "url": "https://doi.org/10.1037/a0013257",
+          "design": "longitudinal study of 32 MBA student teams in a business simulation",
+          "directness": "direct",
+          "relevance": "Tests explicit team charters (a working-agreement artifact) as a foundation for teamwork and sustained team performance.",
+          "finding": "Teams with high-quality performance strategies outperformed those with poorer strategies; a significant charter-by-strategy interaction showed the highest sustained performance in teams high on both."
+        },
+        {
+          "authors": "Morrison, E. W.",
+          "year": 1994,
+          "title": "Role definitions and organizational citizenship behavior: The importance of the employee's perspective",
+          "venue": "Academy of Management Journal, 37(6), 1543-1567",
+          "doi": "10.5465/256798",
+          "url": "https://doi.org/10.5465/256798",
+          "design": "survey of 317 clerical workers",
+          "directness": "direct",
+          "relevance": "Shows employees differ in how broadly they define their job duties, i.e., how they construe what counts as required.",
+          "finding": "Employees differed in what they defined as in-role vs. extra-role behavior, related to commitment and social cues, and were more likely to display OCB if they defined the behavior as in-role; the boundary between in-role and extra-role was not clearly defined."
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "title": "Malleability",
+      "synthesis": "Evidence suggests structure is routinely adapted in practice: routines contain performative variation that can change them, employees sometimes break rules with prosocial intent, and proactive job crafting is linked to engagement and performance. But departing from rules has social costs (e.g., lower performance ratings in one study), and the need for adaptivity depends on uncertainty and interdependence.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Feldman, M. S., & Pentland, B. T.",
+          "year": 2003,
+          "title": "Reconceptualizing organizational routines as a source of flexibility and change",
+          "venue": "Administrative Science Quarterly, 48(1), 94-118",
+          "doi": "10.2307/3556620",
+          "url": "https://doi.org/10.2307/3556620",
+          "design": "theoretical",
+          "directness": "theoretical",
+          "relevance": "Reframes routines (structure) as both stable and changeable through people's performances.",
+          "finding": "Distinguishes the ostensive (structure) from the performative (specific actions) aspect of routines and argues their relationship creates ongoing opportunity for variation, selection and retention, so routines generate outcomes from apparent stability to considerable change."
+        },
+        {
+          "authors": "Morrison, E. W.",
+          "year": 2006,
+          "title": "Doing the job well: An investigation of pro-social rule breaking",
+          "venue": "Journal of Management, 32(1), 5-28",
+          "doi": "10.1177/0149206305277790",
+          "url": "https://doi.org/10.1177/0149206305277790",
+          "design": "two interview studies and a scenario-based experiment",
+          "directness": "direct",
+          "relevance": "Introduces rule breaking intended to benefit the organization or colleagues, and what predicts it.",
+          "finding": "Identified three types of pro-social rule breaking (to perform responsibilities more efficiently, to help a colleague, to give good customer service); in the experiment, likelihood of pro-social rule breaking was positively related to job autonomy, coworker behavior and risk-taking propensity."
+        },
+        {
+          "authors": "Dahling, J. J., Chau, S. L., Mayer, D. M., & Gregory, J. B.",
+          "year": 2012,
+          "title": "Breaking rules for the right reasons? An investigation of pro-social rule breaking",
+          "venue": "Journal of Organizational Behavior, 33(1), 21-42",
+          "doi": "10.1002/job.730",
+          "url": "https://doi.org/10.1002/job.730",
+          "design": "three studies (scale development and nomological network; supervisor and coworker ratings)",
+          "directness": "direct",
+          "relevance": "Develops a generalizable measure of pro-social rule breaking and tests how departures from rules are evaluated by others.",
+          "finding": "Pro-social rule breaking was negatively related to task performance ratings from both supervisors and coworkers despite its pro-social motivation."
+        },
+        {
+          "authors": "Rudolph, C. W., Katz, I. M., Lavigne, K. N., & Zacher, H.",
+          "year": 2017,
+          "title": "Job crafting: A meta-analysis of relationships with individual differences, job characteristics, and work outcomes",
+          "venue": "Journal of Vocational Behavior, 102, 112-138",
+          "doi": "10.1016/j.jvb.2017.05.008",
+          "url": "https://doi.org/10.1016/j.jvb.2017.05.008",
+          "design": "meta-analysis (122 samples, N = 35,670)",
+          "directness": "adjacent",
+          "relevance": "Quantifies how employees proactively reshape their jobs (demands and resources) and how that relates to outcomes.",
+          "finding": "Overall job crafting was strongly associated with proactive personality, promotion regulatory focus and work engagement; increasing challenging demands related to other-rated performance, and decreasing hindering demands related to turnover intentions."
+        },
+        {
+          "authors": "Griffin, M. A., Neal, A., & Parker, S. K.",
+          "year": 2007,
+          "title": "A new model of work role performance: Positive behavior in uncertain and interdependent contexts",
+          "venue": "Academy of Management Journal, 50(2), 327-347",
+          "doi": "10.5465/amj.2007.24634438",
+          "url": "https://doi.org/10.5465/amj.2007.24634438",
+          "design": "theory plus survey data (491 supervisors from 32 organizations; self-ratings n = 1,228 and 927)",
+          "directness": "direct",
+          "relevance": "Proposes that uncertainty determines whether roles can be formalized or must emerge via adaptive and proactive behavior.",
+          "finding": "Cross-classifying task, team member and organization member behaviors with proficiency, adaptivity and proactivity produced nine work role performance subdimensions, supported by supervisor and self-ratings."
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "title": "Accumulated experiences",
+      "synthesis": "Experiences of unmet obligations (psychological contract breach) are common and are associated with lower trust, satisfaction and performance, and with cynicism, which in turn tracks negative work attitudes. Shared experience working together improves coordination and team performance. Evidence on how past team experiences shape later teamwork preferences is limited and mostly from student samples.",
+      "evidence_note": "Evidence on prior team experience and later teamwork beliefs is thin and mostly from student samples; evidence on burnout-induced beliefs was not included.",
+      "studies": [
+        {
+          "authors": "Robinson, S. L., & Rousseau, D. M.",
+          "year": 1994,
+          "title": "Violating the psychological contract: Not the exception but the norm",
+          "venue": "Journal of Organizational Behavior, 15(3), 245-259",
+          "doi": "10.1002/job.4030150306",
+          "url": "https://doi.org/10.1002/job.4030150306",
+          "design": "two-wave longitudinal survey (N = 128 MBA alumni)",
+          "directness": "direct",
+          "relevance": "Shows how experienced violations of employer obligations relate to trust and attitudes.",
+          "finding": "A majority of respondents (54.8%) reported their employer had violated their psychological contract; violation correlated positively with turnover and negatively with trust, satisfaction and intentions to remain."
+        },
+        {
+          "authors": "Zhao, H., Wayne, S. J., Glibkowski, B. C., & Bravo, J.",
+          "year": 2007,
+          "title": "The impact of psychological contract breach on work-related outcomes: A meta-analysis",
+          "venue": "Personnel Psychology, 60(3), 647-680",
+          "doi": "10.1111/j.1744-6570.2007.00087.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2007.00087.x",
+          "design": "meta-analysis (51 studies)",
+          "directness": "direct",
+          "relevance": "Quantifies how experienced contract breach relates to mistrust, attitudes and performance.",
+          "finding": "Breach was related to all eight outcomes examined except actual turnover (including violation feelings, mistrust, job satisfaction, commitment, turnover intentions, OCB and in-role performance), with affect mediating effects on attitudes and effectiveness."
+        },
+        {
+          "authors": "Chiaburu, D. S., Peng, A. C., Oh, I.-S., Banks, G. C., & Lomeli, L. C.",
+          "year": 2013,
+          "title": "Antecedents and consequences of employee organizational cynicism: A meta-analysis",
+          "venue": "Journal of Vocational Behavior, 83(2), 181-197",
+          "doi": "10.1016/j.jvb.2013.03.007",
+          "url": "https://doi.org/10.1016/j.jvb.2013.03.007",
+          "design": "meta-analysis (9,186 individuals, 34 samples)",
+          "directness": "direct",
+          "relevance": "Examines cynicism toward organizations as a belief shaped by work experiences (e.g., psychological contract violation, support) and its link to attitudes and performance.",
+          "finding": "Studies employees' organizational cynicism as predicted by individual differences and by positive and negative work-environment aspects (e.g., organizational support, psychological contract violation), and as a predictor of attitudes and performance, and tests its predictive advantage over organizational trust."
+        },
+        {
+          "authors": "Dean, J. W., Jr., Brandes, P., & Dharwadkar, R.",
+          "year": 1998,
+          "title": "Organizational cynicism",
+          "venue": "Academy of Management Review, 23(2), 341",
+          "doi": "10.5465/amr.1998.533230",
+          "url": "https://doi.org/10.5465/amr.1998.533230",
+          "design": "conceptual review",
+          "directness": "theoretical",
+          "relevance": "Conceptualizes cynicism as an attitude formed through experience with organizations.",
+          "finding": "Introduces organizational cynicism as an attitude composed of beliefs, affect and behavioral tendencies toward an organization, reviews the literature on it, and proposes a research agenda."
+        },
+        {
+          "authors": "Reagans, R., Argote, L., & Brooks, D.",
+          "year": 2005,
+          "title": "Individual experience and experience working together: Predicting learning rates from knowing who knows what and knowing how to work together",
+          "venue": "Management Science, 51(6), 869-881",
+          "doi": "10.1287/mnsc.1050.0366",
+          "url": "https://doi.org/10.1287/mnsc.1050.0366",
+          "design": "field study of joint-replacement surgical teams in a teaching hospital",
+          "directness": "adjacent",
+          "relevance": "Tests how accumulated individual, organizational and shared team experience contribute to team performance and coordination.",
+          "finding": "Each kind of experience (individual, organizational, and experience working together) made a distinct contribution to team performance, measured as procedure completion time."
+        },
+        {
+          "authors": "Elmassah, S., Mostafa Bacheer, S., & James, G.",
+          "year": 2020,
+          "title": "What shapes students' perceptions of group work: Personality or past experience?",
+          "venue": "International Journal of Educational Management",
+          "doi": "10.1108/ijem-11-2019-0401",
+          "url": "https://doi.org/10.1108/ijem-11-2019-0401",
+          "design": "survey with SEM (N = 443 university students)",
+          "directness": "adjacent",
+          "relevance": "Tests whether past group experiences or personality shape perceptions of collaboration.",
+          "finding": "SEM results showed students' perceptions of group work were determined by their relevant past experiences, not by their personalities."
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "title": "Cultural and professional socialization",
+      "synthesis": "Socialization into organizations, occupations and national cultures shapes expectations about roles, norms and what 'teamwork' means. Evidence shows variation in teamwork metaphors across countries and organizations, and in strength of social norms across nations, as well as socialization tactics predicting newcomer adjustment. Direct links from specific socialized assumptions to collaboration outcomes are mostly indirect.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Bauer, T. N., Bodner, T., Erdogan, B., Truxillo, D. M., & Tucker, J. S.",
+          "year": 2007,
+          "title": "Newcomer adjustment during organizational socialization: A meta-analytic review of antecedents, outcomes, and methods",
+          "venue": "Journal of Applied Psychology, 92(3), 707-721",
+          "doi": "10.1037/0021-9010.92.3.707",
+          "url": "https://doi.org/10.1037/0021-9010.92.3.707",
+          "design": "meta-analysis (70 samples, N = 12,279)",
+          "directness": "direct",
+          "relevance": "Shows how organizational socialization tactics and information seeking shape role clarity, self-efficacy and social acceptance, and thereby attitudes and performance.",
+          "finding": "Adjustment (role clarity, self-efficacy, social acceptance) mediated the effects of socialization tactics and information seeking on outcomes (satisfaction, commitment, performance, intentions to remain, turnover); the results generally supported the model."
+        },
+        {
+          "authors": "Gibson, C. B., & Zellmer-Bruhn, M. E.",
+          "year": 2001,
+          "title": "Metaphors and meaning: An intercultural analysis of the concept of teamwork",
+          "venue": "Administrative Science Quarterly, 46(2), 274-303",
+          "doi": "10.2307/2667088",
+          "url": "https://doi.org/10.2307/2667088",
+          "design": "interview study, six multinational corporations in four geographic locations",
+          "directness": "direct",
+          "relevance": "Directly examines how national and organizational culture shape what people understand teamwork to be.",
+          "finding": "Five teamwork metaphors (military, sports, community, family, associates) were derived from interviews; their use varied across countries and organizations, revealing patterns of expectations about team roles, scope, membership and objectives."
+        },
+        {
+          "authors": "Gelfand, M. J., Raver, J. L., Nishii, L., Leslie, L. M., Lun, J., Lim, B. C., Duan, L., Almaliach, A., Ang, S., et al.",
+          "year": 2011,
+          "title": "Differences between tight and loose cultures: A 33-nation study",
+          "venue": "Science, 332(6033), 1100-1104",
+          "doi": "10.1126/science.1197754",
+          "url": "https://doi.org/10.1126/science.1197754",
+          "design": "33-nation survey (6,823 respondents) plus archival data",
+          "directness": "adjacent",
+          "relevance": "Characterizes societies by strength of norms and tolerance of deviance, relevant to the assumptions people absorb about following or bending rules.",
+          "finding": "Cultures differ in the strength of social norms and tolerance of deviant behavior, linked to ecological/historical threats, narrow vs. broad socialization in institutions, and psychological affordances (including need for structure)."
+        },
+        {
+          "authors": "Rosso, B. D., Dekas, K. H., & Wrzesniewski, A.",
+          "year": 2010,
+          "title": "On the meaning of work: A theoretical integration and review",
+          "venue": "Research in Organizational Behavior, 30, 91-127",
+          "doi": "10.1016/j.riob.2010.09.001",
+          "url": "https://doi.org/10.1016/j.riob.2010.09.001",
+          "design": "literature review/theory",
+          "directness": "theoretical",
+          "relevance": "Organizes sources of work meaning (including community and professional influences) and mechanisms by which work becomes meaningful.",
+          "finding": "Reviews the meaning-of-work literature, organizing it by major sources of meaning and by mechanisms through which work becomes meaningful, and proposes a framework of main pathways to meaningful work."
+        },
+        {
+          "authors": "Pratt, M. G., Rockmann, K. W., & Kaufmann, J. B.",
+          "year": 2006,
+          "title": "Constructing professional identity: The role of work and identity learning cycles in the customization of identity among medical residents",
+          "venue": "Academy of Management Journal, 49(2), 235-262",
+          "doi": "10.5465/amj.2006.20786060",
+          "url": "https://doi.org/10.5465/amj.2006.20786060",
+          "design": "six-year qualitative study of medical residents",
+          "directness": "adjacent",
+          "relevance": "Shows how occupational socialization shapes professional identity through mismatches between what people do and who they believe they are.",
+          "finding": "Identity construction was triggered by work-identity integrity violations, resolved through identity customization (enriching, patching, splinting) within interrelated identity and work learning cycles."
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "title": "Identity and narrative identity",
+      "synthesis": "Identity is a core lens for how people make sense of work and collaboration: narrative identity theory, sensemaking and identity-threat theory provide frameworks, while empirical work shows organizational identification correlates with many work attitudes and behaviors and that self-verification (others seeing you as you see yourself) can turn diversity from a liability into a benefit in groups. Narrative-identity research is largely outside work contexts.",
+      "evidence_note": "Narrative identity (McAdams) is not studied here in a team/work setting; it is included as a theoretical anchor. Weick and Petriglieri are conceptual rather than empirical.",
+      "studies": [
+        {
+          "authors": "McAdams, D. P.",
+          "year": 2001,
+          "title": "The psychology of life stories",
+          "venue": "Review of General Psychology, 5(2), 100-122",
+          "doi": "10.1037/1089-2680.5.2.100",
+          "url": "https://doi.org/10.1037/1089-2680.5.2.100",
+          "design": "review/theory",
+          "directness": "theoretical",
+          "relevance": "Seminal statement of narrative identity: people understand who they are through internalized, evolving self-stories.",
+          "finding": "Describes the life story model of identity, which asserts that people provide their lives with unity and purpose by constructing internalized and evolving narratives of the self, and integrates research on life stories across self-understanding, autobiographical memory, personality and culture."
+        },
+        {
+          "authors": "Weick, K. E., Sutcliffe, K. M., & Obstfeld, D.",
+          "year": 2005,
+          "title": "Organizing and the process of sensemaking",
+          "venue": "Organization Science, 16(4), 409-421",
+          "doi": "10.1287/orsc.1050.0133",
+          "url": "https://doi.org/10.1287/orsc.1050.0133",
+          "design": "theoretical",
+          "directness": "theoretical",
+          "relevance": "Frames how people turn circumstances into comprehended situations that inform identity and action in organizations.",
+          "finding": "Takes stock of sensemaking, describing it as the primary site where meanings materialize that inform and constrain identity and action, and calls for restating it as more action-oriented, more tied to organizing, and meshed with identity."
+        },
+        {
+          "authors": "Petriglieri, J. L.",
+          "year": 2011,
+          "title": "Under threat: Responses to and the consequences of threats to individuals' identities",
+          "venue": "Academy of Management Review, 36(4), 641-662",
+          "doi": "10.5465/amr.2009.0087",
+          "url": "https://doi.org/10.5465/amr.2009.0087",
+          "design": "theoretical model",
+          "directness": "theoretical",
+          "relevance": "Models how identity threats at work are appraised and how responses affect individuals and organizations.",
+          "finding": "Defines identity threat as an experience appraised as indicating potential harm to the value, meanings or enactment of an identity, and develops propositions on how individuals respond and the individual and organizational consequences."
+        },
+        {
+          "authors": "Polzer, J. T., Milton, L. P., & Swann, W. B., Jr.",
+          "year": 2002,
+          "title": "Capitalizing on diversity: Interpersonal congruence in small work groups",
+          "venue": "Administrative Science Quarterly, 47(2), 296-324",
+          "doi": "10.2307/3094807",
+          "url": "https://doi.org/10.2307/3094807",
+          "design": "longitudinal study of 83 work groups",
+          "directness": "direct",
+          "relevance": "Tests whether group members seeing each other as they see themselves (identity verification) moderates how diversity affects group outcomes.",
+          "finding": "Diversity tended to improve creative task performance in groups with high interpersonal congruence but undermined performance in groups with low congruence; similar interactions emerged for social integration, group identification and relationship conflict."
+        },
+        {
+          "authors": "Riketta, M.",
+          "year": 2005,
+          "title": "Organizational identification: A meta-analysis",
+          "venue": "Journal of Vocational Behavior, 66(2), 358-384",
+          "doi": "10.1016/j.jvb.2004.05.005",
+          "url": "https://doi.org/10.1016/j.jvb.2004.05.005",
+          "design": "meta-analysis (k = 96)",
+          "directness": "direct",
+          "relevance": "Quantifies how identifying with one's organization relates to work attitudes, behaviors and context variables.",
+          "finding": "Organizational identification was correlated with a wide range of work-related attitudes, behaviors and context variables, was empirically distinct from attitudinal organizational commitment, and the two most common measures produced very different results."
+        }
+      ]
+    }
+  ]
+}

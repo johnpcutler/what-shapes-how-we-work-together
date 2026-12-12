@@ -1,0 +1,509 @@
+{
+  "group": "individual",
+  "dimensions": [
+    {
+      "n": 1,
+      "title": "Dispositional traits",
+      "synthesis": "Meta-analytic evidence repeatedly links Big Five conscientiousness and agreeableness (and, in some studies, emotional stability) to cooperative work behaviour and to team performance, especially in interdependent, field-based teams. Effects are modest, vary with level of analysis (individual vs. team mean vs. variability) and setting, and extraversion/openness results are less consistent, so traits are better treated as tendencies that shape collaboration than as determinants.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Mount, M. K., Barrick, M. R., & Stewart, G. L.",
+          "year": 1998,
+          "title": "Five-Factor Model of personality and performance in jobs involving interpersonal interactions",
+          "venue": "Human Performance, 11(2-3), 145-165",
+          "doi": "10.1207/s15327043hup1102&3_3",
+          "url": "https://doi.org/10.1207/s15327043hup1102&3_3",
+          "design": "meta-analysis (11 studies, N = 1,586)",
+          "directness": "direct",
+          "relevance": "Tests whether Big Five traits predict performance in jobs requiring interaction with others, and whether teamwork (interdependent coworker) jobs differ from dyadic customer-service jobs.",
+          "finding": "Conscientiousness, Agreeableness, and Emotional Stability were positively related to performance in jobs involving interpersonal interactions; Emotional Stability and Agreeableness were more strongly related to performance in teamwork jobs than in dyadic service jobs."
+        },
+        {
+          "authors": "Barrick, M. R., Stewart, G. L., Neubert, M. J., & Mount, M. K.",
+          "year": 1998,
+          "title": "Relating member ability and personality to work-team processes and team effectiveness",
+          "venue": "Journal of Applied Psychology, 83(3), 377-391",
+          "doi": "10.1037/0021-9010.83.3.377",
+          "url": "https://doi.org/10.1037/0021-9010.83.3.377",
+          "design": "field study of 51 work teams (652 employees)",
+          "directness": "direct",
+          "relevance": "Links team members' personality (and ability) to team social cohesion, viability, and supervisor-rated team performance in real work teams.",
+          "finding": "Teams higher in general mental ability, conscientiousness, agreeableness, extraversion, and emotional stability received higher supervisor ratings of team performance; extraversion and emotional stability were associated with team viability through social cohesion."
+        },
+        {
+          "authors": "Peeters, M. A. G., van Tuijl, H. F. J. M., Rutte, C. G., & Reymen, I. M. M. J.",
+          "year": 2006,
+          "title": "Personality and team performance: a meta-analysis",
+          "venue": "European Journal of Personality, 20(5), 377-396",
+          "doi": "10.1002/per.588",
+          "url": "https://doi.org/10.1002/per.588",
+          "design": "meta-analysis (106-527 teams depending on trait)",
+          "directness": "direct",
+          "relevance": "Examines how team-level Big Five composition (mean level and within-team variability) relates to team performance.",
+          "finding": "Elevation in agreeableness (r = .24) and conscientiousness (r = .20) was positively related to team performance, and variability in both was negatively related (r = -.12 and -.24); extraversion elevation was not related. Results for emotional stability and openness differed between student and professional teams."
+        },
+        {
+          "authors": "Bell, S. T.",
+          "year": 2007,
+          "title": "Deep-level composition variables as predictors of team performance: A meta-analysis",
+          "venue": "Journal of Applied Psychology, 92(3), 595-615",
+          "doi": "10.1037/0021-9010.92.3.595",
+          "url": "https://doi.org/10.1037/0021-9010.92.3.595",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Unifies the team-composition literature on personality factors, values, and abilities as predictors of team performance, showing that setting (lab vs. field) matters.",
+          "finding": "Only negligible personality effects were found in lab settings, whereas in field studies team minimum agreeableness and team mean conscientiousness, openness to experience, collectivism, and preference for teamwork emerged as strong predictors of team performance."
+        },
+        {
+          "authors": "Ilies, R., Fulmer, I. S., Spitzmuller, M., & Johnson, M. D.",
+          "year": 2009,
+          "title": "Personality and citizenship behavior: The mediating role of job satisfaction",
+          "venue": "Journal of Applied Psychology, 94(4), 945-959",
+          "doi": "10.1037/a0013329",
+          "url": "https://doi.org/10.1037/a0013329",
+          "design": "meta-analytic path analysis",
+          "directness": "direct",
+          "relevance": "Connects agreeableness and conscientiousness to citizenship (helping/cooperative) behaviour, distinguishing behaviour aimed at individuals vs. the organization.",
+          "finding": "Agreeableness and conscientiousness had direct and indirect (via job satisfaction) effects on organizational citizenship behavior; agreeableness was more closely related to individual-targeted citizenship and conscientiousness to organization-targeted citizenship."
+        },
+        {
+          "authors": "Chiaburu, D. S., Oh, I.-S., Berry, C. M., Li, N., & Gardner, R. G.",
+          "year": 2011,
+          "title": "The five-factor model of personality traits and organizational citizenship behaviors: A meta-analysis",
+          "venue": "Journal of Applied Psychology, 96(6), 1140-1166",
+          "doi": "10.1037/a0024004",
+          "url": "https://doi.org/10.1037/a0024004",
+          "design": "meta-analysis (87 independent samples)",
+          "directness": "direct",
+          "relevance": "Relates all five trait dimensions to individual-directed, organization-directed, and change-oriented citizenship behaviour at work.",
+          "finding": "Emotional Stability, Extraversion, and Openness/Intellect showed incremental validity for citizenship over Conscientiousness and Agreeableness, and Openness and Agreeableness had stronger relationships with citizenship than with task performance."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Cognitive characteristics",
+      "synthesis": "Cognitive ability and motivation (need for cognition) relate to team outcomes mainly through how teams elaborate and coordinate information, and the effects are conditional: mean cognitive ability helps more in lab than in field teams, need for cognition appears to unlock the benefits of informational diversity, and diversity in cognitive style can hurt execution-focused work. Evidence on neurodiversity at work is largely conceptual and the neurodiversity paper here is a narrative review, so claims about collaboration benefits should be held loosely.",
+      "evidence_note": "Direct evidence on cognitive style and neurodiversity in collaboration is thinner and more conceptual than for other dimensions; the neurodiversity entry is a narrative review (no new data).",
+      "studies": [
+        {
+          "authors": "Cacioppo, J. T., Petty, R. E., Feinstein, J. A., & Jarvis, W. B. G.",
+          "year": 1996,
+          "title": "Dispositional differences in cognitive motivation: The life and times of individuals varying in need for cognition",
+          "venue": "Psychological Bulletin, 119(2), 197-253",
+          "doi": "10.1037/0033-2909.119.2.197",
+          "url": "https://doi.org/10.1037/0033-2909.119.2.197",
+          "design": "narrative review with meta-analytic tests",
+          "directness": "theoretical",
+          "relevance": "Seminal account of need for cognition, a stable tendency in how people seek out and process information, underpinning later work on how thinking styles shape team information use.",
+          "finding": "Need for cognition is the tendency to engage in and enjoy effortful cognitive endeavors; the review covers over 100 empirical studies, showing high-need individuals seek more information and react more positively to cognitively demanding tasks."
+        },
+        {
+          "authors": "Kearney, E., Gebert, D., & Voelpel, S. C.",
+          "year": 2009,
+          "title": "When and how diversity benefits teams: The importance of team members' need for cognition",
+          "venue": "Academy of Management Journal, 52(3), 581-598",
+          "doi": "10.5465/amj.2009.41331431",
+          "url": "https://doi.org/10.5465/amj.2009.41331431",
+          "design": "field study of 83 teams from eight organizations",
+          "directness": "direct",
+          "relevance": "Shows that team members' need for cognition conditions whether informational diversity helps or does not help team collaboration (information elaboration) and performance.",
+          "finding": "Age and educational-specialization diversity were positively related to elaboration of task-relevant information, team identification, and team performance when team need for cognition was high rather than low."
+        },
+        {
+          "authors": "Devine, D. J., & Philips, J. L.",
+          "year": 2001,
+          "title": "Do smarter teams do better: A meta-analysis of cognitive ability and team performance",
+          "venue": "Small Group Research, 32(5), 507-532",
+          "doi": "10.1177/104649640103200501",
+          "url": "https://doi.org/10.1177/104649640103200501",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Tests how members' cognitive ability, aggregated as mean, highest, lowest, and variability, relates to team performance.",
+          "finding": "Highest-member, lowest-member, and mean cognitive ability each showed moderate positive relationships with team performance (.21 to .29), dispersion of ability was essentially unrelated (-.03), and mean ability predicted performance better in lab (.37) than in field (.14) settings."
+        },
+        {
+          "authors": "Woolley, A. W., Chabris, C. F., Pentland, A., Hashmi, N., & Malone, T. W.",
+          "year": 2010,
+          "title": "Evidence for a collective intelligence factor in the performance of human groups",
+          "venue": "Science, 330(6004), 686-688",
+          "doi": "10.1126/science.1193147",
+          "url": "https://doi.org/10.1126/science.1193147",
+          "design": "two lab studies (699 people in groups of 2-5)",
+          "directness": "adjacent",
+          "relevance": "Investigates whether group performance across diverse tasks depends on members' individual intelligence or on social/interaction characteristics, informing how cognitive characteristics matter in collaboration.",
+          "finding": "A general collective intelligence factor explained group performance across tasks; it was not strongly correlated with average or maximum individual intelligence but was correlated with average social sensitivity, equality of conversational turn-taking, and proportion of females in the group."
+        },
+        {
+          "authors": "Aggarwal, I., & Woolley, A. W.",
+          "year": 2013,
+          "title": "Do you see what I see? The effect of members' cognitive styles on team processes and errors in task execution",
+          "venue": "Organizational Behavior and Human Decision Processes, 122(1), 92-99",
+          "doi": "10.1016/j.obhdp.2013.04.003",
+          "url": "https://doi.org/10.1016/j.obhdp.2013.04.003",
+          "design": "two lab studies (70 dyads; 64 teams)",
+          "directness": "direct",
+          "relevance": "Examines how members' cognitive styles (object vs. spatial visualization) and their heterogeneity affect team strategic focus, consensus, and errors.",
+          "finding": "Teams high in spatial visualization were more process-focused, which was associated with fewer errors; heterogeneity in cognitive style was negatively associated with strategic consensus, which was related to more errors (per the authors' dissertation summary of this paper)."
+        },
+        {
+          "authors": "Doyle, N.",
+          "year": 2020,
+          "title": "Neurodiversity at work: a biopsychosocial model and the impact on working adults",
+          "venue": "British Medical Bulletin, 135(1), 108-125",
+          "doi": "10.1093/bmb/ldaa021",
+          "url": "https://doi.org/10.1093/bmb/ldaa021",
+          "design": "narrative review (no new data)",
+          "directness": "theoretical",
+          "relevance": "Frames neurodivergent cognitive profiles at work as differences in person-environment fit and discusses adjustments, occupational performance, and inclusion.",
+          "finding": "Reviews literature suggesting neurominorities often show a 'spiky profile' of executive-function difficulties alongside neurocognitive strengths, argues that fit between person and environment matters, and notes there are very few studies evaluating the effectiveness of workplace adjustments."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Functional needs",
+      "synthesis": "Across large meta-analyses, work demands that are hindrances, a lack of job resources, and unmet needs for autonomy, competence, and relatedness are associated with exhaustion and disengagement, while resources, need satisfaction, and after-work recovery are associated with vigor, engagement, and well-being. Evidence on sensory and environmental conditions and on tailored accommodations for collaboration specifically is sparser and mostly adjacent.",
+      "evidence_note": "The environment/sensory strand is represented only by one adjacent field study of open-plan offices; direct evidence linking individual functional needs to collaboration beliefs is limited.",
+      "studies": [
+        {
+          "authors": "Van den Broeck, A., Vansteenkiste, M., De Witte, H., & Lens, W.",
+          "year": 2008,
+          "title": "Explaining the relationships between job characteristics, burnout, and engagement: The role of basic psychological need satisfaction",
+          "venue": "Work & Stress, 22(3), 277-294",
+          "doi": "10.1080/02678370802393672",
+          "url": "https://doi.org/10.1080/02678370802393672",
+          "design": "cross-sectional survey, SEM (N = 745 employees)",
+          "directness": "direct",
+          "relevance": "Tests whether satisfaction of basic psychological needs explains how job demands and resources (e.g., work pressure, social support) relate to exhaustion and vigour.",
+          "finding": "Basic need satisfaction partially explained the relationships from job demands to exhaustion and from job resources to vigour, and fully accounted for the relationship between job resources and exhaustion."
+        },
+        {
+          "authors": "Van den Broeck, A., Ferris, D. L., Chang, C.-H., & Rosen, C. C.",
+          "year": 2016,
+          "title": "A review of self-determination theory's basic psychological needs at work",
+          "venue": "Journal of Management, 42(5), 1195-1229",
+          "doi": "10.1177/0149206316632058",
+          "url": "https://doi.org/10.1177/0149206316632058",
+          "design": "meta-analytic review (99 studies, 119 samples)",
+          "directness": "direct",
+          "relevance": "Reviews antecedents and consequences of satisfaction of the needs for autonomy, competence, and relatedness at work, including relatedness with coworkers.",
+          "finding": "Reviewed 99 studies and concluded that the three needs are related but not redundant, each generally predicts unique variance, and averaging them into one overall score is inappropriate; also flags measurement cautions and the need to study need frustration and culture."
+        },
+        {
+          "authors": "Deci, E. L., Olafsen, A. H., & Ryan, R. M.",
+          "year": 2017,
+          "title": "Self-determination theory in work organizations: The state of a science",
+          "venue": "Annual Review of Organizational Psychology and Organizational Behavior, 4, 19-43",
+          "doi": "10.1146/annurev-orgpsych-032516-113108",
+          "url": "https://doi.org/10.1146/annurev-orgpsych-032516-113108",
+          "design": "review",
+          "directness": "theoretical",
+          "relevance": "Synthesizes SDT research on how workplaces that support competence, autonomy, and relatedness shape motivation, performance, and wellness, including links to leadership and job design.",
+          "finding": "Argues that all employees have basic psychological needs for competence, autonomy, and relatedness, and that environments supporting them promote autonomous motivation, high-quality performance, and wellness."
+        },
+        {
+          "authors": "Crawford, E. R., LePine, J. A., & Rich, B. L.",
+          "year": 2010,
+          "title": "Linking job demands and resources to employee engagement and burnout: A theoretical extension and meta-analytic test",
+          "venue": "Journal of Applied Psychology, 95(5), 834-848",
+          "doi": "10.1037/a0019364",
+          "url": "https://doi.org/10.1037/a0019364",
+          "design": "meta-analysis (64 samples)",
+          "directness": "direct",
+          "relevance": "Refines the job demands-resources model by separating challenge demands from hindrance demands in predicting engagement and burnout, informing what working conditions sustain people.",
+          "finding": "Job resources were positively related to engagement; challenge demands were positively and hindrance demands negatively related to engagement, while hindrance demands showed the stronger relationship with burnout among the demand types."
+        },
+        {
+          "authors": "Bennett, A. A., Bakker, A. B., & Field, J. G.",
+          "year": 2018,
+          "title": "Recovery from work-related effort: A meta-analysis",
+          "venue": "Journal of Organizational Behavior, 39(3), 262-275",
+          "doi": "10.1002/job.2217",
+          "url": "https://doi.org/10.1002/job.2217",
+          "design": "meta-analysis (54 samples, N = 26,592)",
+          "directness": "direct",
+          "relevance": "Quantifies how work characteristics and after-work recovery experiences (detachment, relaxation, mastery, control) jointly relate to fatigue and vigor, i.e., conditions for sustainable functioning.",
+          "finding": "Psychological detachment had a stronger negative relationship with fatigue than relaxation or control, control experiences had a stronger positive relationship with vigor, and adding recovery experiences explained up to 62% more variance in outcomes than work characteristics alone."
+        },
+        {
+          "authors": "Kinnunen, U., Feldt, T., Siltaloppi, M., & Sonnentag, S.",
+          "year": 2011,
+          "title": "Job demands-resources model in the context of recovery: Testing recovery experiences as mediators",
+          "venue": "European Journal of Work and Organizational Psychology, 20(6), 805-832",
+          "doi": "10.1080/1359432x.2010.524411",
+          "url": "https://doi.org/10.1080/1359432x.2010.524411",
+          "design": "survey study (527 employees)",
+          "directness": "direct",
+          "relevance": "Tests recovery as the mechanism linking job demands and resources to fatigue and work engagement.",
+          "finding": "Psychological detachment fully mediated the effects of job demands on fatigue at work, and mastery experiences partially mediated the effects of job resources on work engagement."
+        },
+        {
+          "authors": "Bernstein, E. S., & Turban, S.",
+          "year": 2018,
+          "title": "The impact of the 'open' workspace on human collaboration",
+          "venue": "Philosophical Transactions of the Royal Society B, 373(1753), 20170239",
+          "doi": "10.1098/rstb.2017.0239",
+          "url": "https://doi.org/10.1098/rstb.2017.0239",
+          "design": "two intervention-based field studies with wearable sensors and electronic communication data",
+          "directness": "adjacent",
+          "relevance": "Environmental/sensory conditions of the workspace changed how employees interacted; adjacent to individual environmental needs because it shows spatial design affects collaboration behaviour on average.",
+          "finding": "After moving to open office architectures, face-to-face interaction decreased significantly (approximately 70%) in both cases, with an associated increase in email and instant messaging."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Personal preferences",
+      "synthesis": "Preference for working in groups is associated with less social loafing and, when matched with task interdependence, with better satisfaction and performance, and team-average preference for teamwork predicts team performance in field studies. Fit research and growth-need-strength work suggest that matches between what people prefer or need and what the work provides are associated with better attitudes, though effects depend on the type of fit and are modest for some criteria.",
+      "evidence_note": "Five distinct studies found; Bell (2007) is also cited under dimension 1. Evidence on autonomy/structure preference specifically rests on one older meta-analysis (growth need strength).",
+      "studies": [
+        {
+          "authors": "Kristof-Brown, A. L., Zimmerman, R. D., & Johnson, E. C.",
+          "year": 2005,
+          "title": "Consequences of individuals' fit at work: A meta-analysis of person-job, person-organization, person-group, and person-supervisor fit",
+          "venue": "Personnel Psychology, 58(2), 281-342",
+          "doi": "10.1111/j.1744-6570.2005.00672.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2005.00672.x",
+          "design": "meta-analysis (172 studies)",
+          "directness": "direct",
+          "relevance": "Quantifies how fit between a person's characteristics/preferences and the job, organization, group, and supervisor relates to attitudes, performance, and withdrawal, including group-level fit.",
+          "finding": "Person-group fit had true-score correlations of .31 with job satisfaction, .42 with coworker satisfaction, .47 with group cohesion, and .19 with overall performance; the authors report broad generalizability of fit relationships across situations."
+        },
+        {
+          "authors": "Bell, S. T.",
+          "year": 2007,
+          "title": "Deep-level composition variables as predictors of team performance: A meta-analysis",
+          "venue": "Journal of Applied Psychology, 92(3), 595-615",
+          "doi": "10.1037/0021-9010.92.3.595",
+          "url": "https://doi.org/10.1037/0021-9010.92.3.595",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Includes team members' preference for teamwork as a deep-level composition variable predicting team performance.",
+          "finding": "In field studies, team mean preference for teamwork (along with collectivism, conscientiousness, and openness) emerged as a strong predictor of team performance."
+        },
+        {
+          "authors": "Stark, E. M., Shaw, J. D., & Duffy, M. K.",
+          "year": 2007,
+          "title": "Preference for group work, winning orientation, and social loafing behavior in groups",
+          "venue": "Group & Organization Management, 32(6), 699-723",
+          "doi": "10.1177/1059601106291130",
+          "url": "https://doi.org/10.1177/1059601106291130",
+          "design": "multilevel field study (367 individuals in 102 groups over 4 months)",
+          "directness": "direct",
+          "relevance": "Tests how personal preference for working in groups, along with task interdependence, predicts social loafing in groups.",
+          "finding": "Preference for group work was consistently and negatively related to social loafing (self-reported and peer rated), and this relationship was moderated by winning orientation and task interdependence."
+        },
+        {
+          "authors": "Shaw, J. D., Duffy, M. K., & Stark, E. M.",
+          "year": 2000,
+          "title": "Interdependence and preference for group work: Main and congruence effects on the satisfaction and performance of group members",
+          "venue": "Journal of Management, 26(2), 259-279",
+          "doi": "10.1177/014920630002600205",
+          "url": "https://doi.org/10.1177/014920630002600205",
+          "design": "longitudinal field study (four months, N = 328-432)",
+          "directness": "direct",
+          "relevance": "Tests preference-environment congruence: whether individuals' preference for group work matches the task and reward interdependence of their groups.",
+          "finding": "Task and reward interdependence and preference for group work were positively related to group-member satisfaction, and the interaction of task interdependence and preference for group work was significantly related to group-member performance."
+        },
+        {
+          "authors": "Loher, B. T., Noe, R. A., Moeller, N. L., & Fitzgerald, M. P.",
+          "year": 1985,
+          "title": "A meta-analysis of the relation of job characteristics to job satisfaction",
+          "venue": "Journal of Applied Psychology, 70(2), 280-289",
+          "doi": "10.1037/0021-9010.70.2.280",
+          "url": "https://doi.org/10.1037/0021-9010.70.2.280",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "Examines whether employees with higher growth need strength (a preference/need for enriched, autonomous, challenging work) respond more strongly to job enrichment.",
+          "finding": "Job characteristics showed a moderate relation to job satisfaction that was stronger for employees high in growth need strength (corrected r = .68 vs .38 for low GNS), with situational characteristics appearing more important for low-GNS employees."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Agentic disposition",
+      "synthesis": "Proactive personality is consistently associated with proactive behaviours at work such as taking charge, voice, and innovation, and with job performance and career outcomes, with effects working partly through role-breadth self-efficacy and felt responsibility. However, whether proactive tendencies translate into voice or benefit the individual depends on context such as perceived leader openness and psychological safety, and some results are mixed (e.g., voice was not predicted by proactive personality in one longitudinal study).",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Fuller, B., Jr., & Marler, L. E.",
+          "year": 2009,
+          "title": "Change driven by nature: A meta-analytic review of the proactive personality literature",
+          "venue": "Journal of Vocational Behavior, 75(3), 329-345",
+          "doi": "10.1016/j.jvb.2009.05.008",
+          "url": "https://doi.org/10.1016/j.jvb.2009.05.008",
+          "design": "meta-analysis (313 correlations, 107 studies)",
+          "directness": "direct",
+          "relevance": "Synthesizes how proactive personality relates to job performance, taking charge/voice, and career outcomes.",
+          "finding": "Proactive personality was positively related to objective and subjective career success, job performance, and taking charge/voice behavior; its relationship with supervisor-rated overall job performance was stronger than reported for any of the Big Five factors."
+        },
+        {
+          "authors": "Thomas, J. P., Whitman, D. S., & Viswesvaran, C.",
+          "year": 2010,
+          "title": "Employee proactivity in organizations: A comparative meta-analysis of emergent proactive constructs",
+          "venue": "Journal of Occupational and Organizational Psychology, 83(2), 275-300",
+          "doi": "10.1348/096317910X502359",
+          "url": "https://doi.org/10.1348/096317910X502359",
+          "design": "meta-analysis (103 independent samples)",
+          "directness": "direct",
+          "relevance": "Compares proactive personality, personal initiative, voice, and taking charge in relation to performance, attitudes, and social networking.",
+          "finding": "Proactivity showed significant correlations with performance, satisfaction, affective organizational commitment, and social networking, and the proactive constructs were differentiated from the Big Five, work experience, age, and general mental ability."
+        },
+        {
+          "authors": "Parker, S. K., Williams, H. M., & Turner, N.",
+          "year": 2006,
+          "title": "Modeling the antecedents of proactive behavior at work",
+          "venue": "Journal of Applied Psychology, 91(3), 636-652",
+          "doi": "10.1037/0021-9010.91.3.636",
+          "url": "https://doi.org/10.1037/0021-9010.91.3.636",
+          "design": "survey study of U.K. wire makers (N = 282), with rater validation for a subsample",
+          "directness": "direct",
+          "relevance": "Tests how personality and work-environment antecedents (autonomy, coworker trust, supervision) lead to proactive idea implementation and problem solving through cognitive-motivational mechanisms.",
+          "finding": "Proactive personality was associated with proactive work behavior via role breadth self-efficacy and flexible role orientation; job autonomy was linked via the same processes and directly, and coworker trust was linked via flexible role orientation."
+        },
+        {
+          "authors": "Morrison, E. W., & Phelps, C. C.",
+          "year": 1999,
+          "title": "Taking charge at work: Extrarole efforts to initiate workplace change",
+          "venue": "Academy of Management Journal, 42(4), 403-419",
+          "doi": "10.2307/257011",
+          "url": "https://doi.org/10.2307/257011",
+          "design": "survey study with self-report and coworker data (N = 275 white-collar employees)",
+          "directness": "direct",
+          "relevance": "Introduces 'taking charge' (discretionary behavior to effect functional organizational change) and tests what motivates it, including perceptions of management openness.",
+          "finding": "Taking charge, as reported by coworkers, was related to felt responsibility, self-efficacy, and perceptions of top management openness."
+        },
+        {
+          "authors": "Detert, J. R., & Burris, E. R.",
+          "year": 2007,
+          "title": "Leadership behavior and employee voice: Is the door really open?",
+          "venue": "Academy of Management Journal, 50(4), 869-884",
+          "doi": "10.5465/amj.2007.26279183",
+          "url": "https://doi.org/10.5465/amj.2007.26279183",
+          "design": "two-phase field study (3,149 employees and 223 managers in a restaurant chain)",
+          "directness": "adjacent",
+          "relevance": "Shows that employee voice, an agentic behavior, depends on perceptions of leader openness and psychological safety, beyond individual differences.",
+          "finding": "Managerial openness was more consistently related to improvement-oriented voice than transformational leadership, controlling for subordinate personality and satisfaction; the relationship was mediated by perceived psychological safety, and leadership behaviors had the strongest impact on the best-performing employees."
+        },
+        {
+          "authors": "Seibert, S. E., Kraimer, M. L., & Crant, J. M.",
+          "year": 2001,
+          "title": "What do proactive people do? A longitudinal model linking proactive personality and career success",
+          "venue": "Personnel Psychology, 54(4), 845-874",
+          "doi": "10.1111/j.1744-6570.2001.tb00234.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2001.tb00234.x",
+          "design": "two-year longitudinal study (180 employees and supervisors)",
+          "directness": "direct",
+          "relevance": "Tests which behaviors (innovation, political knowledge, career initiative, voice) mediate proactive personality's effects on career outcomes.",
+          "finding": "Proactive personality at Time 1 was positively related to innovation, political knowledge, and career initiative, but not voice, at Time 2; voice had a negative relationship with career progression."
+        },
+        {
+          "authors": "Chamberlin, M., Newton, D. W., & LePine, J. A.",
+          "year": 2017,
+          "title": "A meta-analysis of voice and its promotive and prohibitive forms: Identification of key associations, distinctions, and future research directions",
+          "venue": "Personnel Psychology, 70(1), 11-71",
+          "doi": "10.1111/peps.12185",
+          "url": "https://doi.org/10.1111/peps.12185",
+          "design": "meta-analysis (189 independent samples)",
+          "directness": "direct",
+          "relevance": "Maps dispositional, attitudinal, belief, leader, and contextual antecedents of voice and distinguishes promotive from prohibitive voice.",
+          "finding": "Constructive voice was associated with antecedents in five categories (dispositions, attitudes, emotions/beliefs, leader behavior, context), with personal initiative and felt responsibility among the dominant variables; promotive voice was positively associated with job performance and prohibitive voice negatively."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Self-efficacy",
+      "synthesis": "Self-efficacy shows a reliable positive relationship with work performance, and team-level efficacy/collective efficacy shows moderate, stronger-at-team-level relationships with team performance, particularly under high task interdependence. Evidence on individual self-efficacy and specific collaboration behaviours is more mixed: self-efficacy for teamwork predicts teamwork behaviour and knowledge sharing in several studies, but occupational self-efficacy was unrelated to help-seeking in one large panel study.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Bandura, A.",
+          "year": 1977,
+          "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+          "venue": "Psychological Review, 84(2), 191-215",
+          "doi": "10.1037/0033-295X.84.2.191",
+          "url": "https://doi.org/10.1037/0033-295X.84.2.191",
+          "design": "theoretical paper",
+          "directness": "theoretical",
+          "relevance": "Foundational theory defining self-efficacy expectations and how they shape whether people initiate and persist at behavior, the basis for work and team efficacy research.",
+          "finding": "Proposes that expectations of personal efficacy determine whether coping behavior will be initiated, how much effort will be expended, and how long it will be sustained, and that these expectations derive from performance accomplishments, vicarious experience, verbal persuasion, and physiological states."
+        },
+        {
+          "authors": "Stajkovic, A. D., & Luthans, F.",
+          "year": 1998,
+          "title": "Self-efficacy and work-related performance: A meta-analysis",
+          "venue": "Psychological Bulletin, 124(2), 240-261",
+          "doi": "10.1037/0033-2909.124.2.240",
+          "url": "https://doi.org/10.1037/0033-2909.124.2.240",
+          "design": "meta-analysis (114 studies, N = 21,616)",
+          "directness": "direct",
+          "relevance": "Quantifies how self-efficacy relates to work-related performance and how task complexity and study setting moderate the relationship.",
+          "finding": "The weighted average correlation between self-efficacy and work-related performance was .38, with significant heterogeneity that the authors examined by task complexity (low, medium, high) and setting (simulated lab vs. actual field)."
+        },
+        {
+          "authors": "Gully, S. M., Incalcaterra, K. A., Joshi, A., & Beaubien, J. M.",
+          "year": 2002,
+          "title": "A meta-analysis of team-efficacy, potency, and performance: Interdependence and level of analysis as moderators of observed relationships",
+          "venue": "Journal of Applied Psychology, 87(5), 819-832",
+          "doi": "10.1037/0021-9010.87.5.819",
+          "url": "https://doi.org/10.1037/0021-9010.87.5.819",
+          "design": "meta-analysis (67 studies, 256 effect sizes)",
+          "directness": "adjacent",
+          "relevance": "Team-level extension of self-efficacy: tests how shared efficacy beliefs relate to team performance and whether task interdependence matters.",
+          "finding": "Effect sizes were stronger at the team level (.39) than the individual level (.20); team-efficacy and potency related positively to performance (.41 and .37), and the team-efficacy-performance relationship was stronger when interdependence was high (.45) than low (.34)."
+        },
+        {
+          "authors": "Stajkovic, A. D., Lee, D., & Nyberg, A. J.",
+          "year": 2009,
+          "title": "Collective efficacy, group potency, and group performance: Meta-analyses of their relationships, and test of a mediation model",
+          "venue": "Journal of Applied Psychology, 94(3), 814-828",
+          "doi": "10.1037/a0015659",
+          "url": "https://doi.org/10.1037/a0015659",
+          "design": "meta-analysis (96 studies, 6,128 groups) plus SEM",
+          "directness": "adjacent",
+          "relevance": "Tests how shared confidence in the group's capability relates to group performance, including the role of task interdependence.",
+          "finding": "Collective efficacy was related to group performance (.35) and group potency to performance (.29) and to collective efficacy (.65); collective efficacy fully mediated the potency-performance relationship, and the relationship was stronger at higher levels of task interdependence."
+        },
+        {
+          "authors": "Tasa, K., Taggar, S., & Seijts, G. H.",
+          "year": 2007,
+          "title": "The development of collective efficacy in teams: A multilevel and longitudinal perspective",
+          "venue": "Journal of Applied Psychology, 92(1), 17-27",
+          "doi": "10.1037/0021-9010.92.1.17",
+          "url": "https://doi.org/10.1037/0021-9010.92.1.17",
+          "design": "longitudinal multilevel study of 50 self-managing student teams",
+          "directness": "direct",
+          "relevance": "Links individual self-efficacy for teamwork to observed individual teamwork behaviors and the subsequent formation of team collective efficacy and performance.",
+          "finding": "Self-efficacy for teamwork, task-relevant knowledge, and collective efficacy predicted individual teamwork behaviors (peer-rated); aggregated teamwork behavior was related to subsequent collective efficacy, which was significantly related to final team performance."
+        },
+        {
+          "authors": "Van Hootegem, A., & De Witte, H.",
+          "year": 2019,
+          "title": "Qualitative job insecurity and informal learning: A longitudinal test of occupational self-efficacy and psychological contract breach as mediators",
+          "venue": "International Journal of Environmental Research and Public Health, 16(10), 1847",
+          "doi": "10.3390/ijerph16101847",
+          "url": "https://doi.org/10.3390/ijerph16101847",
+          "design": "three-wave panel study (1,433 Belgian employees)",
+          "directness": "adjacent",
+          "relevance": "Examines whether occupational self-efficacy relates to information-, feedback-, and help-seeking behaviors from colleagues and supervisors.",
+          "finding": "Occupational self-efficacy was positively related to information-seeking and feedback-seeking from colleagues and from supervisors, but no significant relationship was found between occupational self-efficacy and help-seeking behavior."
+        },
+        {
+          "authors": "Safdar, M., Batool, S. H., & Mahmood, K.",
+          "year": 2020,
+          "title": "Relationship between self-efficacy and knowledge sharing: systematic review",
+          "venue": "Global Knowledge, Memory and Communication, 70(3), 254-271",
+          "doi": "10.1108/gkmc-11-2019-0139",
+          "url": "https://doi.org/10.1108/gkmc-11-2019-0139",
+          "design": "systematic review",
+          "directness": "adjacent",
+          "relevance": "Reviews empirical studies on whether self-efficacy influences sharing of knowledge with others, a collaboration behavior.",
+          "finding": "Concluded that the majority of reviewed studies found self-efficacy influenced knowledge sharing and confirmed a positive relationship between the two variables."
+        }
+      ]
+    }
+  ]
+}
