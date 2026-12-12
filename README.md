@@ -1,4 +1,4 @@
-# 40 Dimensions of Difference in How We Work Together
+# What Shapes How We Work Together
 
 A conceptual map of the factors that shape how people work together. Use these as lenses for inquiry, not labels for people.
 
