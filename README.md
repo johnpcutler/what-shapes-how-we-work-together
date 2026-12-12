@@ -4,4 +4,4 @@ A conceptual map of the factors that shape how people work together. Use these a
 
 **Live page:** https://johnpcutler.github.io/40-dimensions-of-collaboration/
 
-A single, dependency-free `index.html`: responsive, dark-mode aware, searchable, and filterable by category.
+A single, dependency-free `index.html`: responsive, light-themed, searchable, and filterable by category.
