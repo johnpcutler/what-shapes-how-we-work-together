@@ -1,0 +1,549 @@
+{
+  "group": "collective",
+  "dimensions": [
+    {
+      "n": 46,
+      "title": "Emergent norms",
+      "synthesis": "Theory and field/lab evidence agree that teams develop informal norms (e.g., cooperative or task norms) early, from members' prior scripts, critical events and group composition, and that these norms shape cooperation, helping and team outcomes. Evidence that norms interact with individual characteristics (personality, demographic difference, cooperative disposition) is consistent across several studies but comes from a small number of mostly lab/simulation or single-sample field designs, so it is suggestive rather than settled.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Feldman, D. C.",
+          "year": 1984,
+          "title": "The development and enforcement of group norms",
+          "venue": "Academy of Management Review, 9(1), 47-53",
+          "doi": "10.2307/258231",
+          "url": "https://doi.org/10.2307/258231",
+          "design": "theoretical paper",
+          "directness": "theoretical",
+          "relevance": "Seminal account of why groups enforce informal norms and how they emerge (explicit statements, critical events, primacy, carry-over behaviors); foundation for treating norms as an emergent collective property that governs collaboration.",
+          "finding": "Argues groups bring under normative control only behaviors that ensure group survival, increase predictability of members' behavior, avoid embarrassing interpersonal situations, or express central group values; norms develop via explicit statements by supervisors/co-workers, critical events, primacy, or carry-over behaviors from past situations."
+        },
+        {
+          "authors": "Bettenhausen, K., & Murnighan, J. K.",
+          "year": 1985,
+          "title": "The emergence of norms in competitive decision-making groups",
+          "venue": "Administrative Science Quarterly, 30(3), 350-372",
+          "doi": "10.2307/2392667",
+          "url": "https://doi.org/10.2307/2392667",
+          "design": "observational study of 19 decision-making groups used to build and illustrate a model",
+          "directness": "direct",
+          "relevance": "Shows norms emerging from members' individual past experiences (scripts) in newly formed groups; the similarity of members' scripts determines whether the basis for action is taken for granted or negotiated, i.e., an individual-by-collective interaction in how norms form.",
+          "finding": "Proposes a model in which uncertainty leads members to use scripts from past social settings; depending on script similarity, a common basis for action is either taken for granted or negotiated, and members either tacitly revise beliefs or overtly challenge the implied norm."
+        },
+        {
+          "authors": "Chatman, J. A., & Flynn, F. J.",
+          "year": 2001,
+          "title": "The influence of demographic heterogeneity on the emergence and consequences of cooperative norms in work teams",
+          "venue": "Academy of Management Journal, 44(5), 956-974",
+          "doi": "10.2307/3069440",
+          "url": "https://doi.org/10.2307/3069440",
+          "design": "two field/quasi-field studies (MBA student teams; officers in ten business units of a financial services firm), individual- and group-level",
+          "directness": "direct",
+          "relevance": "Interaction of individual characteristics and collective norms: how demographically different individuals perceive norms and how group demographic composition shapes the emergence of cooperative norms, which in turn affect team processes and effectiveness.",
+          "finding": "Greater demographic heterogeneity led to group norms emphasizing lower cooperation; this effect faded over time, and perceptions of norms among those more demographically different changed more (became more cooperative) with contact. Cooperative norms mediated the relationship between group composition and work outcomes."
+        },
+        {
+          "authors": "Gonzalez-Mule, E., DeGeest, D. S., McCormick, B. W., Seong, J. Y., & Brown, K. G.",
+          "year": 2014,
+          "title": "Can we get some cooperation around here? The mediating role of group norms on the relationship between team personality and individual helping behaviors",
+          "venue": "Journal of Applied Psychology, 99(5), 988-999",
+          "doi": "10.1037/a0037278",
+          "url": "https://doi.org/10.1037/a0037278",
+          "design": "multilevel field study of 102 R&D teams (regression and random coefficients modeling)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: links team personality composition (individual characteristics aggregated) to cooperative group norms and then to individual helping behavior - a direct test of personality x norms across levels.",
+          "finding": "High mean extraversion was positively related to individual helping behaviors through cooperative group norms; low variance on agreeableness and high variance on extraversion promoted helping, but only the extraversion effects were mediated by cooperative group norms."
+        },
+        {
+          "authors": "Chatman, J. A., & Barsade, S. G.",
+          "year": 1995,
+          "title": "Personality, organizational culture, and cooperation: Evidence from a business simulation",
+          "venue": "Administrative Science Quarterly, 40(3), 423-443",
+          "doi": "10.2307/2393792",
+          "url": "https://doi.org/10.2307/2393792",
+          "design": "experimental simulation (MBA students randomly assigned to collectivistic vs individualistic simulated-organization cultures)",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: person-by-norms test - disposition to cooperate x collectivistic/individualistic cultural norms - on coworker-rated cooperation. Norms were manipulated organization-wide culture rather than team-emergent, hence adjacent.",
+          "finding": "Cooperative subjects in collectivistic cultures were rated by coworkers as most cooperative and preferred team-contribution-based evaluation; cooperative people were more responsive to the cultural norms (larger difference in cooperative behavior across the two cultures) than individualistic people."
+        },
+        {
+          "authors": "Schmidt, J. A., Ogunfowora, B., & Bourdage, J. S.",
+          "year": 2012,
+          "title": "No person is an island: The effects of group characteristics on individual trait expression",
+          "venue": "Journal of Organizational Behavior, 33(7), 925-945",
+          "doi": "10.1002/job.781",
+          "url": "https://doi.org/10.1002/job.781",
+          "design": "multilevel field study (university football players, 40 groups; N = 225-252)",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: shows group-level characteristics (core group evaluations, group personality composition - a proxy for group climate/norms) moderating how individual conscientiousness and extraversion translate into performance and counterproductive behavior. Sports teams, and group evaluations are not norms per se, hence adjacent.",
+          "finding": "Core group evaluations moderated the relationships between individual conscientiousness and both performance and counterproductive behaviors; group conscientiousness composition moderated conscientiousness-performance and conscientiousness-counterproductive-behavior links; group extraversion composition moderated the extraversion-counterproductive-behavior link."
+        },
+        {
+          "authors": "Gelfand, M. J., Raver, J. L., Nishii, L., Leslie, L. M., Lun, J., Lim, B. C., ... Yamaguchi, S.",
+          "year": 2011,
+          "title": "Differences between tight and loose cultures: A 33-nation study",
+          "venue": "Science, 332(6033), 1100-1104",
+          "doi": "10.1126/science.1197754",
+          "url": "https://doi.org/10.1126/science.1197754",
+          "design": "cross-national study (33 nations), multilevel",
+          "directness": "adjacent",
+          "relevance": "Establishes norm strength and tolerance of deviance (tightness-looseness) as a measurable collective property linked to situational strength and individual psychological affordances (need for structure, prevention focus); national-level, not team-level, so informs the construct rather than team collaboration directly.",
+          "finding": "Distinguishes tight cultures (many strong norms, low tolerance of deviance) from loose ones; tightness-looseness is part of a multilevel system linking ecological/historical threats, institutions, strength of everyday situations, and micro-level psychological affordances (e.g., prevention self-guides, high regulatory strength, need for structure)."
+        },
+        {
+          "authors": "Cialdini, R. B., Reno, R. R., & Kallgren, C. A.",
+          "year": 1990,
+          "title": "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places",
+          "venue": "Journal of Personality and Social Psychology, 58(6), 1015-1026",
+          "doi": "10.1037/0022-3514.58.6.1015",
+          "url": "https://doi.org/10.1037/0022-3514.58.6.1015",
+          "design": "five field experiments (littering in public settings)",
+          "directness": "adjacent",
+          "relevance": "Foundational distinction between descriptive norms (what others do) and injunctive norms (what others approve) and the role of norm salience; non-work context, but informs which 'unwritten rules' drive behavior in collaboration.",
+          "finding": "Separating injunctive from descriptive norms and focusing attention on one type caused littering decisions to change only in accord with the then more salient type of norm."
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "title": "Group identity",
+      "synthesis": "Social-identity approaches consistently link stronger identification with a team or organization to motivation, cooperation and contextual performance, but conditionally (salience of the identity, whether performance serves the group's interest, norms of the group, and which focus/dimension of identification is measured). Experiments also show the cooperation effect of identification differs by individual social value orientation and, in one cross-cultural study, norms but not identity effects were moderated by cultural orientation, so the interaction evidence is real but mixed.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Ashforth, B. E., & Mael, F.",
+          "year": 1989,
+          "title": "Social identity theory and the organization",
+          "venue": "Academy of Management Review, 14(1), 20-39",
+          "doi": "10.2307/258189",
+          "url": "https://doi.org/10.2307/258189",
+          "design": "theoretical paper",
+          "directness": "theoretical",
+          "relevance": "Seminal application of social identity theory to organizations: defines identification as perceived oneness with a group and links it to group-congruent activity, intergroup relations and role conflict - the base of 'we-ness' and who counts as in-group.",
+          "finding": "Argues social identification is a perception of oneness with a group; stems from categorization, distinctiveness and prestige of the group, salience of outgroups and factors associated with group formation; and leads to identity-congruent activities, support for institutions embodying the identity, stereotypical perceptions of self and others, and outcomes traditionally associated with group formation."
+        },
+        {
+          "authors": "van Knippenberg, D.",
+          "year": 2000,
+          "title": "Work motivation and performance: A social identity perspective",
+          "venue": "Applied Psychology, 49(3), 357-371",
+          "doi": "10.1111/1464-0597.00020",
+          "url": "https://doi.org/10.1111/1464-0597.00020",
+          "design": "theoretical analysis with review of empirical studies",
+          "directness": "direct",
+          "relevance": "Reviews how identification with the collective relates to motivation and performance, including the boundary conditions (identity salience, performance seen as in the group's interest).",
+          "finding": "Concludes identification is positively related to work motivation, task performance and contextual performance to the extent that (a) social identity is salient and (b) high performance is perceived to be in the group's or organisation's interest."
+        },
+        {
+          "authors": "Riketta, M.",
+          "year": 2005,
+          "title": "Organizational identification: A meta-analysis",
+          "venue": "Journal of Vocational Behavior, 66(2), 358-384",
+          "doi": "10.1016/j.jvb.2004.05.005",
+          "url": "https://doi.org/10.1016/j.jvb.2004.05.005",
+          "design": "meta-analysis (k = 96)",
+          "directness": "direct",
+          "relevance": "Quantitative synthesis of how identification with the collective relates to work attitudes, behaviors and context variables; focuses on organizational rather than team identification.",
+          "finding": "Organizational identification correlated with a wide range of work-related attitudes, behaviors and context variables; it is empirically distinct from attitudinal organizational commitment, and the two most common measures (Mael scale and OIQ) produce very different results."
+        },
+        {
+          "authors": "van Dick, R., Wagner, U., Stellmacher, J., & Christ, O.",
+          "year": 2004,
+          "title": "The utility of a broader conceptualization of organizational identification: Which aspects really matter?",
+          "venue": "Journal of Occupational and Organizational Psychology, 77(2), 171-191",
+          "doi": "10.1348/096317904774202135",
+          "url": "https://doi.org/10.1348/096317904774202135",
+          "design": "questionnaire studies (515 German school teachers, cross-validated in 233 teachers and 358 bank accountants)",
+          "directness": "direct",
+          "relevance": "Addresses 'who counts as part of we': distinguishes foci (own career, team, organization, occupation) and dimensions (cognitive, affective, evaluative, behavioural) of identification and their differential links to work attitudes and behaviors.",
+          "finding": "Confirmatory factor analyses showed dimensions and foci of identification can be differentiated, and different aspects correlated differentially with different criteria; results were cross-validated in the two further samples."
+        },
+        {
+          "authors": "Ellemers, N., De Gilder, D., & Haslam, S. A.",
+          "year": 2004,
+          "title": "Motivating individuals and groups at work: A social identity perspective on leadership and group performance",
+          "venue": "Academy of Management Review, 29(3), 459-478",
+          "doi": "10.2307/20159054",
+          "url": "https://doi.org/10.2307/20159054",
+          "design": "theoretical paper with propositions",
+          "directness": "theoretical",
+          "relevance": "Integrates individual and group processes in work motivation via self-categorization; proposes that shared identity can energize joint work in teams but that effects on group performance depend on group norms and comparative context.",
+          "finding": "Argues social identity and self-categorization processes add understanding of work motivation by showing how individual and group processes interact; develops propositions on motivational processes underpinning leadership and group performance (e.g., collectives can be energized to work on joint tasks when common identity is salient)."
+        },
+        {
+          "authors": "van Knippenberg, D., van Knippenberg, B., De Cremer, D., & Hogg, M. A.",
+          "year": 2004,
+          "title": "Leadership, self, and identity: A review and research agenda",
+          "venue": "The Leadership Quarterly, 15(6), 825-856",
+          "doi": "10.1016/j.leaqua.2004.09.002",
+          "url": "https://doi.org/10.1016/j.leaqua.2004.09.002",
+          "design": "literature review",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: reviews evidence that follower self-construal (including collective vs personal/relational self) moderates the impact of leadership on follower attitudes and behavior - an individual-by-collective identity interaction; leadership-focused rather than team collaboration per se.",
+          "finding": "Review shows aspects of follower self-conception (self-construal, self-efficacy, self-esteem, self-consistency) may be affected by leadership and mediate its effects on follower behavior, and reports consistent evidence that follower self-construal moderates the impact of leadership on follower attitudes and behavior."
+        },
+        {
+          "authors": "De Cremer, D., van Knippenberg, D., van Dijk, E., & van Leeuwen, E.",
+          "year": 2008,
+          "title": "Cooperating if one's goals are collective-based: Social identification effects in social dilemmas as a function of goal transformation",
+          "venue": "Journal of Applied Social Psychology, 38(6), 1562-1579",
+          "doi": "10.1111/j.1559-1816.2008.00359.x",
+          "url": "https://doi.org/10.1111/j.1559-1816.2008.00359.x",
+          "design": "laboratory experiment (social dilemma)",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: tests whether group identification effects on cooperation depend on individual social value orientation (SVO) and why (shift to collective self vs expectations of others). Lab social dilemma, not an ongoing team.",
+          "finding": "The effect of the identification manipulation was moderated by social value orientation: identification influenced proselfs' cooperation more than prosocials' cooperation, and this was mediated by participants' sense of collective self rather than by their expectations of others."
+        },
+        {
+          "authors": "Chen, X.-P., Wasti, S. A., & Triandis, H. C.",
+          "year": 2007,
+          "title": "When does group norm or group identity predict cooperation in a public goods dilemma? The moderating effects of idiocentrism and allocentrism",
+          "venue": "International Journal of Intercultural Relations, 31(2), 259-276",
+          "doi": "10.1016/j.ijintrel.2006.02.004",
+          "url": "https://doi.org/10.1016/j.ijintrel.2006.02.004",
+          "design": "laboratory experiment (608 students in the US and China, 4-person groups, public goods dilemma)",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: tests individual cultural orientation (idiocentrism/allocentrism) as moderator of group norm and group identity effects on cooperation. Notably, moderation was found for norms but not for identity.",
+          "finding": "Idiocentrism and allocentrism moderated the relationship between perceived group norm and cooperation but not between group identity and cooperation; allocentrics cooperated more under a cooperative norm, whereas high idiocentrics cooperated less when perceiving a more cooperative norm."
+        },
+        {
+          "authors": "Kane, A. A., Argote, L., & Levine, J. M.",
+          "year": 2005,
+          "title": "Knowledge transfer between groups via personnel rotation: Effects of social identity and knowledge quality",
+          "venue": "Organizational Behavior and Human Decision Processes, 96(1), 56-71",
+          "doi": "10.1016/j.obhdp.2004.09.002",
+          "url": "https://doi.org/10.1016/j.obhdp.2004.09.002",
+          "design": "laboratory experiment (144 participants in three-person production groups, member rotation)",
+          "directness": "direct",
+          "relevance": "In-group/out-group collaboration: whether a rotating member counts as part of a shared superordinate identity affects whether the group learns from them, interacting with the quality of the knowledge offered.",
+          "finding": "Groups were more likely to adopt a rotator's production routine when they shared a superordinate social identity with that member and when the routine was superior; groups without a shared superordinate identity generally did not adopt the rotator's routine even when it was superior."
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "title": "Interaction patterns",
+      "synthesis": "Meta-analyses and field studies show that how teams communicate and coordinate (quality, type and structure of communication, teamwork quality, transition/action/interpersonal processes) predicts team performance and member satisfaction more strongly than raw frequency, and that timing/phase patterns shape when teams change course. Evidence on interactions with individual traits is thinner (e.g., extraversion composition shaping interaction styles in virtual teams) and mostly from single samples.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Marlow, S. L., Lacerenza, C. N., Paoletti, J., Burke, C. S., & Salas, E.",
+          "year": 2018,
+          "title": "Does team communication represent a one-size-fits-all approach?: A meta-analysis of team communication and performance",
+          "venue": "Organizational Behavior and Human Decision Processes, 144, 145-170",
+          "doi": "10.1016/j.obhdp.2017.08.001",
+          "url": "https://doi.org/10.1016/j.obhdp.2017.08.001",
+          "design": "meta-analysis (150 studies, 9,702 teams)",
+          "directness": "direct",
+          "relevance": "Directly measures communication patterns (quality vs frequency, type of communication) as correlates of team performance, with team characteristics as moderators.",
+          "finding": "Communication quality had a significantly stronger relationship with team performance than communication frequency; information elaboration had the strongest relationship with performance among communication types; familiar and face-to-face teams showed a stronger communication-performance relationship."
+        },
+        {
+          "authors": "Marks, M. A., Mathieu, J. E., & Zaccaro, S. J.",
+          "year": 2001,
+          "title": "A temporally based framework and taxonomy of team processes",
+          "venue": "Academy of Management Review, 26(3), 356-376",
+          "doi": "10.2307/259182",
+          "url": "https://doi.org/10.2307/259182",
+          "design": "theoretical paper (taxonomy)",
+          "directness": "theoretical",
+          "relevance": "Defines team processes (transition, action, interpersonal) as recurring episodic patterns of how teams coordinate and work together; the conceptual base for most subsequent process research.",
+          "finding": "Defines team process within a multiphase episodic framework related to goal accomplishment and advances a taxonomy of team process dimensions (ten dimensions in transition-phase, action-phase and interpersonal categories)."
+        },
+        {
+          "authors": "LePine, J. A., Piccolo, R. F., Jackson, C. L., Mathieu, J. E., & Saul, J. R.",
+          "year": 2008,
+          "title": "A meta-analysis of teamwork processes: Tests of a multidimensional model and relationships with team effectiveness criteria",
+          "venue": "Personnel Psychology, 61(2), 273-307",
+          "doi": "10.1111/j.1744-6570.2008.00114.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2008.00114.x",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Tests the Marks et al. process taxonomy empirically and relates teamwork processes to team performance, satisfaction, cohesion and potency, including task interdependence and team size as moderators.",
+          "finding": "Narrow teamwork processes loaded on three higher-order dimensions and a general factor; teamwork processes had positive relationships with team performance and member satisfaction, similar across dimensions, and were positively and strongly related to cohesion and potency; relationships depended somewhat on task interdependence and team size."
+        },
+        {
+          "authors": "Hoegl, M., & Gemuenden, H. G.",
+          "year": 2001,
+          "title": "Teamwork quality and the success of innovative projects: A theoretical concept and empirical evidence",
+          "venue": "Organization Science, 12(4), 435-449",
+          "doi": "10.1287/orsc.12.4.435.10635",
+          "url": "https://doi.org/10.1287/orsc.12.4.435.10635",
+          "design": "field study of 145 German software teams (575 members, leaders, managers), structural equation models",
+          "directness": "direct",
+          "relevance": "Defines and measures collaboration quality (communication, coordination, balance of member contributions, mutual support, effort, cohesion) as a team-level pattern and links it to performance and member outcomes.",
+          "finding": "Teamwork quality (as rated by team members) was significantly associated with team performance as rated by members, leaders and external managers (magnitude varied by rater perspective) and showed a strong association with members' personal success (work satisfaction and learning)."
+        },
+        {
+          "authors": "Gersick, C. J. G.",
+          "year": 1988,
+          "title": "Time and transition in work teams: Toward a new model of group development",
+          "venue": "Academy of Management Journal, 31(1), 9-41",
+          "doi": "10.2307/256496",
+          "url": "https://doi.org/10.2307/256496",
+          "design": "qualitative field study of eight naturally occurring teams across their life spans",
+          "directness": "direct",
+          "relevance": "Shows recurring temporal patterns in how teams approach work (inertia then mid-point transition) rather than universal stage sequences; relevant to how interaction patterns persist and change.",
+          "finding": "Teams progressed in a pattern of 'punctuated equilibrium', alternating inertia and revolution in behaviors and themes; every group underwent a major transition at the midpoint between first meeting and deadline, and progress seemed triggered more by awareness of time and deadlines than by completion of a set amount of work."
+        },
+        {
+          "authors": "Wu, L., Waber, B. N., Aral, S., Brynjolfsson, E., & Pentland, A.",
+          "year": 2008,
+          "title": "Mining face-to-face interaction networks using sociometric badges: Predicting productivity in an IT configuration task",
+          "venue": "Proceedings of the International Conference on Information Systems (ICIS) 2008, paper 127",
+          "doi": null,
+          "url": "https://aisel.aisnet.org/icis2008/127/",
+          "design": "field study with sociometric badges (one month of face-to-face interaction data on IT configuration specialists)",
+          "directness": "direct",
+          "relevance": "Objectively measured communication network patterns (rather than self-report) linked to productivity; conference paper (no DOI), verified via AIS eLibrary and OpenAlex.",
+          "finding": "In face-to-face networks, network cohesion was positively correlated with worker productivity (opposite to email networks), and cohesion was associated with even higher performance on complex tasks; the effect was much stronger in face-to-face networks than in physical-proximity networks."
+        },
+        {
+          "authors": "Balthazard, P., Potter, R. E., & Warren, J.",
+          "year": 2004,
+          "title": "Expertise, extraversion and group interaction styles as performance indicators in virtual teams",
+          "venue": "ACM SIGMIS Database, 35(1), 41-64",
+          "doi": "10.1145/968464.968469",
+          "url": "https://doi.org/10.1145/968464.968469",
+          "design": "study of 63 virtual teams (248 professional managers) performing an intellective task",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: links individual personality (extraversion) and expertise composition to emergent group interaction styles (constructive vs passive/defensive vs aggressive/defensive), which then predict contextual team outcomes.",
+          "finding": "Expertise and extraversion were curvilinearly related to group interactions and performance; high extraversion and higher between-member variation in extraversion led to less constructive and more passive/defensive interaction styles, and interaction styles primarily predicted contextual outcomes (solution acceptance, cohesion, effectiveness) while expertise was the best predictor of task performance."
+        },
+        {
+          "authors": "Patrashkova-Volzdoska, R. R., McComb, S. A., Green, S. G., & Compton, W. D.",
+          "year": 2003,
+          "title": "Examining a curvilinear relationship between communication frequency and team performance in cross-functional project teams",
+          "venue": "IEEE Transactions on Engineering Management, 50(3), 262-269",
+          "doi": "10.1109/tem.2003.817298",
+          "url": "https://doi.org/10.1109/tem.2003.817298",
+          "design": "field study of 60 cross-functional project teams",
+          "directness": "direct",
+          "relevance": "Tests whether more communication is always better by medium: frequency patterns of face-to-face, email and telephone contact versus team performance.",
+          "finding": "E-mail and face-to-face communication frequency were curvilinearly associated with team performance, but telephone communication was not; e-mail was the only medium whose use increased with distance."
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "title": "Psychological safety",
+      "synthesis": "Team psychological safety is the best-supported emergent state for learning, voice and performance in teams: a seminal field study, a meta-analysis and two major reviews converge on positive links with learning behavior, voice, performance and citizenship, with leader behavior as a key antecedent. Evidence on interactions with individual characteristics (personality, national culture/power distance) exists but is more fragmentary, and some of it is individual-level or single-sample.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Edmondson, A.",
+          "year": 1999,
+          "title": "Psychological safety and learning behavior in work teams",
+          "venue": "Administrative Science Quarterly, 44(2), 350-383",
+          "doi": "10.2307/2666999",
+          "url": "https://doi.org/10.2307/2666999",
+          "design": "multimethod field study of 51 work teams in a manufacturing company",
+          "directness": "direct",
+          "relevance": "Introduces and tests team psychological safety (shared belief that the team is safe for interpersonal risk taking) as a driver of team learning and performance.",
+          "finding": "Team psychological safety was associated with learning behavior while team efficacy was not (controlling for psychological safety); learning behavior mediated between team psychological safety and team performance; team structures (context support, leader coaching) and shared beliefs shaped outcomes."
+        },
+        {
+          "authors": "Edmondson, A. C., & Lei, Z.",
+          "year": 2014,
+          "title": "Psychological safety: The history, renaissance, and future of an interpersonal construct",
+          "venue": "Annual Review of Organizational Psychology and Organizational Behavior, 1, 23-43",
+          "doi": "10.1146/annurev-orgpsych-031413-091305",
+          "url": "https://doi.org/10.1146/annurev-orgpsych-031413-091305",
+          "design": "literature review",
+          "directness": "direct",
+          "relevance": "Integrates research on psychological safety at individual, group and organizational levels and its role in voice, teamwork, team learning and organizational learning.",
+          "finding": "Identifies psychological safety as a critical factor in understanding voice, teamwork, team learning and organizational learning, and reviews contributing factors and implications at the individual, team and organizational levels."
+        },
+        {
+          "authors": "Newman, A., Donohue, R., & Eva, N.",
+          "year": 2017,
+          "title": "Psychological safety: A systematic review of the literature",
+          "venue": "Human Resource Management Review, 27(3), 521-535",
+          "doi": "10.1016/j.hrmr.2017.01.001",
+          "url": "https://doi.org/10.1016/j.hrmr.2017.01.001",
+          "design": "systematic review",
+          "directness": "direct",
+          "relevance": "Reviews antecedents, outcomes and moderators of psychological safety at different levels of analysis and flags the need to integrate theory on how it develops.",
+          "finding": "Notes that empirical research on psychological safety's antecedents, outcomes and moderators at different levels of analysis has proliferated, reviews it, and highlights gaps and the need to integrate key theoretical perspectives to explain how psychological safety develops and influences work outcomes."
+        },
+        {
+          "authors": "Frazier, M. L., Fainshmidt, S., Klinger, R. L., Pezeshkan, A., & Vracheva, V.",
+          "year": 2017,
+          "title": "Psychological safety: A meta-analytic review and extension",
+          "venue": "Personnel Psychology, 70(1), 113-165",
+          "doi": "10.1111/peps.12183",
+          "url": "https://doi.org/10.1111/peps.12183",
+          "design": "meta-analysis (136 independent samples, >22,000 individuals, ~5,000 groups)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: examines whether national culture and research design alter validities in the psychological safety nomological network, and compares individual- vs group-level effects.",
+          "finding": "Presents the nomological network of antecedents and outcomes of psychological safety, compares relative antecedent effect sizes, tests whether psychological safety predicts task performance and OCB beyond leader relations and work engagement, examines moderation by national culture and research design, and compares individual- and group-level effect sizes (specific effect sizes not restated here)."
+        },
+        {
+          "authors": "Detert, J. R., & Burris, E. R.",
+          "year": 2007,
+          "title": "Leadership behavior and employee voice: Is the door really open?",
+          "venue": "Academy of Management Journal, 50(4), 869-884",
+          "doi": "10.5465/amj.2007.26279183",
+          "url": "https://doi.org/10.5465/amj.2007.26279183",
+          "design": "two-phase field study, 3,149 employees and 223 managers in a restaurant chain, multilevel",
+          "directness": "direct",
+          "relevance": "Links leader openness to speaking-up via perceived psychological safety while controlling for individual personality and demographic differences; also shows leader effects vary by employee performance level (a person-by-climate interaction).",
+          "finding": "Managerial openness was more consistently related to subordinate improvement-oriented voice than transformational leadership, given controls for individual differences in personality, satisfaction and demography; this relationship was mediated by perceived psychological safety, and leadership behaviors had the strongest impact on the voice of the best-performing employees."
+        },
+        {
+          "authors": "Baer, M., & Frese, M.",
+          "year": 2003,
+          "title": "Innovation is not enough: Climates for initiative and psychological safety, process innovations, and firm performance",
+          "venue": "Journal of Organizational Behavior, 24(1), 45-68",
+          "doi": "10.1002/job.179",
+          "url": "https://doi.org/10.1002/job.179",
+          "design": "organization-level field study of 47 mid-sized German companies",
+          "directness": "adjacent",
+          "relevance": "Organization-level (not team-level) psychological safety climate as a condition that determines whether process innovations pay off; shows safety as a moderating context.",
+          "finding": "Climates for initiative and psychological safety were positively related to firm performance (change in return on assets and firm goal achievement) and moderated the relation between process innovations and firm performance."
+        },
+        {
+          "authors": "Elsaied, M.",
+          "year": 2019,
+          "title": "Supportive leadership, proactive personality and employee voice behavior",
+          "venue": "American Journal of Business, 34(1), 2-18",
+          "doi": "10.1108/ajb-01-2017-0004",
+          "url": "https://doi.org/10.1108/ajb-01-2017-0004",
+          "design": "survey study, 268 employees and 56 supervisors in three Egyptian companies",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: examines individual proactive personality alongside supportive leadership as antecedents of voice with psychological safety as the mediating mechanism. Psychological safety is measured as employee perceptions (individual-level) in a single-country sample, so adjacent to the team-level construct.",
+          "finding": "Both supportive leadership and proactive personality had a positive and significant effect on voice behavior, and psychological safety fully mediated the relationships among supportive leadership, proactive personality and employee voice."
+        },
+        {
+          "authors": "Morrison, E. W.",
+          "year": 2023,
+          "title": "Employee voice and silence: Taking stock a decade later",
+          "venue": "Annual Review of Organizational Psychology and Organizational Behavior, 10, 79-107",
+          "doi": "10.1146/annurev-orgpsych-120920-054654",
+          "url": "https://doi.org/10.1146/annurev-orgpsych-120920-054654",
+          "design": "literature review",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: reviews voice research including how leader and employee personality/values and psychological safety combine (e.g., supervisor-subordinate congruence in proactive personality, shared low power-distance values) - sourced here from the review's own text.",
+          "finding": "Reports that supervisor-subordinate congruence in proactive personality (esp. when both high) related to higher psychological safety and thus more voice (citing Xu et al., 2019), that voice via trust was greater when supervisor and subordinate both held low power-distance values (citing Guzman & Fu, 2022), and more broadly that employees voice more when they perceive doing so to be safe and effective."
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "title": "Collective capabilities",
+      "synthesis": "Evidence from meta-analyses and field studies indicates that team-level cognitive and coordination capabilities (transactive memory systems, shared mental models/team cognition, a general 'collective intelligence' factor) predict team performance beyond behavioral and motivational dynamics. Research on individual-level inputs is mixed: the original collective intelligence study found it only weakly tied to individual intelligence and related to members' social sensitivity and turn-taking, whereas a later replication attempt attributed most group differences to individual IQ, so the individual-collective link remains contested.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Woolley, A. W., Chabris, C. F., Pentland, A., Hashmi, N., & Malone, T. W.",
+          "year": 2010,
+          "title": "Evidence for a collective intelligence factor in the performance of human groups",
+          "venue": "Science, 330(6004), 686-688",
+          "doi": "10.1126/science.1193147",
+          "url": "https://doi.org/10.1126/science.1193147",
+          "design": "two laboratory studies (699 people in groups of two to five)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: shows a group-level capability ('c') that is not strongly tied to members' average or maximum intelligence but relates to members' average social sensitivity, equality of conversational turn-taking and proportion of women.",
+          "finding": "Found converging evidence of a general collective intelligence factor explaining group performance across a wide variety of tasks; it was not strongly correlated with average or maximum individual intelligence but was correlated with average social sensitivity of members, equality in distribution of conversational turn-taking, and the proportion of females in the group."
+        },
+        {
+          "authors": "Bates, T. C., & Gupta, S.",
+          "year": 2017,
+          "title": "Smart groups of smart people: Evidence for IQ as the origin of collective intelligence in the performance of human groups",
+          "venue": "Intelligence, 60, 46-56",
+          "doi": "10.1016/j.intell.2016.11.004",
+          "url": "https://doi.org/10.1016/j.intell.2016.11.004",
+          "design": "three laboratory studies (312 people)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG / counter-evidence: tests how individual characteristics (IQ, theory-of-mind, turn-taking, gender mix) relate to group-level performance factor; important for calibrating the Woolley et al. claim.",
+          "finding": "Individual IQ accounted for around 80% of group-IQ differences; hypotheses that group IQ increases with number of women and with turn-taking were not supported; reading-the-mind-in-the-eyes performance was associated with individual IQ, and a structural model indicated it exerted no influence on the group-IQ latent factor."
+        },
+        {
+          "authors": "Engel, D., Woolley, A. W., Jing, L. X., Chabris, C. F., & Malone, T. W.",
+          "year": 2014,
+          "title": "Reading the mind in the eyes or reading between the lines? Theory of mind predicts collective intelligence equally well online and face-to-face",
+          "venue": "PLoS ONE, 9(12), e115212",
+          "doi": "10.1371/journal.pone.0115212",
+          "url": "https://doi.org/10.1371/journal.pone.0115212",
+          "design": "laboratory experiment (272 participants, 68 four-person groups, online vs face-to-face)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: links an individual-level capacity (theory of mind) to group-level collective intelligence and tests whether it holds under different communication conditions.",
+          "finding": "A collective intelligence factor characterized group performance about as well online as face-to-face, and the theory-of-mind measure was equally predictive of collective intelligence in online (text only) and face-to-face groups."
+        },
+        {
+          "authors": "Woolley, A. W., Aggarwal, I., & Malone, T. W.",
+          "year": 2015,
+          "title": "Collective intelligence and group performance",
+          "venue": "Current Directions in Psychological Science, 24(6), 420-424",
+          "doi": "10.1177/0963721415599543",
+          "url": "https://doi.org/10.1177/0963721415599543",
+          "design": "literature review",
+          "directness": "direct",
+          "relevance": "Reviews how group composition (members' skills, diversity, intelligence) and group interaction (structures, processes, norms) shape collective intelligence.",
+          "finding": "Reviews recent research on collective intelligence, defined as the ability of a group to perform a wide variety of tasks, focusing on two influences: group composition and group interaction (structures, processes and norms), and calls for research on social interventions and technological tools to enhance it."
+        },
+        {
+          "authors": "Lewis, K.",
+          "year": 2003,
+          "title": "Measuring transactive memory systems in the field: Scale development and validation",
+          "venue": "Journal of Applied Psychology, 88(4), 587-604",
+          "doi": "10.1037/0021-9010.88.4.587",
+          "url": "https://doi.org/10.1037/0021-9010.88.4.587",
+          "design": "scale development and validation (124 lab teams, 64 MBA consulting teams, 27 technology-company teams)",
+          "directness": "direct",
+          "relevance": "Provides the validated field measure (specialization, credibility, coordination) of a team's shared system for knowing who knows what, enabling research on this collective capability.",
+          "finding": "The 15-item scale was internally consistent, related to alternative measures and hypothesized causes and effects, and unrelated to theoretically distinct constructs, providing evidence of convergent, criterion-related and discriminant validity."
+        },
+        {
+          "authors": "Austin, J. R.",
+          "year": 2003,
+          "title": "Transactive memory in organizational groups: The effects of content, consensus, specialization, and accuracy on group performance",
+          "venue": "Journal of Applied Psychology, 88(5), 866-878",
+          "doi": "10.1037/0021-9010.88.5.866",
+          "url": "https://doi.org/10.1037/0021-9010.88.5.866",
+          "design": "field study of mature, continuing groups in a large apparel and sporting goods company (27 groups)",
+          "directness": "direct",
+          "relevance": "Tests transactive memory (knowledge stock, specialization, consensus, accuracy) as a collective capability in long-standing organizational groups, for both task and external-relationship knowledge.",
+          "finding": "A group's transactive memory system (knowledge stock, specialization, consensus, accuracy) was positively related to group goal performance, external group evaluations and internal group evaluations; the positive relationship held for both task and external relationship transactive memory systems."
+        },
+        {
+          "authors": "Zhang, Z.-X., Hempel, P. S., Han, Y.-L., & Tjosvold, D.",
+          "year": 2007,
+          "title": "Transactive memory system links work team characteristics and performance",
+          "venue": "Journal of Applied Psychology, 92(6), 1722-1730",
+          "doi": "10.1037/0021-9010.92.6.1722",
+          "url": "https://doi.org/10.1037/0021-9010.92.6.1722",
+          "design": "field study of 104 work teams in China (structural equation modeling)",
+          "directness": "direct",
+          "relevance": "Shows which team characteristics (task and cooperative goal interdependence, support for innovation) build transactive memory systems and how TMS carries them to performance, outside Western samples.",
+          "finding": "Task interdependence, cooperative goal interdependence and support for innovation were positively related to TMS, and TMS was related to team performance; TMS mediated the team characteristics-performance links."
+        },
+        {
+          "authors": "Ren, Y., & Argote, L.",
+          "year": 2011,
+          "title": "Transactive memory systems 1985-2010: An integrative framework of key dimensions, antecedents, and consequences",
+          "venue": "Academy of Management Annals, 5(1), 189-229",
+          "doi": "10.1080/19416520.2011.590300",
+          "url": "https://doi.org/10.1080/19416520.2011.590300",
+          "design": "systematic literature review (76 papers); not a quantitative meta-analysis",
+          "directness": "direct",
+          "relevance": "Integrates antecedents and consequences of transactive memory systems and discusses measurement, multidimensionality and extension to the organizational level.",
+          "finding": "Reviews 76 papers on transactive memory systems and summarizes findings in an integrative framework of antecedents and consequences; notes issues in measurement, the multidimensional nature of TMS, extension from the team to the organizational level, and calls for research on dynamic evolution of TMS."
+        },
+        {
+          "authors": "DeChurch, L. A., & Mesmer-Magnus, J. R.",
+          "year": 2010,
+          "title": "The cognitive underpinnings of effective teamwork: A meta-analysis",
+          "venue": "Journal of Applied Psychology, 95(1), 32-53",
+          "doi": "10.1037/a0017328",
+          "url": "https://doi.org/10.1037/a0017328",
+          "design": "meta-analysis (231 correlations from 65 independent studies)",
+          "directness": "direct",
+          "relevance": "Cumulates evidence on team cognition (shared mental models, transactive memory, etc.) as a collective capability linked to behavioral processes, motivational states and performance.",
+          "finding": "Team cognition had strong positive relationships with team behavioral process, motivational states and team performance, and explained significant incremental variance in team performance after controlling for behavioral and motivational dynamics; the nature of emergence, form and content of cognition, task interdependence and team type moderated the relationships."
+        }
+      ]
+    }
+  ]
+}

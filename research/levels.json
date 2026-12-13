@@ -1,0 +1,56 @@
+{
+  "relationships": {
+    "title": "Relationships between people",
+    "level": "The relationships",
+    "short": "Relationships",
+    "color": "#0891b2",
+    "items": [
+      [41, "Mutual trust", "How much do we trust each other, and what is that trust based on?"],
+      [42, "Shared history", "What have we been through together, and how does that history shape what we expect now?"],
+      [43, "Interdependence", "How much do we depend on each other to get our work done, and in what ways?"],
+      [44, "Power differentials", "Who holds more power in this relationship, and how does that shape what each of us says and does?"],
+      [45, "Expectations of each other", "What do we expect from one another, and how clearly have we shared those expectations?"]
+    ]
+  },
+  "collective": {
+    "title": "The collective: how the group works",
+    "level": "The collective",
+    "short": "Collective",
+    "color": "#16a34a",
+    "items": [
+      [46, "Emergent norms", "What unwritten rules have emerged about how we do things here?"],
+      [47, "Group identity", "How strongly do we see ourselves as a \u201cwe\u201d, and who counts as part of it?"],
+      [48, "Interaction patterns", "What recurring patterns shape how we communicate, coordinate, and decide together?"],
+      [49, "Psychological safety", "How safe is it for us to speak up, admit mistakes, and disagree?"],
+      [50, "Collective capabilities", "What can we do together that none of us could do alone, and what are we missing?"]
+    ]
+  },
+  "situation": {
+    "title": "The situation we are in",
+    "level": "The situation",
+    "short": "Situation",
+    "color": "#dc2626",
+    "items": [
+      [51, "Time pressure", "How much time do we have, and how does the clock change the way we work together?"],
+      [52, "Stakes", "What is at risk if this goes badly, and for whom?"],
+      [53, "Uncertainty", "How much of what we need to know is unknown or changing?"],
+      [54, "Novelty", "How new is this work, or this problem, to us?"],
+      [55, "Complexity", "How many interdependent parts, people, and considerations does this work involve?"],
+      [56, "Available resources", "What time, money, tools, information, and support do we actually have?"],
+      [57, "Nature of the work", "What kind of work is this, and what does it demand of the people doing it?"]
+    ]
+  },
+  "environment": {
+    "title": "The wider environment",
+    "level": "The wider environment",
+    "short": "Environment",
+    "color": "#475569",
+    "items": [
+      [58, "Incentives", "What does the system reward and punish, and how does that affect how we work together?"],
+      [59, "Organizational structures", "How do reporting lines, roles, teams, and processes shape who works with whom?"],
+      [60, "Institutional history", "What past decisions, reorganizations, and events does this organization carry, and how do they shape what is possible now?"],
+      [61, "Culture", "What values and assumptions in the wider organization or society shape what counts as normal here?"],
+      [62, "Economic pressures", "What market, funding, and economic forces press on us, and how do they filter down into our work?"]
+    ]
+  }
+}

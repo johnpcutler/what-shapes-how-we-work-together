@@ -1,0 +1,513 @@
+{
+  "group": "environment",
+  "dimensions": [
+    {
+      "n": 58,
+      "title": "Incentives",
+      "synthesis": "Across theory, meta-analyses and experiments, how rewards are structured shapes collaboration: cooperative or team-level reward structures generally support team performance and knowledge sharing on interdependent work, while individual competition, forced ranking and individual financial rewards are linked to less sharing and more knowledge hiding. Effects are contingent (task interdependence, team composition, perceived fairness), and several of the strongest studies are lab experiments or cross-sectional surveys, so causal and field generalisation should be treated cautiously.",
+      "evidence_note": "Gneezy & Rustichini ('Pay enough or don't pay at all') and Bloom/Michel-type team-pay studies were considered but not included because they were not verified in this pass; seven studies are included. Several knowledge-hiding studies are cross-sectional Chinese-sample surveys.",
+      "studies": [
+        {
+          "authors": "Kerr, S.",
+          "year": 1975,
+          "title": "On the folly of rewarding A, while hoping for B",
+          "venue": "Academy of Management Journal, 18(4), 769-783",
+          "doi": "10.2307/255378",
+          "url": "https://doi.org/10.2307/255378",
+          "design": "theoretical / illustrative cases",
+          "directness": "theoretical",
+          "relevance": "Seminal statement that reward systems steer behaviour toward what is rewarded rather than what is hoped for (e.g. rewarding individual output while hoping for teamwork); the conceptual root of the incentives dimension.",
+          "finding": "Presents illustrations from society and organizations of reward systems that 'pay off' for one behavior even though the rewarder hopes for another."
+        },
+        {
+          "authors": "Johnson, D. W., Maruyama, G., Johnson, R., Nelson, D., & Skon, L.",
+          "year": 1981,
+          "title": "Effects of cooperative, competitive, and individualistic goal structures on achievement: A meta-analysis",
+          "venue": "Psychological Bulletin, 89(1), 47-62",
+          "doi": "10.1037/0033-2909.89.1.47",
+          "url": "https://doi.org/10.1037/0033-2909.89.1.47",
+          "design": "meta-analysis (122 studies, 286 findings)",
+          "directness": "adjacent",
+          "relevance": "Compares incentive/goal structures that make people's outcomes positively interdependent, competitive, or independent; mostly educational samples, so it informs but does not directly measure workplace collaboration.",
+          "finding": "Cooperation was considerably more effective than interpersonal competition and individualistic efforts for achievement and productivity; cooperation with intergroup competition was also superior; interpersonal competition and individualistic efforts did not differ significantly."
+        },
+        {
+          "authors": "Beersma, B., Hollenbeck, J. R., Humphrey, S. E., Moon, H., Conlon, D. E., & Ilgen, D. R.",
+          "year": 2003,
+          "title": "Cooperation, competition, and team performance: Toward a contingency approach",
+          "venue": "Academy of Management Journal, 46(5), 572-590",
+          "doi": "10.2307/30040650",
+          "url": "https://doi.org/10.2307/30040650",
+          "design": "laboratory experiment (75 four-person teams)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT] Manipulates team reward structure and shows its effect depends on team composition (members' extroversion/agreeableness) and individual performance level, i.e. environment x individual characteristics interaction.",
+          "finding": "A competitive structure enhanced speed whereas a cooperative structure enhanced accuracy; teams with extroverted and agreeable members performed better under the cooperative structure, teams low on these orientations performed better under the competitive structure; reward structure had more impact on low performers."
+        },
+        {
+          "authors": "Deci, E. L., Koestner, R., & Ryan, R. M.",
+          "year": 1999,
+          "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+          "venue": "Psychological Bulletin, 125(6), 627-668",
+          "doi": "10.1037/0033-2909.125.6.627",
+          "url": "https://doi.org/10.1037/0033-2909.125.6.627",
+          "design": "meta-analysis (128 laboratory experiments)",
+          "directness": "adjacent",
+          "relevance": "[PERSON x ENVIRONMENT] Core evidence for incentives 'crowding out' intrinsic motivation: the reward environment changes the motivation people bring to a task. Not a collaboration outcome per se; informs how reward design may erode voluntary contribution.",
+          "finding": "Engagement-contingent, completion-contingent and performance-contingent rewards significantly undermined free-choice intrinsic motivation (d = -0.40, -0.36, -0.28); tangible and expected rewards undermined it, while positive feedback enhanced it."
+        },
+        {
+          "authors": "Garbers, Y., & Konradt, U.",
+          "year": 2014,
+          "title": "The effect of financial incentives on performance: A quantitative review of individual and team-based financial incentives",
+          "venue": "Journal of Occupational and Organizational Psychology, 87(1), 102-137",
+          "doi": "10.1111/joop.12039",
+          "url": "https://doi.org/10.1111/joop.12039",
+          "design": "meta-analysis (146 samples, n = 31,861; 30 team-based)",
+          "directness": "direct",
+          "relevance": "Directly compares individual vs team-based financial incentives and identifies team size, gender composition and distribution rule (equity vs equality) as moderators.",
+          "finding": "Individual incentives had a positive effect (g = 0.32) and team-based incentives a positive effect (g = 0.45), with equitably distributed rewards producing higher performance than equally distributed ones; the effect of team rewards depended on team size and gender composition."
+        },
+        {
+          "authors": "Zhang, Z., & Min, M.",
+          "year": 2021,
+          "title": "Organizational rewards and knowledge hiding: task attributes as contingencies",
+          "venue": "Management Decision, 59(10), 2385-2404",
+          "doi": "10.1108/md-02-2020-0150",
+          "url": "https://doi.org/10.1108/md-02-2020-0150",
+          "design": "time-lagged survey (186 knowledge workers, Chinese high-tech firms)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT-ish] Links type of reward (financial vs nonfinancial) to knowledge hiding and shows the link depends on task interdependence and complexity, i.e. incentive effects are contingent on work design.",
+          "finding": "Financial rewards were positively associated with knowledge hiding whereas nonfinancial rewards had a negative effect; task interdependence moderated the effects of rewards and the nonfinancial reward x task complexity interaction was negatively related to knowledge hiding."
+        },
+        {
+          "authors": "Loberg, L., Nüesch, S., & Foege, J. N.",
+          "year": 2021,
+          "title": "Forced distribution rating systems and team collaboration",
+          "venue": "Journal of Economic Behavior & Organization, 188, 18-35",
+          "doi": "10.1016/j.jebo.2021.04.035",
+          "url": "https://doi.org/10.1016/j.jebo.2021.04.035",
+          "design": "three real-effort experiments",
+          "directness": "direct",
+          "relevance": "Tests a rank-and-yank style evaluation system (an incentive structure) on team performance and knowledge sharing, with perceived justice as mechanism.",
+          "finding": "A forced distribution rating system increased speed when working alone but decreased speed when working in a team, and significantly decreased knowledge sharing within teams; it was perceived as unfair in collaborative settings but not when working alone."
+        }
+      ]
+    },
+    {
+      "n": 59,
+      "title": "Organizational structures",
+      "synthesis": "Structure shapes who exchanges knowledge with whom and how well: more diverse or boundary-spanning structures widen access to knowledge, hierarchy that is organized as cascading influence tends to help while steep or centralised hierarchy tends to raise conflict, and more formal structure can aid learning in stable team tasks. Effects are contingent on task type, knowledge complexity and context, and the evidence base is a mix of single-firm field studies, one meta-analysis and a practitioner article, so no single 'best structure' is supported.",
+      "evidence_note": "Eight sources are included. Burns & Stalker, Galbraith, Mintzberg and Tushman & Nadler (books/classics) were not individually verified in this pass and are not included; Cross, Rebele & Grant (2016) is a practitioner article with no DOI. The Damanpour meta-analysis concerns innovation, not collaboration directly.",
+      "studies": [
+        {
+          "authors": "Cummings, J. N.",
+          "year": 2004,
+          "title": "Work groups, structural diversity, and knowledge sharing in a global organization",
+          "venue": "Management Science, 50(3), 352-364",
+          "doi": "10.1287/mnsc.1030.0134",
+          "url": "https://doi.org/10.1287/mnsc.1030.0134",
+          "design": "field study (182 work groups, Fortune 500 telecom firm)",
+          "directness": "direct",
+          "relevance": "Operationalises structure as members' differences in location, function, reporting manager and business unit and links it to external knowledge sharing and performance.",
+          "finding": "External knowledge sharing was more strongly associated with group performance when work groups were more structurally diverse."
+        },
+        {
+          "authors": "Hansen, M. T.",
+          "year": 1999,
+          "title": "The search-transfer problem: The role of weak ties in sharing knowledge across organization subunits",
+          "venue": "Administrative Science Quarterly, 44(1), 82-111",
+          "doi": "10.2307/2667032",
+          "url": "https://doi.org/10.2307/2667032",
+          "design": "network study (120 projects across 41 divisions of one firm)",
+          "directness": "direct",
+          "relevance": "Shows how the pattern of ties between organizational subunits (a structural property) affects cross-unit knowledge sharing and that the effect depends on knowledge complexity (structure x task contingency).",
+          "finding": "Weak inter-unit ties helped a project team search for useful knowledge in other subunits but impeded the transfer of complex knowledge, which tends to require a strong tie; weak ties sped up projects when knowledge was not complex but slowed them down when it was highly complex."
+        },
+        {
+          "authors": "Damanpour, F.",
+          "year": 1991,
+          "title": "Organizational innovation: A meta-analysis of effects of determinants and moderators",
+          "venue": "Academy of Management Journal, 34(3), 555-590",
+          "doi": "10.5465/256406",
+          "url": "https://doi.org/10.5465/256406",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "Meta-analytic evidence on structural features (specialization, functional differentiation, centralization, communication) and organizational innovation; innovation is an organizational outcome of coordination rather than a collaboration measure.",
+          "finding": "Statistically significant associations with innovation were found for specialization, functional differentiation, professionalism, centralization, managerial attitude toward change, technical knowledge resources, administrative intensity, slack resources, and external and internal communication; organization type and innovation scope were better moderators than innovation type or adoption stage."
+        },
+        {
+          "authors": "Bunderson, J. S., & Boumgarden, P.",
+          "year": 2010,
+          "title": "Structure and learning in self-managed teams: Why 'bureaucratic' teams can be better learners",
+          "venue": "Organization Science, 21(3), 609-624",
+          "doi": "10.1287/orsc.1090.0483",
+          "url": "https://doi.org/10.1287/orsc.1090.0483",
+          "design": "field study of self-managed production teams (Fortune 100 high-tech firm)",
+          "directness": "direct",
+          "relevance": "Tests the claim that team structure (specialization, formalization, hierarchy) affects information sharing, conflict frequency and psychological safety; a counter-intuitive result for 'less structure is more collaborative' beliefs.",
+          "finding": "In self-managed teams with stable tasks, higher structure was associated with learning and improvement via psychological safety, information sharing and conflict frequency (a more complex mediation pattern than anticipated); higher structure was also associated with productivity improvements in a subsample."
+        },
+        {
+          "authors": "Bunderson, J. S., van der Vegt, G. S., Cantimur, Y., & Rink, F.",
+          "year": 2016,
+          "title": "Different views of hierarchy and why they matter: Hierarchy as inequality or as cascading influence",
+          "venue": "Academy of Management Journal, 59(4), 1265-1289",
+          "doi": "10.5465/amj.2014.0601",
+          "url": "https://doi.org/10.5465/amj.2014.0601",
+          "design": "field study (75 teams in 56 organizations)",
+          "directness": "direct",
+          "relevance": "Distinguishes forms of hierarchy within teams and links them to conflict, performance and satisfaction, with task complexity as moderator.",
+          "finding": "Acyclicity in influence relations reduced conflict and enhanced group performance and member satisfaction, whereas centralization and steepness had negative effects on conflict, performance and satisfaction, particularly in groups performing complex tasks."
+        },
+        {
+          "authors": "Srikanth, K., & Puranam, P.",
+          "year": 2011,
+          "title": "Integrating distributed work: comparing task design, communication, and tacit coordination mechanisms",
+          "venue": "Strategic Management Journal, 32(8), 849-875",
+          "doi": "10.1002/smj.908",
+          "url": "https://doi.org/10.1002/smj.908",
+          "design": "survey of 126 offshored business processes",
+          "directness": "direct",
+          "relevance": "Examines how organizational design choices (task design/modularity, communication channels, tacit coordination mechanisms) manage cross-boundary interdependence.",
+          "finding": "Interdependence between offshored and onshore processes can lower performance and investing in coordination mechanisms ameliorated this impact; tacit coordination mechanisms were distinct from building communication channels or modularizing processes."
+        },
+        {
+          "authors": "Willem, A., & Buelens, M.",
+          "year": 2009,
+          "title": "Knowledge sharing in inter-unit cooperative episodes: The impact of organizational structure dimensions",
+          "venue": "International Journal of Information Management, 29(2), 151-160",
+          "doi": "10.1016/j.ijinfomgt.2008.06.004",
+          "url": "https://doi.org/10.1016/j.ijinfomgt.2008.06.004",
+          "design": "questionnaire in two companies",
+          "directness": "direct",
+          "relevance": "Tests classic structural dimensions (coordination, centralization, formalization, specialization) against knowledge sharing; a null/contingent result useful for calibration.",
+          "finding": "Expected relationships such as a negative effect of centralization or a positive effect of lower formalization were not found; interdependency and knowledge complexity (from specialization) interacted with coordination, and the organization-specific context influenced coordination's potential for knowledge sharing."
+        },
+        {
+          "authors": "Cross, R., Rebele, R., & Grant, A.",
+          "year": 2016,
+          "title": "Collaborative overload",
+          "venue": "Harvard Business Review, January-February 2016 (practitioner article; no DOI)",
+          "doi": null,
+          "url": "https://hbr.org/2016/01/collaborative-overload",
+          "design": "practitioner article drawing on the authors' organizational network data (>300 organizations)",
+          "directness": "adjacent",
+          "relevance": "Describes how organizational design and norms concentrate collaborative demands on a few people; labelled as practitioner (non-peer-reviewed) evidence.",
+          "finding": "Per the publisher's summary, the authors report that time spent in collaborative activities has grown by 50% or more, that 20%-35% of value-added collaboration comes from only 3%-5% of employees, and that this lopsidedness is linked to performance problems and burnout/turnover risk."
+        }
+      ]
+    },
+    {
+      "n": 60,
+      "title": "Institutional history",
+      "synthesis": "Theory (imprinting, path dependence, routines) argues that past events leave durable traces in what an organization can do now, and longitudinal field studies show that a history of poorly managed or repeated change is associated with distrust, cynicism, change fatigue and turnover, which plausibly undermines cooperation. Direct tests of history effects on collaboration behaviour itself (as opposed to attitudes toward change) are thin, and much of the evidence is single-organization and attitudinal.",
+      "evidence_note": "Evidence on collaboration outcomes specifically is thin: the empirical studies measure change attitudes (trust, cynicism, commitment, turnover), not collaboration behaviour. Meyer & Rowan, DiMaggio & Powell and Walsh & Ungson were not verified in this pass and are not included. Eight studies are included.",
+      "studies": [
+        {
+          "authors": "Marquis, C., & Tilcsik, A.",
+          "year": 2013,
+          "title": "Imprinting: Toward a multilevel theory",
+          "venue": "Academy of Management Annals, 7(1), 195-245",
+          "doi": "10.1080/19416520.2013.766076",
+          "url": "https://doi.org/10.1080/19416520.2013.766076",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Defines how conditions during brief sensitive periods leave lasting marks on organizations, subunits, routines and individuals; the conceptual basis for treating founding/early history as an environmental force.",
+          "finding": "Offers a definition of imprinting (sensitive periods, reflection of environment, persistence despite later change) distinct from path dependence and cohort effects, and a framework integrating imprinting research at the collective, organizational, building-block and individual levels."
+        },
+        {
+          "authors": "Sydow, J., Schreyögg, G., & Koch, J.",
+          "year": 2009,
+          "title": "Organizational path dependence: Opening the black box",
+          "venue": "Academy of Management Review, 34(4), 689-709",
+          "doi": "10.5465/amr.34.4.zok689",
+          "url": "https://doi.org/10.5465/amr.34.4.zok689",
+          "design": "theoretical framework",
+          "directness": "theoretical",
+          "relevance": "Explains how singular historical events can become self-reinforcing and end in organizational lock-in, constraining what coordination and change options remain.",
+          "finding": "Proposes a three-phase framework (singular historical events, self-reinforcing dynamics, possible lock-in) for how organizations become path dependent and explores breakouts from path dependence."
+        },
+        {
+          "authors": "Feldman, M. S., & Pentland, B. T.",
+          "year": 2003,
+          "title": "Reconceptualizing organizational routines as a source of flexibility and change",
+          "venue": "Administrative Science Quarterly, 48(1), 94-118",
+          "doi": "10.2307/3556620",
+          "url": "https://doi.org/10.2307/3556620",
+          "design": "theoretical",
+          "directness": "theoretical",
+          "relevance": "Routines are how past coordination solutions persist; the ostensive/performative distinction explains both stability and change in how people work together.",
+          "finding": "Argues that routines have an ostensive (schematic) and a performative (enacted) aspect whose interplay allows variation, selection and retention of practices and generates outcomes from apparent stability to considerable change."
+        },
+        {
+          "authors": "Reichers, A. E., Wanous, J. P., & Austin, J. T.",
+          "year": 1997,
+          "title": "Understanding and managing cynicism about organizational change",
+          "venue": "Academy of Management Executive, 11(1), 48-59",
+          "doi": "10.5465/ame.1997.9707100659",
+          "url": "https://doi.org/10.5465/ame.1997.9707100659",
+          "design": "empirical study plus review of prior research",
+          "directness": "direct",
+          "relevance": "Identifies a history of unsuccessful change programs as a source of cynicism, an institutional-history effect on employees' beliefs about whether collaboration around change is worth it.",
+          "finding": "Reports that a history of change programs that are not consistently successful, lack of adequate information about change, and a predisposition to cynicism contribute to cynicism about change, which has negative consequences for commitment, satisfaction and motivation."
+        },
+        {
+          "authors": "Bordia, P., Restubog, S. L. D., Jimmieson, N. L., & Irmer, B. E.",
+          "year": 2011,
+          "title": "Haunted by the past: Effects of poor change management history on employee attitudes and turnover",
+          "venue": "Group & Organization Management, 36(2), 191-222",
+          "doi": "10.1177/1059601110392990",
+          "url": "https://doi.org/10.1177/1059601110392990",
+          "design": "survey with turnover follow-up (2 years)",
+          "directness": "direct",
+          "relevance": "Directly measures an organization's change-management history and its effect on trust, cynicism and openness to change, preconditions for cooperation in new initiatives.",
+          "finding": "Poor change management history, via history beliefs, led to lower trust, job satisfaction and openness to change and higher cynicism and turnover intentions; the beliefs also predicted employee turnover over 2 years."
+        },
+        {
+          "authors": "Rafferty, A. E., & Restubog, S. L. D.",
+          "year": 2010,
+          "title": "The impact of change process and context on change reactions and turnover during a merger",
+          "venue": "Journal of Management, 36(5), 1309-1338",
+          "doi": "10.1177/0149206309341480",
+          "url": "https://doi.org/10.1177/0149206309341480",
+          "design": "longitudinal field study (merger)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT] Combines employees' perceived change history (context) with change-process quality (information sessions and information quality) in predicting individual reactions to a merger.",
+          "finding": "A perception of having a poor change history was negatively associated with affective commitment to change; more information sessions attended reduced anxiety and high-quality change information was negatively associated with anxiety and positively related to affective commitment to change."
+        },
+        {
+          "authors": "Rafferty, A. E., & Restubog, S. L. D.",
+          "year": 2017,
+          "title": "Why do employees' perceptions of their organization's change history matter? The role of change appraisals",
+          "venue": "Human Resource Management, 56(3), 533-550",
+          "doi": "10.1002/hrm.21782",
+          "url": "https://doi.org/10.1002/hrm.21782",
+          "design": "three-wave longitudinal field study (n = 252 employees, restructuring)",
+          "directness": "direct",
+          "relevance": "Shows how perceived change history shapes appraisals of a new restructuring and downstream psychological contract violation and turnover.",
+          "finding": "A poor change history was negatively associated with challenge appraisals and positively associated with threat and harm appraisals; harm and challenge appraisals were associated with psychological contract violation, which was associated with turnover intentions and, ultimately, voluntary turnover."
+        },
+        {
+          "authors": "de Vries, M. S. E., & de Vries, M. S.",
+          "year": 2021,
+          "title": "Repetitive reorganizations, uncertainty and change fatigue",
+          "venue": "Public Money & Management, 43(2), 126-135 (online 2021)",
+          "doi": "10.1080/09540962.2021.1905258",
+          "url": "https://doi.org/10.1080/09540962.2021.1905258",
+          "design": "survey of team leaders (n = 340) in a large bank branch",
+          "directness": "direct",
+          "relevance": "Tests how the number and intensity of past reorganizations accumulate into resistance to further change, an organizational-history effect.",
+          "finding": "Repetitive reorganizations cause change fatigue, with uncertainty and workload as mediating factors; the effect was not moderated by perceived success of the prior reorganization, participation or leadership, and only slightly moderated by satisfaction with communication."
+        }
+      ]
+    },
+    {
+      "n": 61,
+      "title": "Culture",
+      "synthesis": "Culture, at organizational and national levels, is associated with employee attitudes, cooperation, knowledge sharing and even with what 'teamwork' means to people; the links tend to be modest and context-dependent (e.g. cultural values predict attitudes and team-related attitudes more than behaviour or performance), and individual-level fit with culture matters as much as culture itself. The strongest studies are meta-analyses, but cultural measures are coarse and many primary studies are cross-sectional.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Hartnell, C. A., Ou, A. Y., & Kinicki, A.",
+          "year": 2011,
+          "title": "Organizational culture and organizational effectiveness: A meta-analytic investigation of the competing values framework's theoretical suppositions",
+          "venue": "Journal of Applied Psychology, 96(4), 677-694",
+          "doi": "10.1037/a0021987",
+          "url": "https://doi.org/10.1037/a0021987",
+          "design": "meta-analysis (84 studies, 94 samples)",
+          "directness": "adjacent",
+          "relevance": "Links organizational culture types to employee attitudes, operational and financial effectiveness; effectiveness includes but is not limited to collaboration.",
+          "finding": "Clan, adhocracy and market cultures were differentially and positively associated with employee attitudes, operational performance and financial performance, though not always as hypothesized; the findings provide mixed support for the competing values framework's nomological validity and fail to support aspects of its internal structure."
+        },
+        {
+          "authors": "Taras, V., Kirkman, B. L., & Steel, P.",
+          "year": 2010,
+          "title": "Examining the impact of Culture's Consequences: A three-decade, multilevel, meta-analytic review of Hofstede's cultural value dimensions",
+          "venue": "Journal of Applied Psychology, 95(3), 405-439",
+          "doi": "10.1037/a0018938",
+          "url": "https://doi.org/10.1037/a0018938",
+          "design": "meta-analysis (598 studies, >200,000 individuals)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT] Tests how national cultural values relate to organizational outcomes including team-related attitudes and citizenship behaviour, and finds the effects larger in culturally tighter countries (environment x person moderation).",
+          "finding": "Cultural values predicted outcomes with an overall absolute weighted effect of rho = 0.18 at the individual level, more strongly for some outcomes (e.g. organizational commitment, citizenship behavior, team-related attitudes) than personality/demographics but weakly for job performance; effects were stronger in culturally tighter than looser countries."
+        },
+        {
+          "authors": "Gelfand, M. J., Raver, J. L., Nishii, L., Leslie, L. M., Lun, J., Lim, B. C., et al.",
+          "year": 2011,
+          "title": "Differences between tight and loose cultures: A 33-nation study",
+          "venue": "Science, 332(6033), 1100-1104",
+          "doi": "10.1126/science.1197754",
+          "url": "https://doi.org/10.1126/science.1197754",
+          "design": "cross-national survey (6,823 respondents, 33 nations) plus archival data",
+          "directness": "adjacent",
+          "relevance": "[PERSON x ENVIRONMENT] A multilevel account in which societal threats and institutions shape the strength of social norms and, in turn, everyday situational constraint and individual psychological characteristics such as need for structure. Not a work-collaboration outcome study.",
+          "finding": "Tight cultures (strong norms, low tolerance of deviance) were linked to ecological and historical threats and restrictive institutions, and to higher situational constraint, prevention focus, self-regulation strength, need for structure and self-monitoring."
+        },
+        {
+          "authors": "Gibson, C. B., & Zellmer-Bruhn, M. E.",
+          "year": 2001,
+          "title": "Metaphors and meaning: An intercultural analysis of the concept of teamwork",
+          "venue": "Administrative Science Quarterly, 46(2), 274-303",
+          "doi": "10.2307/2667088",
+          "url": "https://doi.org/10.2307/2667088",
+          "design": "interview study across four locations in six multinational corporations",
+          "directness": "direct",
+          "relevance": "Directly addresses collaboration beliefs: what 'teamwork' means differs by national and organizational culture.",
+          "finding": "Five teamwork metaphors (military, sports, community, family, associates) were derived; their use varied across countries and organizations, with patterns linking national cultural values and organizational culture dimensions to expectations about team roles, scope, membership and objectives."
+        },
+        {
+          "authors": "Wagner, J. A., III",
+          "year": 1995,
+          "title": "Studies of individualism-collectivism: Effects on cooperation in groups",
+          "venue": "Academy of Management Journal, 38(1), 152-173",
+          "doi": "10.2307/256731",
+          "url": "https://doi.org/10.2307/256731",
+          "design": "classroom group studies (492 college students)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT] Shows that individual-level individualism-collectivism interacts with group-context features (size, identifiability) in predicting peer-rated cooperation.",
+          "finding": "Group size, individuals' identifiability, sense of shared responsibility and levels of individualism or collectivism influenced peer-rated cooperation; individualism-collectivism moderated the effects of size and identifiability but not shared responsibility."
+        },
+        {
+          "authors": "Marcus, J., & Le, H.",
+          "year": 2013,
+          "title": "Interactive effects of levels of individualism-collectivism on cooperation: A meta-analysis",
+          "venue": "Journal of Organizational Behavior, 34(6), 813-834",
+          "doi": "10.1002/job.1875",
+          "url": "https://doi.org/10.1002/job.1875",
+          "design": "meta-analysis (201 studies, 225 samples)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT] Cross-level interaction: the effect of individual- and organizational-level individualism-collectivism on cooperation depends on societal-level culture.",
+          "finding": "The correlation between individual-level I-C and cooperation/performance was stronger in collectivistic than individualistic societies, as was the organizational-level I-C correlation; individual- and organizational-level, but not societal-level, I-C were moderately related to outcomes."
+        },
+        {
+          "authors": "Witherspoon, C. L., Bergner, J., Cockrell, C., & Stone, D. N.",
+          "year": 2013,
+          "title": "Antecedents of organizational knowledge sharing: a meta-analysis and critique",
+          "venue": "Journal of Knowledge Management, 17(2), 250-277",
+          "doi": "10.1108/13673271311315204",
+          "url": "https://doi.org/10.1108/13673271311315204",
+          "design": "meta-analysis (46 studies, n approx. 10,487)",
+          "directness": "direct",
+          "relevance": "Aggregates organizational-culture variables (alongside individual attitudes and rewards) as antecedents of knowledge sharing and tests national culture as a moderator.",
+          "finding": "Variables in all three antecedent categories (sharer intention/attitude, rewards, organizational culture) positively contributed to knowledge-sharing intentions and behaviors, with high between-study variability; motivating knowledge sharing appeared easier in collectivist than individualist cultures."
+        },
+        {
+          "authors": "O'Reilly, C. A., III, Chatman, J., & Caldwell, D. F.",
+          "year": 1991,
+          "title": "People and organizational culture: A profile comparison approach to assessing person-organization fit",
+          "venue": "Academy of Management Journal, 34(3), 487-516",
+          "doi": "10.5465/256404",
+          "url": "https://doi.org/10.5465/256404",
+          "design": "scale development and validation with longitudinal and cross-sectional samples",
+          "directness": "adjacent",
+          "relevance": "[PERSON x ENVIRONMENT] Introduces the Organizational Culture Profile to measure fit between individuals' preferences and an organization's culture, the canonical culture x person interaction measure.",
+          "finding": "The authors developed and validated the Organizational Culture Profile; person-organization fit predicted job satisfaction and organizational commitment a year after fit was measured and actual turnover after two years."
+        }
+      ]
+    },
+    {
+      "n": 62,
+      "title": "Economic pressures",
+      "synthesis": "Job insecurity and downsizing are associated with worse attitudes, health and withdrawal, and more recent field studies link insecurity to knowledge hiding and to weaker reciprocity-based knowledge sharing; economic threat also appears to reduce generalized trust while sometimes raising trust in close others, consistent with a narrowing of cooperation under threat. Much of the evidence is cross-sectional, attitudinal, or experimental, and direct evidence on team-level collaboration under economic pressure is still thin.",
+      "evidence_note": "Eight studies are included. Direct evidence on collaboration behaviour (rather than attitudes) is comparatively thin; resource-scarcity/competition and budget-cut/teamwork literatures were searched but not verified in this pass, and no studies from them are included. Staw et al. (1981) is a multilevel theoretical review.",
+      "studies": [
+        {
+          "authors": "Sverke, M., Hellgren, J., & Näswall, K.",
+          "year": 2002,
+          "title": "No security: A meta-analysis and review of job insecurity and its consequences",
+          "venue": "Journal of Occupational Health Psychology, 7(3), 242-264",
+          "doi": "10.1037/1076-8998.7.3.242",
+          "url": "https://doi.org/10.1037/1076-8998.7.3.242",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "[PERSON x ENVIRONMENT] Job insecurity is an individual-level expression of economic pressure; the meta-analysis covers organizational attitudes and behavioural relationship with the organization, with worker type as moderator.",
+          "finding": "Job insecurity had detrimental consequences for employees' job attitudes, organizational attitudes, health and, to some extent, behavioural relationship with the organization; behavioural consequences were more detrimental among manual than nonmanual workers."
+        },
+        {
+          "authors": "Cheng, G. H.-L., & Chan, D. K.-S.",
+          "year": 2008,
+          "title": "Who suffers more from job insecurity? A meta-analytic review",
+          "venue": "Applied Psychology, 57(2), 272-303",
+          "doi": "10.1111/j.1464-0597.2007.00312.x",
+          "url": "https://doi.org/10.1111/j.1464-0597.2007.00312.x",
+          "design": "meta-analysis (133 studies, 172 samples)",
+          "directness": "adjacent",
+          "relevance": "[PERSON x ENVIRONMENT] Tests how tenure, age and gender moderate the effects of job insecurity, i.e. how individual characteristics interact with economic-insecurity conditions.",
+          "finding": "Largely replicated Sverke et al. (2002); the negative association between job insecurity and job performance was significant; the link with turnover intention was stronger for shorter-tenure and younger employees, health effects were more severe for longer-tenure and older employees, and relationships were similar across gender."
+        },
+        {
+          "authors": "Staw, B. M., Sandelands, L. E., & Dutton, J. E.",
+          "year": 1981,
+          "title": "Threat rigidity effects in organizational behavior: A multilevel analysis",
+          "venue": "Administrative Science Quarterly, 26(4), 501-524",
+          "doi": "10.2307/2392337",
+          "url": "https://doi.org/10.2307/2392337",
+          "design": "theoretical / multilevel literature review",
+          "directness": "theoretical",
+          "relevance": "Classic account of how external threat (including economic threat) narrows information processing and concentrates control at individual, group and organizational levels, with consequences for coordination and communication.",
+          "finding": "Summarizes evidence from several levels showing a restriction in information processing and constriction of control under threat, and proposes that such rigidity can be maladaptive when the environment has changed radically."
+        },
+        {
+          "authors": "Brockner, J., Grover, S., Reed, T., DeWitt, R., & O'Malley, M.",
+          "year": 1987,
+          "title": "Survivors' reactions to layoffs: We get by with a little help for our friends",
+          "venue": "Administrative Science Quarterly, 32(4), 526-541",
+          "doi": "10.2307/2392882",
+          "url": "https://doi.org/10.2307/2392882",
+          "design": "laboratory experiment plus field survey of layoff survivors",
+          "directness": "adjacent",
+          "relevance": "[PERSON x ENVIRONMENT] Shows how an economic event (layoffs) interacts with survivors' identification with victims and perceived compensation fairness in shaping performance and commitment.",
+          "finding": "Survivors reacted most negatively when they identified with layoff victims who were perceived to have been inadequately compensated, with reduced work performance in the lab study and lowered organizational commitment in the field study."
+        },
+        {
+          "authors": "Jeong, J., Kim, B.-J., & Lee, J.",
+          "year": 2023,
+          "title": "The effect of job insecurity on knowledge hiding behavior: The mediation of psychological safety and the moderation of servant leadership",
+          "venue": "Frontiers in Public Health, 11, 1108881",
+          "doi": "10.3389/fpubh.2023.1108881",
+          "url": "https://doi.org/10.3389/fpubh.2023.1108881",
+          "design": "3-wave time-lagged survey (365 Korean employees)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT-ish] Links perceived economic/job insecurity to knowledge hiding via reduced psychological safety, with leadership as a buffer.",
+          "finding": "Employees who perceived job insecurity were less likely to perceive psychological safety, eventually increasing knowledge hiding; servant leadership moderated (buffered) the negative impact of job insecurity on psychological safety."
+        },
+        {
+          "authors": "Bartol, K. M., Liu, W., Zeng, X., & Wu, K.",
+          "year": 2009,
+          "title": "Social exchange and knowledge sharing among knowledge workers: The moderating role of perceived job security",
+          "venue": "Management and Organization Review, 5(2), 223-240",
+          "doi": "10.1111/j.1740-8784.2009.00146.x",
+          "url": "https://doi.org/10.1111/j.1740-8784.2009.00146.x",
+          "design": "survey of 255 IT professionals and their supervisors (China)",
+          "directness": "direct",
+          "relevance": "[PERSON x ENVIRONMENT] Perceived job security conditions whether perceived organizational support translates into knowledge sharing.",
+          "finding": "Perceived organizational support was positively related to knowledge sharing, but only for employees who perceived higher job security; POS was not significantly associated with knowledge sharing when perceived job security was relatively low."
+        },
+        {
+          "authors": "Navarro-Carrillo, G., Valor-Segura, I., Lozano, L. M., & Moya, M.",
+          "year": 2018,
+          "title": "Do economic crises always undermine trust in others? The case of generalized, interpersonal, and in-group trust",
+          "venue": "Frontiers in Psychology, 9, 1955",
+          "doi": "10.3389/fpsyg.2018.01955",
+          "url": "https://doi.org/10.3389/fpsyg.2018.01955",
+          "design": "two surveys and one experiment (N = 1,379)",
+          "directness": "adjacent",
+          "relevance": "Non-work evidence that economic threat reshapes who people are willing to trust and cooperate with (strangers vs close others), relevant to collaboration across vs within groups under economic pressure.",
+          "finding": "Higher perceived personal impact of the crisis related to lower generalized trust and higher interpersonal trust (and, in Study 2, higher in-group trust); salience of a possible economic downturn decreased generalized trust and increased interpersonal and in-group trust, independent of socioeconomic status."
+        },
+        {
+          "authors": "Patton, G. K., Neubert, E., Neubert, M. J., & Rees, R.",
+          "year": 2024,
+          "title": "Surviving, not thriving: The impact of downsizing on team-based organizations",
+          "venue": "Business Horizons, 67(3), 251-262",
+          "doi": "10.1016/j.bushor.2024.02.006",
+          "url": "https://doi.org/10.1016/j.bushor.2024.02.006",
+          "design": "research synthesis plus experiences of team members who survived downsizing (practitioner-oriented)",
+          "directness": "direct",
+          "relevance": "Focuses on how downsizing, a common response to economic pressure, affects teams' relational and productive bonds; practitioner-oriented rather than a large-sample test.",
+          "finding": "Documents a negative association of downsizing with turnover from teams and from the organization and explores how downsizing might disrupt or damage the relational, psychological and productive bonds that make teams valuable; offers prescriptions for restoring trust and a safe environment."
+        }
+      ]
+    }
+  ]
+}

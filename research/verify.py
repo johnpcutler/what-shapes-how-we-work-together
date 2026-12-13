@@ -1,10 +1,10 @@
 import json, glob, re, time, urllib.request, urllib.parse, difflib, sys
-files = ["individual","values","philosophies","structure_experience","moral"]
+files = ["individual","values","philosophies","structure_experience","moral","level_relationships","level_collective","level_situation","level_environment"]
 dims = {}
 for f in files:
     for d in json.load(open(f"{f}.json"))["dimensions"]:
         dims[d["n"]] = d
-print("dimensions:", len(dims), "missing:", sorted(set(range(1,41))-set(dims)))
+print("dimensions:", len(dims), "missing:", sorted(set(range(1,63))-set(dims)))
 print("total study entries:", sum(len(d["studies"]) for d in dims.values()))
 short = [n for n,d in dims.items() if len(d["studies"])<5]
 print("dims <5:", short)

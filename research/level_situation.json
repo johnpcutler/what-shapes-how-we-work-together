@@ -1,0 +1,673 @@
+{
+  "group": "situation",
+  "dimensions": [
+    {
+      "n": 51,
+      "title": "Time pressure",
+      "synthesis": "Across lab and field work, tight deadlines tend to narrow groups toward task-focused, faster-converging interaction (more proposals, less off-task talk, more centralized influence, higher need for closure) at some cost to creativity, integrative outcomes and flexibility. Effects are conditional rather than uniform: they depend on how time is managed (e.g., temporal leadership) and on members' dispositions such as need for closure or time urgency, so 'time pressure' should be treated as a situational pressure that activates particular beliefs about authority and structure, not as a simple good or bad.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Karau, S. J., & Kelly, J. R.",
+          "year": 1992,
+          "title": "The effects of time scarcity and time abundance on group performance quality and interaction process",
+          "venue": "Journal of Experimental Social Psychology, 28(6), 542-571",
+          "doi": "10.1016/0022-1031(92)90045-L",
+          "url": "https://doi.org/10.1016/0022-1031(92)90045-L",
+          "design": "laboratory experiment (groups; optimal vs scarce vs abundant time)",
+          "directness": "direct",
+          "relevance": "Directly manipulates time availability in small groups and observes interaction process and output quality (communication, task focus, creativity).",
+          "finding": "Groups with scarce time focused more on task-relevant interaction (to the exclusion of non-task activity) and proposed more ideas per minute, but their final solutions were rated less creative and original; time abundance also changed interaction and performance relative to optimal time."
+        },
+        {
+          "authors": "De Dreu, C. K. W.",
+          "year": 2003,
+          "title": "Time pressure and closing of the mind in negotiation",
+          "venue": "Organizational Behavior and Human Decision Processes, 91(2), 280-295",
+          "doi": "10.1016/S0749-5978(03)00022-0",
+          "url": "https://doi.org/10.1016/S0749-5978(03)00022-0",
+          "design": "two laboratory experiments (negotiation)",
+          "directness": "direct",
+          "relevance": "Links time pressure to motivated information processing and cooperation outcomes in dyadic negotiation (conflict/decision making). Also person-situation relevant: time pressure raised need for cognitive closure, a construct also measured as a disposition.",
+          "finding": "Under high time pressure negotiators showed higher need for cognitive closure, relied more on heuristics (e.g., stereotypes about the opponent), were less likely to revise unfounded fixed-pie beliefs, and reached less integrative agreements."
+        },
+        {
+          "authors": "Gersick, C. J. G.",
+          "year": 1988,
+          "title": "Time and transition in work teams: Toward a new model of group development",
+          "venue": "Academy of Management Journal, 31(1), 9-41",
+          "doi": "10.2307/256496",
+          "url": "https://doi.org/10.2307/256496",
+          "design": "qualitative field study of 8 naturally occurring teams",
+          "directness": "direct",
+          "relevance": "Shows that deadlines and awareness of time pace when work teams change their approach, coordinate with outside parties, and make progress.",
+          "finding": "Teams followed 'punctuated equilibrium': a first approach persisted through an inertial period, then each team underwent a major transition at about the midpoint of its allotted time; progress seemed triggered more by members' awareness of time and deadlines than by completing a set amount of work."
+        },
+        {
+          "authors": "Pierro, A., Mannetti, L., De Grada, E., Livi, S., & Kruglanski, A. W.",
+          "year": 2003,
+          "title": "Autocracy bias in informal groups under need for closure",
+          "venue": "Personality and Social Psychology Bulletin, 29(3), 405-417",
+          "doi": "10.1177/0146167203251191",
+          "url": "https://doi.org/10.1177/0146167203251191",
+          "design": "two laboratory experiments (dispositional need for closure; time-pressure manipulation; social network analysis)",
+          "directness": "direct",
+          "relevance": "PERSON-SITUATION: both a disposition (need for closure) and a situational manipulation (time pressure) push groups toward autocratic participation/influence structures, i.e., time pressure can shift beliefs and behavior about who should lead.",
+          "finding": "Groups high in dispositional need for closure showed greater asymmetry of conversational floor control; groups placed under time pressure (vs. none) showed greater asymmetry of participation, centrality and prestige, with focal members perceived as exerting more influence over group decisions."
+        },
+        {
+          "authors": "Waller, M. J., Conte, J. M., Gibson, C. B., & Carpenter, M. A.",
+          "year": 2001,
+          "title": "The effect of individual perceptions of deadlines on team performance",
+          "venue": "Academy of Management Review, 26(4), 586-600",
+          "doi": "10.2307/3560243",
+          "url": "https://doi.org/10.2307/3560243",
+          "design": "theoretical (propositions)",
+          "directness": "theoretical",
+          "relevance": "PERSON-SITUATION (theory): proposes that individual differences in time urgency and time perspective shape how team members perceive deadlines and so how teams behave under deadline conditions.",
+          "finding": "Proposes that time urgency and time perspective influence team members' deadline perceptions and deadline-oriented behaviors, and that differing perceptions and behaviors among members affect whether teams meet deadlines (propositions; no data)."
+        },
+        {
+          "authors": "Maruping, L. M., Venkatesh, V., Thatcher, S. M. B., & Patel, P. C.",
+          "year": 2015,
+          "title": "Folding under pressure or rising to the occasion? Perceived time pressure and the moderating role of team temporal leadership",
+          "venue": "Academy of Management Journal, 58(5), 1313-1333",
+          "doi": "10.5465/amj.2012.0468",
+          "url": "https://doi.org/10.5465/amj.2012.0468",
+          "design": "field study of 111 project teams",
+          "directness": "direct",
+          "relevance": "Shows the effect of perceived time pressure on team processes and performance depends on how the team manages time (a contextual/leadership moderator), relevant to when pressure helps or hurts coordination.",
+          "finding": "The mediated relationship between perceived time pressure and team performance was non-linear and moderated by team temporal leadership: with strong temporal leadership the indirect effect was mostly positive; with weak temporal leadership it was positive at low pressure and negative at intermediate to high pressure."
+        },
+        {
+          "authors": "Amabile, T. M., Mueller, J. S., Simpson, W. B., Hadley, C. N., Kramer, S. J., & Fleming, L.",
+          "year": 2002,
+          "title": "Time pressure and creativity in organizations: A longitudinal field study",
+          "venue": "Harvard Business School Working Paper No. 02-073",
+          "doi": null,
+          "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=11879",
+          "design": "longitudinal diary field study (177 individuals in 22 project teams, 7 companies); working paper",
+          "directness": "adjacent",
+          "relevance": "Individual-level diary data collected within project teams; informs how time pressure constrains creative cognitive work that collaborative projects depend on, rather than collaboration behavior itself.",
+          "finding": "Daily time pressure negatively predicted creative cognitive processing that day, one day later and two days later, with several controls including hours worked; the relationship was not mediated by intrinsic motivation in this study."
+        }
+      ]
+    },
+    {
+      "n": 52,
+      "title": "Stakes",
+      "synthesis": "Evidence on threat and stress consistently shows that high-consequence situations narrow attention and reduce discussion and flexible coordination, and that team members may drift from a team to a self focus; but it does not uniformly show centralization of authority (Driskell & Salas found members became more receptive to partners' input), and accountability can improve or worsen judgment depending on its form. Stakes appear to be a situational lever that changes which collaboration beliefs (e.g., 'someone must be in control' vs 'we need each other's input') become salient, with conditional rather than universal effects.",
+      "evidence_note": "Most direct experimental evidence uses induced threat/stress (lab) rather than genuinely high-stakes field work; field evidence on extreme contexts is largely qualitative or conceptual.",
+      "studies": [
+        {
+          "authors": "Staw, B. M., Sandelands, L. E., & Dutton, J. E.",
+          "year": 1981,
+          "title": "Threat rigidity effects in organizational behavior: A multilevel analysis",
+          "venue": "Administrative Science Quarterly, 26(4), 501-524",
+          "doi": "10.2307/2392337",
+          "url": "https://doi.org/10.2307/2392337",
+          "design": "multilevel literature review / theory",
+          "directness": "theoretical",
+          "relevance": "Seminal account of how threat (high stakes) changes information processing and control in individuals, groups and organizations, i.e., flexibility, communication and centralization of influence.",
+          "finding": "Summarizes evidence from individual, group and organizational levels showing a restriction in information processing and a constriction of control under threat, predicting less varied and less flexible behavior; the authors note such rigidity can be maladaptive when the environment has changed radically."
+        },
+        {
+          "authors": "Kamphuis, W., Gaillard, A. W. K., & Vogelaar, A. L. W.",
+          "year": 2011,
+          "title": "The effects of physical threat on team processes during complex task performance",
+          "venue": "Small Group Research, 42(6), 700-729",
+          "doi": "10.1177/1046496411407522",
+          "url": "https://doi.org/10.1177/1046496411407522",
+          "design": "laboratory experiment (27 three-person teams)",
+          "directness": "direct",
+          "relevance": "Direct empirical test of threat-rigidity on team communication, leadership and coordination.",
+          "finding": "Teams performing under (anticipated) physical threat showed restrictions in information processing, more controlling leadership, less group discussion, and a reduction in coordinating and supporting behavior."
+        },
+        {
+          "authors": "Driskell, J. E., & Salas, E.",
+          "year": 1991,
+          "title": "Group decision making under stress",
+          "venue": "Journal of Applied Psychology, 76(3), 473-478",
+          "doi": "10.1037/0021-9010.76.3.473",
+          "url": "https://doi.org/10.1037/0021-9010.76.3.473",
+          "design": "laboratory experiment (78 participants in two-person teams; status x stress)",
+          "directness": "direct",
+          "relevance": "PERSON-SITUATION: tests how stress interacts with member status in shaping whose input is used in group decisions, a direct test of whether stress centralizes authority.",
+          "finding": "Contrary to the centralization-of-authority hypothesis, under stress both high- and low-status members became more receptive to information provided by their partner."
+        },
+        {
+          "authors": "Driskell, J. E., Salas, E., & Johnston, J.",
+          "year": 1999,
+          "title": "Does stress lead to a loss of team perspective?",
+          "venue": "Group Dynamics: Theory, Research, and Practice, 3(4), 291-302",
+          "doi": "10.1037/1089-2699.3.4.291",
+          "url": "https://doi.org/10.1037/1089-2699.3.4.291",
+          "design": "laboratory experiment (teams)",
+          "directness": "direct",
+          "relevance": "Connects stress to team-versus-self orientation, a collaboration belief/behavior with performance consequences.",
+          "finding": "Stress narrowed team perspective (toward a more individualistic self-focus) and team perspective predicted team performance; when team perspective was controlled, the effect of stress on team performance was substantially weakened."
+        },
+        {
+          "authors": "Lerner, J. S., & Tetlock, P. E.",
+          "year": 1999,
+          "title": "Accounting for the effects of accountability",
+          "venue": "Psychological Bulletin, 125(2), 255-275",
+          "doi": "10.1037/0033-2909.125.2.255",
+          "url": "https://doi.org/10.1037/0033-2909.125.2.255",
+          "design": "review",
+          "directness": "adjacent",
+          "relevance": "Accountability is one form of 'stakes' (being answerable for decisions); informs how consequences for the decision maker shape judgment and decision quality in social settings.",
+          "finding": "Reviews research on accountability and concludes its effects on bias depend on conditions: it can attenuate bias (when it prompts effortful, self-critical thinking toward an unknown audience), have no effect, or amplify bias; the review emphasizes boundary conditions rather than a general benefit."
+        },
+        {
+          "authors": "Bechky, B. A., & Okhuysen, G. A.",
+          "year": 2011,
+          "title": "Expecting the unexpected? How SWAT officers and film crews handle surprises",
+          "venue": "Academy of Management Journal, 54(2), 239-261",
+          "doi": "10.5465/amj.2011.60263060",
+          "url": "https://doi.org/10.5465/amj.2011.60263060",
+          "design": "comparative ethnography (SWAT team; film crews)",
+          "directness": "direct",
+          "relevance": "Shows how teams in high-risk and high-pressure settings coordinate and reorganize roles and routines when surprised.",
+          "finding": "Individuals engaged in organizational bricolage (role shifting, reorganizing routines, reassembling the work); bricolage depended on sociocognitive resources group members built by drafting agreement on the work, reinforcing and elaborating task activities, and building cross-member expertise."
+        },
+        {
+          "authors": "Hannah, S. T., Uhl-Bien, M., Avolio, B. J., & Cavarretta, F. L.",
+          "year": 2009,
+          "title": "A framework for examining leadership in extreme contexts",
+          "venue": "The Leadership Quarterly, 20(6), 897-919",
+          "doi": "10.1016/j.leaqua.2009.09.006",
+          "url": "https://doi.org/10.1016/j.leaqua.2009.09.006",
+          "design": "conceptual review/framework",
+          "directness": "theoretical",
+          "relevance": "Defines extreme contexts by magnitude of consequences and related dimensions and discusses how they shape leadership and team/organizational adaptive response.",
+          "finding": "Develops a five-component typology of extreme contexts (magnitude of consequences, form of threat, probability of consequences, location in time, proximity) and factors that attenuate or intensify them, as a basis for contextualized theories of leadership."
+        },
+        {
+          "authors": "Meyer, R. D., Dalal, R. S., & Hermida, R.",
+          "year": 2010,
+          "title": "A review and synthesis of situational strength in the organizational sciences",
+          "venue": "Journal of Management, 36(1), 121-140",
+          "doi": "10.1177/0149206309349309",
+          "url": "https://doi.org/10.1177/0149206309349309",
+          "design": "review",
+          "directness": "theoretical",
+          "relevance": "PERSON-SITUATION: situational strength (constraints, consequences, clarity, consistency) specifies when situations restrict the expression of individual differences; 'consequences' overlaps with stakes.",
+          "finding": "Organizes operationalizations of situational strength into four facets (constraints, consequences, clarity, consistency) and reviews evidence on the idea that strong situations restrict expression and criterion-related validity of individual differences."
+        }
+      ]
+    },
+    {
+      "n": 53,
+      "title": "Uncertainty",
+      "synthesis": "Information-processing and contingency work (Lawrence & Lorsch, Tushman, Argote) consistently finds that effective coordination and communication structure depend on the level of uncertainty: programmed/impersonal coordination suits stable conditions, whereas non-programmed, richer and more adaptive coordination suits uncertain ones. Person-situation evidence (need for structure, adaptation after unforeseen change) suggests that dispositions that help in stable conditions can hurt under ambiguity, but this rests on a small number of mostly lab studies.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Lawrence, P. R., & Lorsch, J. W.",
+          "year": 1967,
+          "title": "Differentiation and integration in complex organizations",
+          "venue": "Administrative Science Quarterly, 12(1), starting p. 1",
+          "doi": "10.2307/2391211",
+          "url": "https://doi.org/10.2307/2391211",
+          "design": "comparative field study of six organizations",
+          "directness": "direct",
+          "relevance": "Classic contingency study linking environmental certainty/rate of change to how units differ in orientation and how they are integrated (conflict resolution, integrative roles).",
+          "finding": "In a chemical-processing industry with relatively rapid change, differentiation among sales, research and production subsystems was inversely related to integration within each organization; the higher-performing organizations were both highly differentiated and well integrated, with integrative devices that more fully met requirements."
+        },
+        {
+          "authors": "Argote, L.",
+          "year": 1982,
+          "title": "Input uncertainty and organizational coordination in hospital emergency units",
+          "venue": "Administrative Science Quarterly, 27(3), 420-434",
+          "doi": "10.2307/2392320",
+          "url": "https://doi.org/10.2307/2392320",
+          "design": "cross-sectional field study (30 emergency units)",
+          "directness": "direct",
+          "relevance": "Directly tests whether the best coordination mechanism depends on uncertainty.",
+          "finding": "Input uncertainty generally was not associated with which means of coordination were used, but it changed their effectiveness: programmed coordination contributed more to effectiveness under low uncertainty and non-programmed coordination contributed more under high uncertainty."
+        },
+        {
+          "authors": "Tushman, M. L.",
+          "year": 1978,
+          "title": "Technical communication in R&D laboratories: The impact of project work characteristics",
+          "venue": "Academy of Management Journal, 21(4), 624-645",
+          "doi": "10.5465/255704",
+          "url": "https://doi.org/10.5465/255704",
+          "design": "field study of R&D project communication",
+          "directness": "direct",
+          "relevance": "Information-processing view linking the uncertainty of project work to patterns of communication.",
+          "finding": "Argues and finds results consistent with the claim that project effectiveness is contingent on the match between the project's communication patterns and the nature of its work."
+        },
+        {
+          "authors": "Burke, C. S., Stagl, K. C., Salas, E., Pierce, L., & Kendall, D.",
+          "year": 2006,
+          "title": "Understanding team adaptation: A conceptual analysis and model",
+          "venue": "Journal of Applied Psychology, 91(6), 1189-1207",
+          "doi": "10.1037/0021-9010.91.6.1189",
+          "url": "https://doi.org/10.1037/0021-9010.91.6.1189",
+          "design": "conceptual model",
+          "directness": "theoretical",
+          "relevance": "Specifies how teams respond to changing/uncertain situations (situation assessment, plan formulation, execution, learning) and the inputs, including individual differences, that shape this.",
+          "finding": "Proposes a multilevel input-throughput-output model of team adaptation unfolding in phases, with emergent states and a cross-level mixed-determinants view; offers testable propositions."
+        },
+        {
+          "authors": "Christian, J. S., Christian, M. S., Pearsall, M. J., & Long, E. C.",
+          "year": 2017,
+          "title": "Team adaptation in context: An integrated conceptual model and meta-analytic review",
+          "venue": "Organizational Behavior and Human Decision Processes, 140, 62-89",
+          "doi": "10.1016/j.obhdp.2017.01.003",
+          "url": "https://doi.org/10.1016/j.obhdp.2017.01.003",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Meta-analytic test of which team processes and states support adaptive performance and how this varies with the nature of the change (internal vs external; temporary vs sustained).",
+          "finding": "Integrates the team adaptation literature in an inputs-mediators-outputs-inputs framework and meta-analytically examines processes, emergent states and inputs for adaptive performance, with origin and duration of change as contextual moderators; results generally supported the proposed model."
+        },
+        {
+          "authors": "Beersma, B., Greer, L. L., Dalenberg, S., & De Dreu, C. K. W.",
+          "year": 2016,
+          "title": "Need for structure as asset and liability in dynamic team decision-making",
+          "venue": "Group Dynamics: Theory, Research, and Practice, 20(1), 16-33",
+          "doi": "10.1037/gdn0000037",
+          "url": "https://doi.org/10.1037/gdn0000037",
+          "design": "laboratory experiment (22 groups of army cadets; command-and-control task)",
+          "directness": "direct",
+          "relevance": "PERSON-SITUATION: team members' personal need for structure interacts with informational ambiguity to determine team decision performance, via information processing and coordination.",
+          "finding": "Team need for structure was negatively related to performance when tasks were high in ambiguity and positively related when tasks were less ambiguous; the effect was mediated by information processing and behavioral coordination."
+        }
+      ]
+    },
+    {
+      "n": 54,
+      "title": "Novelty",
+      "synthesis": "Studies of new technology, new routines and unforeseen change suggest that novelty disrupts established routines and shared understanding and makes team learning, psychological safety, role-structure adaptation and prior experience together (familiarity, transactive memory) more consequential for outcomes; routines themselves are described as both stabilizing and adaptive. The evidence is mostly case-based or about adjacent constructs (familiarity, change), with few direct measures of 'task novelty' as a variable.",
+      "evidence_note": "Few studies measure task/problem novelty per se as a continuous situational variable; most evidence is from implementation/change contexts or concerns team familiarity, so several entries are 'adjacent'.",
+      "studies": [
+        {
+          "authors": "Edmondson, A. C., Bohmer, R. M., & Pisano, G. P.",
+          "year": 2001,
+          "title": "Disrupted routines: Team learning and new technology implementation in hospitals",
+          "venue": "Administrative Science Quarterly, 46(4), 685-716",
+          "doi": "10.2307/3094828",
+          "url": "https://doi.org/10.2307/3094828",
+          "design": "qualitative multi-case field study (16 hospitals)",
+          "directness": "direct",
+          "relevance": "Examines how teams develop new routines when work is new to them, including the role of psychological safety and reflection.",
+          "finding": "Successful implementers underwent a qualitatively different team-learning process (enrollment, preparation, trials, reflection): they used enrollment to motivate the team, designed practice sessions and early trials to create psychological safety, and promoted shared meaning and process improvement through reflection."
+        },
+        {
+          "authors": "Gersick, C. J. G., & Hackman, J. R.",
+          "year": 1990,
+          "title": "Habitual routines in task-performing groups",
+          "venue": "Organizational Behavior and Human Decision Processes, 47(1), 65-97",
+          "doi": "10.1016/0749-5978(90)90047-D",
+          "url": "https://doi.org/10.1016/0749-5978(90)90047-D",
+          "design": "conceptual analysis with illustrative cases",
+          "directness": "theoretical",
+          "relevance": "Explains how work groups' habitual routines respond to familiar versus new or changed situations, relevant to how novelty disrupts established collaboration patterns.",
+          "finding": "Groups, like individuals, develop habitual routines for frequently encountered stimuli; the paper reconnoiters how such routines form and operate in work groups, with attention to their social nature and to cases (e.g., the Air Florida crew) where habit shaped how a situation was read."
+        },
+        {
+          "authors": "Feldman, M. S., & Pentland, B. T.",
+          "year": 2003,
+          "title": "Reconceptualizing organizational routines as a source of flexibility and change",
+          "venue": "Administrative Science Quarterly, 48(1), 94-118",
+          "doi": "10.2307/3556620",
+          "url": "https://doi.org/10.2307/3556620",
+          "design": "theory",
+          "directness": "theoretical",
+          "relevance": "Reframes routines (repeated collaborative patterns) as both stable and improvisational, relevant to how groups handle new conditions.",
+          "finding": "Distinguishes the ostensive (abstract) and performative (actual) aspects of routines and argues their interaction creates ongoing variation, selection and retention, making routines a source of change as well as stability."
+        },
+        {
+          "authors": "Edmondson, A. C., & Harvey, J.-F.",
+          "year": 2018,
+          "title": "Cross-boundary teaming for innovation: Integrating research on teams and knowledge in organizations",
+          "venue": "Human Resource Management Review, 28(4), 347-360",
+          "doi": "10.1016/j.hrmr.2017.03.002",
+          "url": "https://doi.org/10.1016/j.hrmr.2017.03.002",
+          "design": "conceptual integration / model",
+          "directness": "theoretical",
+          "relevance": "Addresses teaming on novel, cross-boundary problems (extreme teaming lineage) and how knowledge-boundary thickness shapes interactions and innovation.",
+          "finding": "Integrates team-effectiveness and knowledge-in-organizations research into an input-mediator-output-input model in which knowledge boundaries to be crossed shape team interactions, emergent states and innovation outcomes."
+        },
+        {
+          "authors": "LePine, J. A.",
+          "year": 2003,
+          "title": "Team adaptation and postchange performance: Effects of team composition in terms of members' cognitive ability and personality",
+          "venue": "Journal of Applied Psychology, 88(1), 27-39",
+          "doi": "10.1037/0021-9010.88.1.27",
+          "url": "https://doi.org/10.1037/0021-9010.88.1.27",
+          "design": "laboratory study (73 teams)",
+          "directness": "direct",
+          "relevance": "PERSON-SITUATION: personality/ability composition predicted team performance only after an unforeseen change in the task context, not before it.",
+          "finding": "After an unforeseen change in task context, performance was superior for teams whose members had higher cognitive ability, achievement and openness and lower dependability, mediated by role-structure adaptation; individual differences did not explain team performance before the change."
+        },
+        {
+          "authors": "Huckman, R. S., Staats, B. R., & Upton, D. M.",
+          "year": 2009,
+          "title": "Team familiarity, role experience, and performance: Evidence from Indian software services",
+          "venue": "Management Science, 55(1), 85-100",
+          "doi": "10.1287/mnsc.1080.0921",
+          "url": "https://doi.org/10.1287/mnsc.1080.0921",
+          "design": "archival field study (543 software projects)",
+          "directness": "adjacent",
+          "relevance": "Concerns familiarity among collaborators rather than task novelty; informs what buffers teams when work is unfamiliar.",
+          "finding": "Greater team familiarity (prior joint work) was associated with better project outcomes in this sample: e.g., one standard deviation more familiarity corresponded to an 18.6% decrease in expected defects."
+        },
+        {
+          "authors": "Lewis, K., Lange, D., & Gillis, L.",
+          "year": 2005,
+          "title": "Transactive memory systems, learning, and learning transfer",
+          "venue": "Organization Science, 16(6), 581-598",
+          "doi": "10.1287/orsc.1050.0143",
+          "url": "https://doi.org/10.1287/orsc.1050.0143",
+          "design": "laboratory study of groups across tasks",
+          "directness": "adjacent",
+          "relevance": "Tests how a group's knowledge-coordination structure (TMS) supports applying prior learning to new tasks.",
+          "finding": "Groups with a prior TMS and experience with two tasks in the same domain were more likely to develop an abstract understanding of the task domain; the authors did not find strong support that a TMS facilitated learning transfer after a single task."
+        }
+      ]
+    },
+    {
+      "n": 55,
+      "title": "Complexity",
+      "synthesis": "Task complexity is conceptualized as the number of acts/cues and, importantly for collaboration, the coordinative and dynamic relationships among them, which grow quickly once multiple actors are involved. Empirical team studies find that complexity moderates the value of collaborative processes (e.g., helping and workload sharing matter more in complex surgeries), but results for other moderated relationships such as shared leadership are mixed or conflicting across meta-analyses.",
+      "evidence_note": "Conceptual work on task complexity is strong; direct empirical tests of complexity as a moderator of collaboration processes are fewer and partly contradictory (e.g., shared leadership), and complexity is often coded indirectly.",
+      "studies": [
+        {
+          "authors": "Wood, R. E.",
+          "year": 1986,
+          "title": "Task complexity: Definition of the construct",
+          "venue": "Organizational Behavior and Human Decision Processes, 37(1), 60-82",
+          "doi": "10.1016/0749-5978(86)90044-0",
+          "url": "https://doi.org/10.1016/0749-5978(86)90044-0",
+          "design": "theory",
+          "directness": "theoretical",
+          "relevance": "Seminal definition separating component, coordinative and dynamic complexity; the coordinative and dynamic aspects bear directly on collaboration demands.",
+          "finding": "Defines task complexity as an objective property of a task based on its products, required acts and information cues, distinguishing component, coordinative and dynamic complexity."
+        },
+        {
+          "authors": "Hærem, T., Pentland, B. T., & Miller, K. D.",
+          "year": 2015,
+          "title": "Task complexity: Extending a core concept",
+          "venue": "Academy of Management Review, 40(3), 446-460",
+          "doi": "10.5465/amr.2013.0350",
+          "url": "https://doi.org/10.5465/amr.2013.0350",
+          "design": "theory / modeling",
+          "directness": "theoretical",
+          "relevance": "Extends task complexity to tasks involving multiple actors, i.e., the interdependent human collaboration case.",
+          "finding": "Models tasks as networks of required actions and information cues carried out by particular actors and proposes counting pathways in the task network as an index of complexity, better reflecting its exponential nature."
+        },
+        {
+          "authors": "Liu, P., & Li, Z.",
+          "year": 2012,
+          "title": "Task complexity: A review and conceptualization framework",
+          "venue": "International Journal of Industrial Ergonomics, 42(6), 553-568",
+          "doi": "10.1016/j.ergon.2012.09.001",
+          "url": "https://doi.org/10.1016/j.ergon.2012.09.001",
+          "design": "review",
+          "directness": "theoretical",
+          "relevance": "Catalogs the dimensions of task complexity (including relationship, variability, ambiguity and novelty) that overlap with other dimensions on this map.",
+          "finding": "Reviews definitions from structuralist, resource-requirement and interaction viewpoints and proposes a six-component task model with ten complexity dimensions."
+        },
+        {
+          "authors": "Malone, T. W., & Crowston, K.",
+          "year": 1994,
+          "title": "The interdisciplinary study of coordination",
+          "venue": "ACM Computing Surveys, 26(1), 87-119",
+          "doi": "10.1145/174666.174668",
+          "url": "https://doi.org/10.1145/174666.174668",
+          "design": "interdisciplinary review / theory",
+          "directness": "theoretical",
+          "relevance": "Frames coordination as managing dependencies among activities, linking the number and kinds of dependencies (complexity) to the coordination processes required.",
+          "finding": "Characterizes coordination theory in which coordination is the process of managing dependencies among activities, and analyzes processes for shared resources, producer/consumer relationships, simultaneity constraints and task/subtask dependencies."
+        },
+        {
+          "authors": "Marks, M. A., Mathieu, J. E., & Zaccaro, S. J.",
+          "year": 2001,
+          "title": "A temporally based framework and taxonomy of team processes",
+          "venue": "Academy of Management Review, 26(3), 356-376",
+          "doi": "10.2307/259182",
+          "url": "https://doi.org/10.2307/259182",
+          "design": "theory",
+          "directness": "theoretical",
+          "relevance": "Specifies team processes (transition, action, interpersonal) and how they are orchestrated across multiple performance episodes, a core account of coordination demands in complex work.",
+          "finding": "Defines team process in a multiphase episodic framework in which teams are multitasking units performing processes simultaneously and sequentially, and offers a taxonomy of team process dimensions reflecting action and transition phases."
+        },
+        {
+          "authors": "Vashdi, D. R., Bamberger, P. A., & Erez, M.",
+          "year": 2013,
+          "title": "Can surgical teams ever learn? The role of coordination, complexity, and transitivity in action team learning",
+          "venue": "Academy of Management Journal, 56(4), 945-971",
+          "doi": "10.5465/amj.2010.0501",
+          "url": "https://doi.org/10.5465/amj.2010.0501",
+          "design": "field study (250 surgical teams)",
+          "directness": "direct",
+          "relevance": "Complexity moderates the benefit of collaborative behaviors (helping, workload sharing) for team performance, an interaction between situation and collaboration process.",
+          "finding": "Higher action team learning was associated with shorter surgical duration, mediated by team helping and workload sharing, particularly under greater team task complexity; it was also directly associated with fewer adverse events in low-complexity surgeries."
+        },
+        {
+          "authors": "D'Innocenzo, L., Mathieu, J. E., & Kukenberger, M. R.",
+          "year": 2016,
+          "title": "A meta-analysis of different forms of shared leadership-team performance relations",
+          "venue": "Journal of Management, 42(7), 1964-1991",
+          "doi": "10.1177/0149206314525205",
+          "url": "https://doi.org/10.1177/0149206314525205",
+          "design": "meta-analysis (50 effect sizes)",
+          "directness": "direct",
+          "relevance": "Tests whether task complexity changes the benefit of distributing leadership (a collaboration belief/structure).",
+          "finding": "Shared leadership related positively to team performance overall; task complexity significantly moderated the relationship, with lower effect sizes observed for more complex tasks, and no significant moderation by team task interdependence."
+        },
+        {
+          "authors": "Stewart, G. L.",
+          "year": 2006,
+          "title": "A meta-analytic review of relationships between team design features and team performance",
+          "venue": "Journal of Management, 32(1), 29-55",
+          "doi": "10.1177/0149206305277792",
+          "url": "https://doi.org/10.1177/0149206305277792",
+          "design": "meta-analysis (93 studies)",
+          "directness": "adjacent",
+          "relevance": "Shows that design features such as autonomy and coordination relate to performance differently depending on task type/complexity.",
+          "finding": "Aggregated ability and disposition correlated positively with team performance; increased autonomy and intrateam coordination corresponded with higher performance, but the effect varied depending on task type."
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "title": "Available resources",
+      "synthesis": "Resource theories (conservation of resources, job demands-resources) and Hackman's enabling-conditions model predict that scarcity of time, information, material and social support depletes energy and attention and undermines engagement, while sufficient resources support effective teamwork; team-level data on social and informational resources, supportive organizational context and scarcity-related cooperation are consistent with this. However, direct tests of 'resource availability' on collaboration beliefs are heterogeneous, and cooperation under scarcity appears conditional on communication and equal access.",
+      "evidence_note": "Evidence is spread across theories and adjacent constructs; few studies measure overall resource availability against collaboration beliefs directly. The Mani et al. study is individual-level, about poverty rather than work teams.",
+      "studies": [
+        {
+          "authors": "Hobfoll, S. E.",
+          "year": 1989,
+          "title": "Conservation of resources: A new attempt at conceptualizing stress",
+          "venue": "American Psychologist, 44(3), 513-524",
+          "doi": "10.1037/0003-066X.44.3.513",
+          "url": "https://doi.org/10.1037/0003-066X.44.3.513",
+          "design": "theory",
+          "directness": "theoretical",
+          "relevance": "Foundational theory that actual or threatened loss of valued resources produces stress and drives protective behavior, informing how scarcity can shift cooperative vs defensive stances at work.",
+          "finding": "Presents the conservation-of-resources model: people strive to retain, protect and build resources, and what is threatening is the potential or actual loss of those resources."
+        },
+        {
+          "authors": "Bakker, A. B., & Demerouti, E.",
+          "year": 2007,
+          "title": "The job demands-resources model: State of the art",
+          "venue": "Journal of Managerial Psychology, 22(3), 309-328",
+          "doi": "10.1108/02683940710733115",
+          "url": "https://doi.org/10.1108/02683940710733115",
+          "design": "review",
+          "directness": "theoretical",
+          "relevance": "Organizes job resources (including social support, team climate, information) as drivers of engagement and buffers of demands.",
+          "finding": "Provides an overview of the JD-R model: job demands drain energy and are linked to strain, job resources are functional for goals and promote growth, and the paper reviews evidence for the model's main propositions."
+        },
+        {
+          "authors": "Costa, P. L., Passos, A. M., & Bakker, A. B.",
+          "year": 2015,
+          "title": "Direct and contextual influence of team conflict on team resources, team work engagement, and team performance",
+          "venue": "Negotiation and Conflict Management Research, 8(4), 211-227",
+          "doi": "10.1111/ncmr.12061",
+          "url": "https://doi.org/10.1111/ncmr.12061",
+          "design": "field study (82 research teams, with objective performance data)",
+          "directness": "direct",
+          "relevance": "Team-level test that team resources relate to engagement and that conflict conditions this (collaboration climate x resources).",
+          "finding": "Only task conflict directly influenced team work engagement; relationship conflict weakened the relationship between team resources and team work engagement, whereas task conflict strengthened the relationship between team work engagement and team performance."
+        },
+        {
+          "authors": "Wageman, R., Hackman, J. R., & Lehman, E.",
+          "year": 2005,
+          "title": "Team Diagnostic Survey: Development of an instrument",
+          "venue": "The Journal of Applied Behavioral Science, 41(4), 373-398",
+          "doi": "10.1177/0021886305281984",
+          "url": "https://doi.org/10.1177/0021886305281984",
+          "design": "instrument development (theory-based survey)",
+          "directness": "theoretical",
+          "relevance": "Operationalizes Hackman's enabling conditions, including a supportive organizational context (e.g., material resources, information, training), as measurable conditions for team effectiveness.",
+          "finding": "Describes a survey instrument for diagnosing teams on five enabling conditions (real team, compelling direction, enabling structure, supportive context, available coaching) specified by Hackman's theory; this entry relies on the paper's description of the instrument and theory rather than a reported effect size."
+        },
+        {
+          "authors": "Mathieu, J. E., Maynard, M. T., Taylor, S. R., Gilson, L. L., & Ruddy, T. M.",
+          "year": 2007,
+          "title": "An examination of the effects of organizational district and team contexts on team processes and performance: A meso-mediational model",
+          "venue": "Journal of Organizational Behavior, 28(7), 891-910",
+          "doi": "10.1002/job.480",
+          "url": "https://doi.org/10.1002/job.480",
+          "design": "longitudinal cross-level field study",
+          "directness": "adjacent",
+          "relevance": "Tests how organizational context (openness climate, multi-team coordination) supports team processes and performance, a proxy for contextual support/resources.",
+          "finding": "Team-level interdependence related positively to team performance, partially mediated by processes; district-level openness climate related to team performance fully mediated by team processes, whereas multi-team coordination unexpectedly showed a direct cross-level relationship with performance."
+        },
+        {
+          "authors": "Aquino, K., & Reed, A., II",
+          "year": 1998,
+          "title": "A social dilemma perspective on cooperative behavior in organizations: The effects of scarcity, communication, and unequal access on the use of a shared resource",
+          "venue": "Group & Organization Management, 23(4), 390-413",
+          "doi": "10.1177/1059601198234004",
+          "url": "https://doi.org/10.1177/1059601198234004",
+          "design": "laboratory experiment (208 students role-playing division managers)",
+          "directness": "direct",
+          "relevance": "Directly manipulates resource scarcity (replenishment) and tests cooperation in a shared-resource dilemma, with communication and equal access as moderators.",
+          "finding": "A decline in scarcity increased cooperation only when groups were allowed to communicate and when there was equal access to resources; the effect of communication was strongly supported and that of resource distribution moderately supported."
+        },
+        {
+          "authors": "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J.",
+          "year": 2013,
+          "title": "Poverty impedes cognitive function",
+          "venue": "Science, 341(6149), 976-980",
+          "doi": "10.1126/science.1238041",
+          "url": "https://doi.org/10.1126/science.1238041",
+          "design": "laboratory experiment and quasi-experimental field study (individuals)",
+          "directness": "adjacent",
+          "relevance": "Individual-level evidence that scarcity of resources consumes cognitive capacity, a mechanism by which scarcity could reduce bandwidth for collaboration; not a team study.",
+          "finding": "Thinking about financially demanding problems reduced cognitive performance among poor but not well-off participants, and farmers showed diminished cognitive performance before harvest (when poorer) relative to after harvest; the authors attribute this to poverty-related concerns consuming mental resources."
+        }
+      ]
+    },
+    {
+      "n": 57,
+      "title": "Nature of the work",
+      "synthesis": "Task type and interdependence are among the best-supported situational moderators in the team literature: the structure, coordination mode and even the effect of conflict or autonomy on performance depend on whether the work is conceptual or behavioral, routine or complex, pooled, sequential, reciprocal or team-based. Person-situation work (trait activation, growth-need strength) adds that the same job features matter more or less depending on the person.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Stewart, G. L., & Barrick, M. R.",
+          "year": 2000,
+          "title": "Team structure and performance: Assessing the mediating role of intrateam process and the moderating role of task type",
+          "venue": "Academy of Management Journal, 43(2), 135-148",
+          "doi": "10.2307/1556372",
+          "url": "https://doi.org/10.2307/1556372",
+          "design": "field study (45 production teams, 626 individuals)",
+          "directness": "direct",
+          "relevance": "Directly tests task type (conceptual vs behavioral) as a moderator of interdependence and team self-leadership effects on performance.",
+          "finding": "For conceptual tasks, interdependence had a U-shaped relationship with performance and self-leadership a positive linear one; for behavioral tasks, interdependence had an inverted-U relationship and self-leadership a negative linear one; intrateam process mediated interdependence effects but not self-leadership effects."
+        },
+        {
+          "authors": "Devine, D. J.",
+          "year": 2002,
+          "title": "A review and integration of classification systems relevant to teams in organizations",
+          "venue": "Group Dynamics: Theory, Research, and Practice, 6(4), 291-310",
+          "doi": "10.1037/1089-2699.6.4.291",
+          "url": "https://doi.org/10.1037/1089-2699.6.4.291",
+          "design": "review / taxonomy",
+          "directness": "theoretical",
+          "relevance": "Offers a taxonomy of team types organized by the kind of work (e.g., work cycle, task structure, risk), useful for specifying what the work demands.",
+          "finding": "Integrates classification schemes into 14 team types classified on 7 contextual dimensions (fundamental work cycle, physical ability requirements, temporal duration, task structure, active resistance, hardware dependence, health risk), in two clusters (intellectual and physical work teams)."
+        },
+        {
+          "authors": "Van de Ven, A. H., Delbecq, A. L., & Koenig, R., Jr.",
+          "year": 1976,
+          "title": "Determinants of coordination modes within organizations",
+          "venue": "American Sociological Review, 41(2), starting p. 322",
+          "doi": "10.2307/2094477",
+          "url": "https://doi.org/10.2307/2094477",
+          "design": "cross-sectional field study (197 work units)",
+          "directness": "direct",
+          "relevance": "Tests Thompson's interdependence typology: how task uncertainty, interdependence and unit size shape which coordination modes (impersonal, personal, group) units use.",
+          "finding": "Findings from 197 work units in an employment-security agency largely supported hypotheses that task uncertainty, interdependence and unit size explain use of impersonal, personal and group coordination modes, with different degrees and kinds of influence from each factor."
+        },
+        {
+          "authors": "Saavedra, R., Earley, P. C., & Van Dyne, L.",
+          "year": 1993,
+          "title": "Complex interdependence in task-performing groups",
+          "venue": "Journal of Applied Psychology, 78(1), 61-72",
+          "doi": "10.1037/0021-9010.78.1.61",
+          "url": "https://doi.org/10.1037/0021-9010.78.1.61",
+          "design": "laboratory experiment (118 three-person groups)",
+          "directness": "direct",
+          "relevance": "Experimentally varies task interdependence type (pooled, sequential, reciprocal, team) together with goal and feedback interdependence and examines task strategy, conflict and performance.",
+          "finding": "Complex interdependence (task x goal x feedback) affected perceived effectiveness of group task strategy; task strategy and intragroup conflict partially mediated the effects on group performance quantity and quality."
+        },
+        {
+          "authors": "Courtright, S. H., Thurgood, G. R., Stewart, G. L., & Pierotti, A. J.",
+          "year": 2015,
+          "title": "Structural interdependence in teams: An integrative framework and meta-analysis",
+          "venue": "Journal of Applied Psychology, 100(6), 1825-1846",
+          "doi": "10.1037/apl0000027",
+          "url": "https://doi.org/10.1037/apl0000027",
+          "design": "meta-analysis (107 samples, 7,563 teams)",
+          "directness": "direct",
+          "relevance": "Separates task interdependence from outcome interdependence and links each to different team processes.",
+          "finding": "Meta-analytic path model supported that task interdependence relates to team performance mainly via task-focused functioning (transition/action processes, collective efficacy) while outcome interdependence relates to performance via relational functioning (interpersonal processes, cohesion)."
+        },
+        {
+          "authors": "De Dreu, C. K. W., & Weingart, L. R.",
+          "year": 2003,
+          "title": "Task versus relationship conflict, team performance, and team member satisfaction: A meta-analysis",
+          "venue": "Journal of Applied Psychology, 88(4), 741-749",
+          "doi": "10.1037/0021-9010.88.4.741",
+          "url": "https://doi.org/10.1037/0021-9010.88.4.741",
+          "design": "meta-analysis (30 studies)",
+          "directness": "direct",
+          "relevance": "Shows that the work's complexity (task type) changes how harmful conflict is for team performance.",
+          "finding": "Task and relationship conflict were both negatively related to team performance and satisfaction; conflict had stronger negative relations with performance in highly complex tasks (decision making, project, mixed) than in less complex (production) tasks."
+        },
+        {
+          "authors": "Tett, R. P., & Burnett, D. D.",
+          "year": 2003,
+          "title": "A personality trait-based interactionist model of job performance",
+          "venue": "Journal of Applied Psychology, 88(3), 500-517",
+          "doi": "10.1037/0021-9010.88.3.500",
+          "url": "https://doi.org/10.1037/0021-9010.88.3.500",
+          "design": "theory / model",
+          "directness": "theoretical",
+          "relevance": "PERSON-SITUATION: trait activation model specifying task, social and organizational features (job demands, distracters, constraints, releasers, facilitators) that determine when personality is expressed in work behavior.",
+          "finding": "Proposes that personality traits are expressed as valued work behavior in response to trait-relevant situational cues, and distinguishes five situational features operating at task, social and organizational levels."
+        },
+        {
+          "authors": "Loher, B. T., Noe, R. A., Moeller, N. L., & Fitzgerald, M. P.",
+          "year": 1985,
+          "title": "A meta-analysis of the relation of job characteristics to job satisfaction",
+          "venue": "Journal of Applied Psychology, 70(2), 280-289",
+          "doi": "10.1037/0021-9010.70.2.280",
+          "url": "https://doi.org/10.1037/0021-9010.70.2.280",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "PERSON-SITUATION: tests whether growth need strength moderates the effect of job/task design on satisfaction (individual-level, not team-level).",
+          "finding": "Found a moderate relation between job characteristics and job satisfaction that was stronger for employees high in growth need strength; situational characteristics appeared more important for satisfaction among employees low in growth need strength."
+        }
+      ]
+    }
+  ]
+}

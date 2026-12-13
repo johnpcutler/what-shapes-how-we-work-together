@@ -1,0 +1,453 @@
+{
+  "group": "relationships",
+  "dimensions": [
+    {
+      "n": 41,
+      "title": "Mutual trust",
+      "synthesis": "Trust is consistently linked to cooperation, risk taking and team performance, and the strongest evidence points to perceived ability, benevolence and integrity of the other party as its main bases. Effects are not uniform: team-level trust matters more under some structural conditions (task interdependence, authority and skill differentiation), and the evidence mostly measures one side of the relationship (the trustor's view) rather than reciprocal trust within a dyad.",
+      "evidence_note": "Strong meta-analytic base. Note that most primary studies are correlational and self-report; reciprocal (dyadic, both-directions) trust is much less studied than a one-way trustor view. Interaction evidence is mainly at the situation/team-structure level (de Jong et al.) and referent level (Dirks & Ferrin), with less on person-by-relationship interactions beyond trust propensity.",
+      "studies": [
+        {
+          "authors": "Mayer, R. C., Davis, J. H., & Schoorman, F. D.",
+          "year": 1995,
+          "title": "An integrative model of organizational trust",
+          "venue": "Academy of Management Review, 20(3), 709-734",
+          "doi": "10.5465/amr.1995.9508080335",
+          "url": "https://doi.org/10.5465/amr.1995.9508080335",
+          "design": "theoretical model",
+          "directness": "theoretical",
+          "relevance": "Foundational dyadic model of trust: separates the trustor's characteristics (including propensity), the trustee's perceived trustworthiness, and the perceived risk in the situation. Directly addresses the question 'what is trust based on?' and explicitly integrates person and situation factors, i.e. a cross-level interaction logic.",
+          "finding": "Defines trust as willingness to be vulnerable to another party based on an expectation of a particular action, irrespective of ability to monitor or control. Proposes that characteristics of the trustee (ability, benevolence, integrity) and of the trustor, together with perceived risk, lead to risk taking in the relationship."
+        },
+        {
+          "authors": "Colquitt, J. A., Scott, B. A., & LePine, J. A.",
+          "year": 2007,
+          "title": "Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance",
+          "venue": "Journal of Applied Psychology, 92(4), 909-927",
+          "doi": "10.1037/0021-9010.92.4.909",
+          "url": "https://doi.org/10.1037/0021-9010.92.4.909",
+          "design": "meta-analysis (132 independent samples)",
+          "directness": "direct",
+          "relevance": "Tests the bases of trust (ability, benevolence, integrity of the other party; the trustor's own dispositional propensity) against risk taking, task performance, citizenship and counterproductive behaviour, across leader and coworker referents. Speaks to person (propensity) by relationship (trustworthiness) contributions to cooperation-relevant behaviour.",
+          "finding": "Ability, benevolence and integrity were strongly related to trust (corrected correlations of roughly .6 to .7 in the paper's Table 2). Meta-analytic SEM supported partial mediation: trustworthiness and trust propensity explained incremental variance in behavioural outcomes beyond trust, and results generalised across trust measures and referents (leaders, coworkers)."
+        },
+        {
+          "authors": "de Jong, B. A., Dirks, K. T., & Gillespie, N.",
+          "year": 2016,
+          "title": "Trust and team performance: A meta-analysis of main effects, moderators, and covariates",
+          "venue": "Journal of Applied Psychology, 101(8), 1134-1150",
+          "doi": "10.1037/apl0000110",
+          "url": "https://doi.org/10.1037/apl0000110",
+          "design": "meta-analysis (112 independent studies, N = 7,763 teams)",
+          "directness": "direct",
+          "relevance": "Team-level evidence that intrateam trust relates to team performance. INTERACTION FLAG: the trust-performance link is moderated by structural features of the situation (task interdependence, authority differentiation, skill differentiation), so the value of trust depends on how the relationship/team is structured.",
+          "finding": "Intrateam trust was positively related to team performance (rho = .30), holding after controlling for trust in the leader and past performance and across cognitive and affective trust. The relationship was contingent on task interdependence, authority differentiation and skill differentiation."
+        },
+        {
+          "authors": "McAllister, D. J.",
+          "year": 1995,
+          "title": "Affect- and cognition-based trust as foundations for interpersonal cooperation in organizations",
+          "venue": "Academy of Management Journal, 38(1), 24-59",
+          "doi": "10.5465/256727",
+          "url": "https://doi.org/10.5465/256727",
+          "design": "field study (194 managers and professionals) plus theory",
+          "directness": "direct",
+          "relevance": "Seminal source for the two bases of interpersonal trust (affect-based and cognition-based) and their implications for cooperative behaviour between specific colleagues, i.e. what the trust in a relationship rests on.",
+          "finding": "Addressed the nature and functioning of interpersonal trust among managers and professionals, factors influencing its development, and its implications for behaviour and performance, drawing on sociological and close-relationships literatures and testing the framework in a field setting with 194 managers and professionals (abstract-level summary)."
+        },
+        {
+          "authors": "Dirks, K. T., & Ferrin, D. L.",
+          "year": 2002,
+          "title": "Trust in leadership: Meta-analytic findings and implications for research and practice",
+          "venue": "Journal of Applied Psychology, 87(4), 611-628",
+          "doi": "10.1037/0021-9010.87.4.611",
+          "url": "https://doi.org/10.1037/0021-9010.87.4.611",
+          "design": "meta-analysis (k = 106)",
+          "directness": "direct",
+          "relevance": "Quantifies how trust in a direct leader (a vertical dyad) relates to work outcomes and antecedents, and shows results differ by trust referent (direct leader vs organisational leadership) and trust definition. Useful for the 'trust in whom, based on what' structure of the dimension.",
+          "finding": "Provides estimates of relationships between trust in leadership and key outcomes, antecedents and correlates; relationships differ systematically by referent and definition of trust, and direct leaders such as supervisors appear to be a particularly important referent."
+        },
+        {
+          "authors": "Dirks, K. T., & Ferrin, D. L.",
+          "year": 2001,
+          "title": "The role of trust in organizational settings",
+          "venue": "Organization Science, 12(4), 450-467",
+          "doi": "10.1287/orsc.12.4.450.10640",
+          "url": "https://doi.org/10.1287/orsc.12.4.450.10640",
+          "design": "theoretical review of 40 years of empirical studies",
+          "directness": "theoretical",
+          "relevance": "INTERACTION FLAG: develops a moderating model in which trust shapes how other determinants (e.g. incentives, information) affect attitudes, perceptions, behaviour and performance, alongside the main-effects model. Directly frames trust as a relationship property that conditions the effects of other factors.",
+          "finding": "Contrasts two models of how trust has positive effects: direct (main) effects on outcomes versus trust facilitating or hindering (moderating) the effects of other determinants via two perceptual processes, and discusses conditions under which each is likely to apply."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "title": "Shared history",
+      "synthesis": "Prior experience of working together is repeatedly associated with better coordination and team performance, and with greater comfort in open exchange, but it is not uniformly beneficial: very long stable membership has been linked to reduced external communication and worse technical performance, and the benefit of familiarity depends on the task (e.g. how information is distributed). Evidence is stronger on familiarity (number/length of past interactions) than on the quality or content of what people have been through together.",
+      "evidence_note": "Most studies measure familiarity or tenure together rather than the valence or content of shared experiences (e.g. conflict, crisis, betrayal), which is what the dimension's guiding question asks about. The 'history shapes expectations' pathway is supported indirectly (Gulati on repeated ties and trust-based governance; Gruenfeld on process differences) rather than by direct tests. Familiarity effects in several studies are correlational/observational.",
+      "studies": [
+        {
+          "authors": "Huckman, R. S., Staats, B. R., & Upton, D. M.",
+          "year": 2009,
+          "title": "Team familiarity, role experience, and performance: Evidence from Indian software services",
+          "venue": "Management Science, 55(1), 85-100",
+          "doi": "10.1287/mnsc.1080.0921",
+          "url": "https://doi.org/10.1287/mnsc.1080.0921",
+          "design": "large archival field study (Wipro development projects, 2004-2006)",
+          "directness": "direct",
+          "relevance": "Measures shared history as team familiarity (average number of times each member has worked with every other) and relates it to project quality and schedule adherence in real teams.",
+          "finding": "Team familiarity had a significant positive effect on performance, whereas conventional individual experience measures (e.g. years at the firm) were not consistently related to performance; role experience was associated with better team performance."
+        },
+        {
+          "authors": "Reagans, R., Argote, L., & Brooks, D.",
+          "year": 2005,
+          "title": "Individual experience and experience working together: Predicting learning rates from knowing who knows what and knowing how to work together",
+          "venue": "Management Science, 51(6), 869-881",
+          "doi": "10.1287/mnsc.1050.0366",
+          "url": "https://doi.org/10.1287/mnsc.1050.0366",
+          "design": "field study in a teaching hospital (joint replacement procedures; completion time)",
+          "directness": "direct",
+          "relevance": "Separates individual experience from experience working together and shows the latter contributes to team performance via coordination, relevant to what shared history adds beyond individual skill (a person-versus-relationship distinction).",
+          "finding": "Each kind of experience (individual, organisational, and experience working together) made a distinct contribution to team performance when the others were controlled."
+        },
+        {
+          "authors": "Harrison, D. A., Mohammed, S., McGrath, J. E., Florey, A. T., & Vanderstoep, S. W.",
+          "year": 2003,
+          "title": "Time matters in team performance: Effects of member familiarity, entrainment, and task discontinuity on speed and quality",
+          "venue": "Personnel Psychology, 56(3), 633-669",
+          "doi": "10.1111/j.1744-6570.2003.tb00753.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2003.tb00753.x",
+          "design": "longitudinal laboratory study of familiar, continuing and one-shot teams",
+          "directness": "direct",
+          "relevance": "Compares teams with prior shared history against initially unfamiliar teams that accumulate history over weekly sessions, showing how history built over time affects speed and quality of collaboration.",
+          "finding": "Continuing teams reached the speed levels of initially familiar teams, while one-shot teams were consistently slower; continuing teams also tended to produce higher-quality output than one-shot teams."
+        },
+        {
+          "authors": "Gruenfeld, D. H., Mannix, E. A., Williams, K. Y., & Neale, M. A.",
+          "year": 1996,
+          "title": "Group composition and decision making: How member familiarity and information distribution affect process and performance",
+          "venue": "Organizational Behavior and Human Decision Processes, 67(1), 1-15",
+          "doi": "10.1006/obhd.1996.0061",
+          "url": "https://doi.org/10.1006/obhd.1996.0061",
+          "design": "experiment (71 three-person groups of Executive MBA students)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: familiarity interacts with the situation (whether information is fully or partially shared). Also reports process differences, with familiar groups reporting more comfort expressing disagreement, linking history to voice and communication.",
+          "finding": "All-stranger groups were most likely to identify the correct suspect when information was fully shared, whereas all-familiar and 2-familiar/1-stranger groups did best when critical clues were unshared; process analysis attributed this to an aggregation strategy among strangers and an information pooling strategy among familiar groups."
+        },
+        {
+          "authors": "Katz, R.",
+          "year": 1982,
+          "title": "The effects of group longevity on project communication and performance",
+          "venue": "Administrative Science Quarterly, 27(1), 81ff.",
+          "doi": "10.2307/2392547",
+          "url": "https://doi.org/10.2307/2392547",
+          "design": "field study of 50 R&D project groups",
+          "directness": "direct",
+          "relevance": "Classic counter-evidence that long shared history is not always beneficial: relates how long members have worked together to communication behaviour (including with outside information sources) and performance.",
+          "finding": "Project groups became increasingly isolated from key information sources inside and outside their organisations as membership stability increased, and these reductions in communication adversely affected technical performance."
+        },
+        {
+          "authors": "Goodman, P. S., & Leyden, D. P.",
+          "year": 1991,
+          "title": "Familiarity and group productivity",
+          "venue": "Journal of Applied Psychology, 76(4), 578-586",
+          "doi": "10.1037/0021-9010.76.4.578",
+          "url": "https://doi.org/10.1037/0021-9010.76.4.578",
+          "design": "field study of 26 coal-mining crews in two mines",
+          "directness": "direct",
+          "relevance": "Shows productivity effects when absenteeism-driven staffing changes disrupt familiarity with jobs, work sections and crew mates in a highly interdependent work setting.",
+          "finding": "Data from 26 crews in two underground coal mines indicated that lower levels of familiarity are associated with lower productivity."
+        },
+        {
+          "authors": "Gulati, R.",
+          "year": 1995,
+          "title": "Does familiarity breed trust? The implications of repeated ties for contractual choice in alliances",
+          "venue": "Academy of Management Journal, 38(1), 85-112",
+          "doi": "10.5465/256729",
+          "url": "https://doi.org/10.5465/256729",
+          "design": "archival study of multi-industry alliances 1970-1989",
+          "directness": "adjacent",
+          "relevance": "Inter-firm rather than interpersonal, but a clear test of whether a history of repeated ties changes what partners expect of each other and how they structure the relationship (less formal governance).",
+          "finding": "Repeated alliances between the same two partners were less likely than other alliances to be organised using equity, which the author interprets as the role of trust emerging from repeated ties."
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "title": "Interdependence",
+      "synthesis": "Task and outcome (goal/reward) interdependence are well-established structural features of relationships and teams that shape coordination, team processes, cooperation and performance, with task interdependence tending to work through task-focused processes and outcome interdependence through relational ones. Several studies show that the effects of interdependence depend on other factors (match between task and outcome interdependence, individual autonomy preferences, team diversity, level of analysis), so it is best treated as conditional rather than uniformly beneficial.",
+      "evidence_note": null,
+      "studies": [
+        {
+          "authors": "Courtright, S. H., Thurgood, G. R., Stewart, G. L., & Pierotti, A. J.",
+          "year": 2015,
+          "title": "Structural interdependence in teams: An integrative framework and meta-analysis",
+          "venue": "Journal of Applied Psychology, 100(6), 1825-1846",
+          "doi": "10.1037/apl0000027",
+          "url": "https://doi.org/10.1037/apl0000027",
+          "design": "meta-analysis (107 independent samples, 7,563 teams) with integrative framework",
+          "directness": "direct",
+          "relevance": "Core meta-analytic evidence on the two forms of interdependence (task and outcome) and the different team mechanisms through which each relates to team performance.",
+          "finding": "The meta-analytic path model supported a pattern in which task interdependence is primarily associated with team performance through task-focused functioning (transition/action processes, collective efficacy), and outcome interdependence through relational functioning (interpersonal processes, cohesion)."
+        },
+        {
+          "authors": "Wageman, R.",
+          "year": 1995,
+          "title": "Interdependence and group effectiveness",
+          "venue": "Administrative Science Quarterly, 40(1), 145-180",
+          "doi": "10.2307/2393703",
+          "url": "https://doi.org/10.2307/2393703",
+          "design": "field study of work groups in a large US corporation",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: examines how task design and reward design jointly shape group functioning and how individuals' autonomy preferences moderate their responses to interdependence (person x structure).",
+          "finding": "Per the abstract record, groups performed best when tasks and outcomes were either purely group-based or purely individual (hybrid designs did worse), and individuals' autonomy preferences moderated responses to interdependence."
+        },
+        {
+          "authors": "Gully, S. M., Incalcaterra, K. A., Joshi, A., & Beaubien, J. M.",
+          "year": 2002,
+          "title": "A meta-analysis of team-efficacy, potency, and performance: Interdependence and level of analysis as moderators of observed relationships",
+          "venue": "Journal of Applied Psychology, 87(5), 819-832",
+          "doi": "10.1037/0021-9010.87.5.819",
+          "url": "https://doi.org/10.1037/0021-9010.87.5.819",
+          "design": "meta-analysis (67 studies, 256 effect sizes)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: interdependence is treated as a moderator of how team confidence beliefs (efficacy) relate to performance, and level of analysis (individual vs team) also moderates; useful for the multi-level framing.",
+          "finding": "Relationships were stronger at the team level (rho = .39) than the individual level (rho = .20). Interdependence moderated the team-efficacy-performance relationship (stronger when interdependence was high, rho = .45, than low, rho = .34) but not the potency-performance relationship."
+        },
+        {
+          "authors": "Van der Vegt, G., Emans, B., & Van de Vliert, E.",
+          "year": 2000,
+          "title": "Team members' affective responses to patterns of intragroup interdependence and job complexity",
+          "venue": "Journal of Management, 26(4), 633-655",
+          "doi": "10.1177/014920630002600403",
+          "url": "https://doi.org/10.1177/014920630002600403",
+          "design": "questionnaire study, 114 technical consultants (cross-level)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: cross-level interactions between individual-level task interdependence and team-level outcome interdependence on commitment and satisfaction; shows match/mismatch effects of the kind of dependence people experience.",
+          "finding": "Individual task interdependence and job complexity were positively related to job satisfaction, team satisfaction, job commitment and team commitment. The relations were stronger in high-outcome-interdependent teams, and a match between high task and high outcome interdependence produced more positive responses than mismatches; high job complexity mitigated the unfavourable effects of mismatch."
+        },
+        {
+          "authors": "Van der Vegt, G. S., & Janssen, O.",
+          "year": 2003,
+          "title": "Joint impact of interdependence and group diversity on innovation",
+          "venue": "Journal of Management, 29(5), 729-751",
+          "doi": "10.1016/s0149-2063(03)00033-3",
+          "url": "https://doi.org/10.1016/s0149-2063(03)00033-3",
+          "design": "multilevel questionnaire study, 343 members of 41 work teams",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: shows that the effect of perceived task interdependence on innovative behaviour depends jointly on perceived goal interdependence (individual level) and on the diversity of the team (group level).",
+          "finding": "In homogeneous teams, perceived task and goal interdependence were not related to innovative behaviour. In heterogeneous teams, task interdependence was strongly and positively related to innovative behaviour for individuals who perceived high goal interdependence, and unrelated for those who perceived low goal interdependence."
+        },
+        {
+          "authors": "Johnson, D. W., Maruyama, G., Johnson, R., Nelson, D., & Skon, L.",
+          "year": 1981,
+          "title": "Effects of cooperative, competitive, and individualistic goal structures on achievement: A meta-analysis",
+          "venue": "Psychological Bulletin, 89(1), 47-62",
+          "doi": "10.1037/0033-2909.89.1.47",
+          "url": "https://doi.org/10.1037/0033-2909.89.1.47",
+          "design": "meta-analysis (122 studies; mainly educational settings)",
+          "directness": "adjacent",
+          "relevance": "Classic evidence on how positively interdependent (cooperative) versus competitive or individualistic goal structures affect achievement and productivity; mostly classroom samples, so generalisation to work teams is indirect.",
+          "finding": "Cooperation was superior to competition and individualistic efforts for achievement and productivity, cooperation without intergroup competition was better than cooperation with it, and interpersonal competition and individualistic efforts did not differ significantly."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "title": "Power differentials",
+      "synthesis": "A feeling of low power relative to others is linked to withholding input (silence), while leader openness and a sense of safety can offset this; holding more power is linked in experiments to less perspective-taking and more risk-taking, with responsibility attenuating some effects. Evidence is richest on upward voice and on the psychology of the powerful, thinner on field tests of dyad-level power asymmetry and cooperation, and several key findings come from lab priming studies; person-by-relationship interaction evidence (sense of power x target openness, power distance orientation x leader behaviour) exists but is limited in volume.",
+      "evidence_note": "Direct field evidence on dyad-level power asymmetry and cooperation or trust is thinner than evidence on voice/silence and on the psychology of power; several studies are experimental priming designs (Anderson & Galinsky; Galinsky et al.). Kirkman et al. concerns individual power distance orientation rather than relationship power asymmetry (adjacent). Studies on the effects of the power-holder on subordinate outcomes outnumber studies of how both parties' perceptions of the asymmetry jointly shape collaboration.",
+      "studies": [
+        {
+          "authors": "Morrison, E. W., See, K. E., & Pan, C.",
+          "year": 2015,
+          "title": "An approach-inhibition model of employee silence: The joint effects of personal sense of power and target openness",
+          "venue": "Personnel Psychology, 68(3), 547-580",
+          "doi": "10.1111/peps.12087",
+          "url": "https://doi.org/10.1111/peps.12087",
+          "design": "multi-method (laboratory experiment plus two field surveys, including healthcare workers)",
+          "directness": "direct",
+          "relevance": "INTERACTION FLAG: person (sense of power relative to others at work) by relationship/situation (perceived openness of the target) interaction on whether people speak up. Directly addresses how power asymmetry shapes what each person says.",
+          "finding": "Silence was rooted in the psychological experience of powerlessness, but perceived target openness mitigated this relationship, encouraging employees to speak up when they would not otherwise do so."
+        },
+        {
+          "authors": "Detert, J. R., & Burris, E. R.",
+          "year": 2007,
+          "title": "Leadership behavior and employee voice: Is the door really open?",
+          "venue": "Academy of Management Journal, 50(4), 869-884",
+          "doi": "10.5465/amj.2007.26279183",
+          "url": "https://doi.org/10.5465/amj.2007.26279183",
+          "design": "two-phase multilevel field study (3,149 employees, 223 managers, restaurant chain)",
+          "directness": "adjacent",
+          "relevance": "Studies voice upward in a power-asymmetric relationship (manager and subordinates): how manager behaviour shapes whether subordinates assess speaking up as safe. INTERACTION FLAG: effects of leader behaviour differ by employee performance level.",
+          "finding": "Managerial openness was more consistently related to voice than transformational leadership, controlling for subordinate personality, satisfaction and demographics; the relationship was mediated by perceived psychological safety, and leadership behaviours had the strongest impact on the voice of the best-performing employees."
+        },
+        {
+          "authors": "Kish-Gephart, J. J., Detert, J. R., Trevino, L. K., & Edmondson, A. C.",
+          "year": 2009,
+          "title": "Silenced by fear: The nature, sources, and consequences of fear at work",
+          "venue": "Research in Organizational Behavior, 29, 163-193",
+          "doi": "10.1016/j.riob.2009.07.002",
+          "url": "https://doi.org/10.1016/j.riob.2009.07.002",
+          "design": "theoretical review across disciplines",
+          "directness": "theoretical",
+          "relevance": "Integrates research on fear of challenging authority and its effects on workplace silence, clarifying why status/power gaps inhibit upward communication and how fear intensity shapes types of silence.",
+          "finding": "Argues that people often stay silent out of fear of negative personal and professional consequences, differentiates types of silence by fear intensity and available response time, and proposes that repeated fear-driven silence can become habituated silence."
+        },
+        {
+          "authors": "Magee, J. C., & Galinsky, A. D.",
+          "year": 2008,
+          "title": "Social hierarchy: The self-reinforcing nature of power and status",
+          "venue": "Academy of Management Annals, 2(1), 351-398",
+          "doi": "10.1080/19416520802211628",
+          "url": "https://doi.org/10.1080/19416520802211628",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Defines power (control over valued resources) and status (respect in others' eyes) as distinct bases of hierarchy and explains why power asymmetries tend to reinforce themselves through the powerful's psychology and the expectations of others.",
+          "finding": "Argues that power transforms individual psychology so that the powerful think and act in ways that retain and acquire power, and that status generates expectations and opportunities favouring those with prior status; also discusses hierarchy-enhancing belief systems and conditions under which hierarchies change."
+        },
+        {
+          "authors": "Anderson, C., & Galinsky, A. D.",
+          "year": 2006,
+          "title": "Power, optimism, and risk-taking",
+          "venue": "European Journal of Social Psychology, 36(4), 511-536",
+          "doi": "10.1002/ejsp.324",
+          "url": "https://doi.org/10.1002/ejsp.324",
+          "design": "five experimental/correlational studies, including a face-to-face negotiation",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: shows that power effects on behaviour in an interactive negotiation (divulging interests) are attenuated when the powerful person feels responsible, i.e. a person x situation moderation. Informs how power asymmetry shapes what each party does.",
+          "finding": "A higher sense of power increased optimism in perceiving risks and risk-taking; in a face-to-face negotiation, those with a higher sense of power took more risks by divulging their interests. Effects were mediated by optimistic risk perceptions and attenuated when high-power individuals felt a sense of responsibility."
+        },
+        {
+          "authors": "Galinsky, A. D., Magee, J. C., Inesi, M. E., & Gruenfeld, D. H.",
+          "year": 2006,
+          "title": "Power and perspectives not taken",
+          "venue": "Psychological Science, 17(12), 1068-1074",
+          "doi": "10.1111/j.1467-9280.2006.01824.x",
+          "url": "https://doi.org/10.1111/j.1467-9280.2006.01824.x",
+          "design": "four experiments and a correlational study",
+          "directness": "adjacent",
+          "relevance": "Shows a mechanism by which power gaps can impair collaboration: the more powerful party is less likely to take the other's perspective or read their emotions, which bears on communication and coordination quality in asymmetric relationships. Includes an individual-difference measure of power.",
+          "finding": "High-power participants were less likely than low-power participants to adopt another's visual perspective, to account for others lacking their privileged knowledge, and to accurately identify others' emotion expressions; individual difference measures of power were negatively related to perspective taking."
+        },
+        {
+          "authors": "Kirkman, B. L., Chen, G., Farh, J.-L., Chen, Z. X., & Lowe, K. B.",
+          "year": 2009,
+          "title": "Individual power distance orientation and follower reactions to transformational leaders: A cross-level, cross-cultural examination",
+          "venue": "Academy of Management Journal, 52(4), 744-764",
+          "doi": "10.5465/amj.2009.43669971",
+          "url": "https://doi.org/10.5465/amj.2009.43669971",
+          "design": "multilevel field study (560 followers and 174 leaders, China and US)",
+          "directness": "adjacent",
+          "relevance": "INTERACTION FLAG: individual power distance orientation (a person-level belief about hierarchy) moderates how followers react to group-level leader behaviour, with implications for fairness perceptions and citizenship behaviour in leader-follower relationships. Measures orientation toward power gaps rather than the actual asymmetry in a given dyad.",
+          "finding": "Follower power distance orientation and the group's shared perceptions of transformational leadership were positively related to procedural justice perceptions; the relationship between transformational leadership and procedural justice was more positive when power distance orientation was lower rather than higher. Procedural justice linked these to citizenship behaviour, and country differences did not significantly affect the relationships."
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "title": "Expectations of each other",
+      "synthesis": "Clarity of role expectations, fulfilment of perceived mutual obligations, and what each party expects of the other all relate to performance, trust, commitment and relationship quality: role ambiguity relates negatively to job performance, perceived contract breach to mistrust, lower satisfaction and weaker citizenship/in-role performance, and early mutual expectations predict later leader-member exchange quality. Induced expectations (Pygmalion) can raise performance with large effects in small sets of experiments, though evidence there is limited in volume and stronger in some contexts (e.g. military, initially low performers).",
+      "evidence_note": "Evidence is rich on perceived role clarity and psychological contract breach, but much of it takes one party's perspective (the employee's) rather than comparing both parties' expectations or testing shared expectation clarity directly; effect sizes from Pygmalion meta-analyses rest on small sets of studies. Graen & Uhl-Bien is cited as a theoretical overview only (the abstract does not describe expectation-setting specifically).",
+      "studies": [
+        {
+          "authors": "Tubre, T. C., & Collins, J. M.",
+          "year": 2000,
+          "title": "Jackson and Schuler (1985) revisited: A meta-analysis of the relationships between role ambiguity, role conflict, and job performance",
+          "venue": "Journal of Management, 26(1), 155-169",
+          "doi": "10.1177/014920630002600104",
+          "url": "https://doi.org/10.1177/014920630002600104",
+          "design": "meta-analysis",
+          "directness": "direct",
+          "relevance": "Tests how unclear and conflicting role expectations relate to job performance, with moderators (job type, rating source); a core test of the cost of unclear expectations. INTERACTION FLAG: moderated by job type and rating source.",
+          "finding": "Found a negative relationship between role ambiguity and job performance (r = -.21) with moderating influences of job type and rating source, and a negligible relationship for role conflict (r = -.07); concluded that role ambiguity should not be dismissed as unimportant for job performance."
+        },
+        {
+          "authors": "Kierein, N. M., & Gold, M. A.",
+          "year": 2000,
+          "title": "Pygmalion in work organizations: A meta-analysis",
+          "venue": "Journal of Organizational Behavior, 21(8), 913-928",
+          "doi": "10.1002/1099-1379(200012)21:8<913::AID-JOB62>3.0.CO;2-#",
+          "url": "https://doi.org/10.1002/1099-1379(200012)21:8%3C913::AID-JOB62%3E3.0.CO;2-%23",
+          "design": "meta-analysis (13 effect sizes)",
+          "directness": "direct",
+          "relevance": "Quantifies how a supervisor's expectations of a subordinate's performance can become self-fulfilling in work organisations. INTERACTION FLAG: effects varied by baseline performance and setting.",
+          "finding": "Overall d for the Pygmalion effect in work organisations was 0.81 across 13 effect sizes, with stronger effects when initial performance was low and when the experiment took place in a military rather than a business setting."
+        },
+        {
+          "authors": "Eden, D., & Shani, A. B.",
+          "year": 1982,
+          "title": "Pygmalion goes to boot camp: Expectancy, leadership, and trainee performance",
+          "venue": "Journal of Applied Psychology, 67(2), 194-199",
+          "doi": "10.1037/0021-9010.67.2.194",
+          "url": "https://doi.org/10.1037/0021-9010.67.2.194",
+          "design": "randomised field experiment (105 military trainees)",
+          "directness": "direct",
+          "relevance": "Experimental evidence that raising an instructor's expectations of trainees changes trainee performance, attitudes and how trainees perceive the instructor's leadership, i.e. expectations shaping behaviour in a leader-follower relationship.",
+          "finding": "Trainees whose instructors had been induced to expect better performance scored higher on objective achievement tests, showed more positive attitudes and perceived more positive leadership behaviour; the authors report instructor expectancy explained 73% of variance in performance, 66% in attitudes and 28% in leadership."
+        },
+        {
+          "authors": "Liden, R. C., Wayne, S. J., & Stilwell, D.",
+          "year": 1993,
+          "title": "A longitudinal study on the early development of leader-member exchanges",
+          "venue": "Journal of Applied Psychology, 78(4), 662-674",
+          "doi": "10.1037/0021-9010.78.4.662",
+          "url": "https://doi.org/10.1037/0021-9010.78.4.662",
+          "design": "longitudinal field study (166 new employees and their supervisors, 6 months)",
+          "directness": "direct",
+          "relevance": "Tests whether the expectations each party brings to a new dyad shape the quality of the relationship that forms; the clearest direct evidence in this set on mutual expectations and relationship development. Also tests similarity and liking alongside expectations.",
+          "finding": "Leader and member expectations of each other, assessed in the first five days, predicted LMX at 2 and 6 weeks; member expectations of leaders also predicted LMX at 6 months. Perceived similarity and liking predicted LMX at most time periods, demographic similarity had no significant effect, and performance ratings were relatively less important than affective variables."
+        },
+        {
+          "authors": "Zhao, H., Wayne, S. J., Glibkowski, B. C., & Bravo, J.",
+          "year": 2007,
+          "title": "The impact of psychological contract breach on work-related outcomes: A meta-analysis",
+          "venue": "Personnel Psychology, 60(3), 647-680",
+          "doi": "10.1111/j.1744-6570.2007.00087.x",
+          "url": "https://doi.org/10.1111/j.1744-6570.2007.00087.x",
+          "design": "meta-analysis (51 studies) with meta-analytic SEM",
+          "directness": "direct",
+          "relevance": "Shows consequences when perceived mutual obligations (psychological contract) are not met, including mistrust and lower in-role performance and citizenship. INTERACTION FLAG: effects varied with contract content (transactional vs relational) and measure type. Takes the employee's perspective only.",
+          "finding": "Breach was related to all eight outcomes examined except actual turnover; affect (violation and mistrust) mediated the effect of breach on attitudes and individual effectiveness. In the paper's Table 1, breach correlated strongly with mistrust (rho = .65) and negatively with in-role performance (rho = -.24) and OCB (rho = -.14)."
+        },
+        {
+          "authors": "Morrison, E. W., & Robinson, S. L.",
+          "year": 1997,
+          "title": "When employees feel betrayed: A model of how psychological contract violation develops",
+          "venue": "Academy of Management Review, 22(1), 226-256",
+          "doi": "10.5465/amr.1997.9707180265",
+          "url": "https://doi.org/10.5465/amr.1997.9707180265",
+          "design": "theoretical model",
+          "directness": "theoretical",
+          "relevance": "Conceptualises the psychological contract as beliefs about reciprocal obligations and models the sensemaking by which perceived non-fulfilment turns into felt violation; relevant to how clearly expectations are shared and what happens when they are not met.",
+          "finding": "Defines psychological contract violation as feelings of anger and betrayal when an employee believes the organisation has failed to fulfil obligations, and outlines the sensemaking processes preceding violation and factors that affect them."
+        },
+        {
+          "authors": "Gerstner, C. R., & Day, D. V.",
+          "year": 1997,
+          "title": "Meta-analytic review of leader-member exchange theory: Correlates and construct issues",
+          "venue": "Journal of Applied Psychology, 82(6), 827-844",
+          "doi": "10.1037/0021-9010.82.6.827",
+          "url": "https://doi.org/10.1037/0021-9010.82.6.827",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "Links dyadic relationship quality to role clarity, role conflict and performance, and shows leader and member perceptions of the relationship only moderately agree, which bears on how well expectations are mutually understood. INTERACTION FLAG: measure and perspective (leader vs member) partly moderate relationships.",
+          "finding": "LMX was significantly related to job performance, satisfaction, commitment, role conflict, role clarity, member competence and turnover intentions (not actual turnover); leader and member LMX perceptions were only moderately related, and measurement instrument and perspective were partial moderators."
+        },
+        {
+          "authors": "Graen, G. B., & Uhl-Bien, M.",
+          "year": 1995,
+          "title": "Relationship-based approach to leadership: Development of leader-member exchange (LMX) theory of leadership over 25 years: Applying a multi-level multi-domain perspective",
+          "venue": "The Leadership Quarterly, 6(2), 219-247",
+          "doi": "10.1016/1048-9843(95)90036-5",
+          "url": "https://doi.org/10.1016/1048-9843(95)90036-5",
+          "design": "theoretical review",
+          "directness": "theoretical",
+          "relevance": "Multi-level theoretical account of leadership as dyadic relationship development; the framework within which expectations and role definitions between a leader and each member have been studied. Explicit multi-level framing fits the map's logic of interacting levels.",
+          "finding": "Traces the development of LMX theory through four stages using a levels perspective, proposes a domains-based taxonomy of leadership approaches in which LMX is a relationship-based approach, and addresses common questions and directions for future research (abstract-level summary)."
+        }
+      ]
+    }
+  ]
+}
