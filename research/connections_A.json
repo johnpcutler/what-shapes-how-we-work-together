@@ -1,0 +1,491 @@
+{
+  "batch": "A",
+  "pairs": [
+    {
+      "a": 1,
+      "b": 14,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Big Five traits show small but reliable associations with team-oriented dispositions: agreeableness is the most consistent correlate (psychological collectivism, teamwork preference, horizontal/vertical collectivism), with extraversion also linked to teamwork preference in one large multi-nation sample. Most other trait-by-orientation correlations are near zero.",
+      "operationalizations": "Dispositional traits = Big Five (TIPI in the student samples; Big Five inventories in the other studies). Team orientation = Taras et al.'s 'teamwork preference' (and individualism-collectivism) scales; Jackson et al.'s 15-item Psychological Collectivism measure (preference for, reliance on, concern for in-groups, norm acceptance, goal priority); Horizontal/Vertical Individualism-Collectivism scale (KIRH).",
+      "basis": null,
+      "caveat": "Effects are small (multilevel |r| <= .26 in the 40-nation sample) and pattern varies by sample (Poland vs. Ukraine). 'Collectivism' is a broader/related construct, not identical to a work-team orientation; 'teamwork preference' is the closest match. 'Dispositional traits' is operationalized here only as the Big Five.",
+      "studies": [
+        {
+          "authors": "Stackhouse, M., Rickley, M., Liu, Y., & Taras, V.",
+          "year": 2024,
+          "title": "Homogeneity, heterogeneity, or independence? A multilevel exploration of Big Five personality traits and cultural values in 40 nations",
+          "venue": "Personality and Individual Differences, 230, 112795",
+          "doi": "10.1016/j.paid.2024.112795",
+          "design": "cross-sectional survey (multilevel, 7,489 participants, 40 nations)",
+          "finding": "Multilevel correlations between Big Five and Hofstedian values were significant but weak (none above |.26|). Teamwork preference correlated r = .20 with extraversion and r = .19 with agreeableness; individualism-collectivism correlated about .14 with agreeableness (table); individualism-collectivism also correlated about -.12 with neuroticism."
+        },
+        {
+          "authors": "Jackson, C. L., Colquitt, J. A., Wesson, M. J., & Zapata-Phelan, C. P.",
+          "year": 2006,
+          "title": "Psychological collectivism: A measurement validation and linkage to group member performance",
+          "venue": "Journal of Applied Psychology, 91(4), 884-899",
+          "doi": "10.1037/0021-9010.91.4.884",
+          "design": "cross-sectional survey (3 studies; Study 3 N = 124 software-firm employees)",
+          "finding": "In Study 3 psychological collectivism was significantly correlated with agreeableness but uncorrelated with conscientiousness, neuroticism, openness and extraversion; the authors treat this as discriminant validity relative to the Big Five."
+        },
+        {
+          "authors": "Tychmanowicz, A., Filipiak, S., & Sprynska, Z.",
+          "year": 2019,
+          "title": "Extravert individualists or introvert collectivists? Personality traits and individualism and collectivism in students in Poland and Ukraine",
+          "venue": "Current Psychology, 40(12), 5947-5957",
+          "doi": "10.1007/s12144-019-00480-x",
+          "design": "cross-sectional survey (Polish and Ukrainian student samples)",
+          "finding": "In the Polish sample agreeableness correlated positively with both horizontal and vertical collectivism (extraversion negatively with vertical collectivism); in the Ukrainian sample agreeableness correlated positively with horizontal collectivism. Correlation patterns differed significantly between the two national samples."
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 9,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Generalized trust is associated with the 'adaptive' poles of the Big Five, most consistently higher agreeableness and lower neuroticism; conversely social cynicism is associated with lower agreeableness and higher neuroticism. Effects are small-to-moderate and depend on how trust is measured.",
+      "operationalizations": "Dispositional traits = Big Five (NEO-FFI, IPIP-based scales, or a short German inventory). Social trust/cynicism = generalized social trust items (2-item 'one can trust people' scale), Propensity to Trust Survey (IPIP-derived), and the Social Axioms Survey 'social cynicism' factor (short 25-item form).",
+      "basis": null,
+      "caveat": "Trust measures differ (generalized social trust vs. a trust-propensity inventory that is partly built from IPIP Big Five items vs. social cynicism axiom). Evans & Revelle's trust scale overlaps in item content with Big Five and its text and table report slightly different extraversion values, so only agreeableness and neuroticism figures are cited. Cynicism evidence rests on a small student sample (N = 117). Trust is also linked to cognitive ability in the twin sample, so traits are not the only dispositional correlate.",
+      "studies": [
+        {
+          "authors": "Weinschenk, A. C., & Dawes, C. T.",
+          "year": 2019,
+          "title": "The genetic and psychological underpinnings of generalized social trust",
+          "venue": "Journal of Trust Research, 9(1), 47-65",
+          "doi": "10.1080/21515581.2018.1497516",
+          "design": "cross-sectional survey (German TwinLife sample, 1,980 twin pairs)",
+          "finding": "Generalized social trust correlated r = .25 with agreeableness, -.14 with neuroticism, .09 with extraversion, .07 with conscientiousness, .06 with openness (and .21 with cognitive ability)."
+        },
+        {
+          "authors": "Evans, A. M., & Revelle, W.",
+          "year": 2008,
+          "title": "Survey and behavioral measurements of interpersonal trust",
+          "venue": "Journal of Research in Personality, 42(6), 1585-1593",
+          "doi": "10.1016/j.jrp.2008.07.011",
+          "design": "cross-sectional survey (N > 8,000)",
+          "finding": "Propensity-to-trust scores correlated positively with agreeableness (r = .27) and negatively with neuroticism; agreeableness was no longer a significant predictor in multiple regression."
+        },
+        {
+          "authors": "Chen, S. X., Fok, H. K., Bond, M. H., & Matsumoto, D.",
+          "year": 2006,
+          "title": "Personality and beliefs about the world revisited: Expanding the nomological network of social axioms",
+          "venue": "Personality and Individual Differences, 41(2), 201-211",
+          "doi": "10.1016/j.paid.2006.01.009",
+          "design": "cross-sectional survey (N = 117 Hong Kong students)",
+          "finding": "Social cynicism was negatively related to agreeableness (|r| = .42) and positively to neuroticism (r = .21) on the NEO-FFI; the other social axioms showed weaker, mostly non-significant links to personality."
+        },
+        {
+          "authors": "Pattyn, S., Van Hiel, A., Dhont, K., & Onraet, E.",
+          "year": 2012,
+          "title": "Stripping the Political Cynic: A Psychological Exploration of the Concept of Political Cynicism",
+          "venue": "European Journal of Personality, 26(6), 566-579",
+          "doi": "10.1002/per.858",
+          "design": "cross-sectional survey (multiple samples)",
+          "finding": "Abstract reports that social cynicism is more clearly related to Five-Factor dimensions than political cynicism is (coefficients not read)."
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 12,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Internal locus of control is meta-analytically associated with the favorable poles of the Big Five, strongest for emotional stability (rho = .40) and then conscientiousness, extraversion, openness and agreeableness (all positive, .19-.31). Locus of control is thus only partly distinct from broad traits, especially emotional stability.",
+      "operationalizations": "Dispositional traits = Big Five (NEO-FFI/NEO-PI-R and similar). Beliefs about control = Rotter-type locus of control scales (internal = high control belief); for the social-axiom construct, 'fate control' from the Social Axioms Survey.",
+      "basis": null,
+      "caveat": "Locus of control is the established measure of beliefs about control but is a narrower, personal-control construct than 'people can influence their circumstances' in general. The 'fate control' social-axiom measure (closer to a generalized belief) showed no significant Big Five correlations in one small student sample.",
+      "studies": [
+        {
+          "authors": "Judge, T. A., Erez, A., Bono, J. E., & Thoresen, C. J.",
+          "year": 2002,
+          "title": "Are measures of self-esteem, neuroticism, locus of control, and generalized self-efficacy indicators of a common core construct?",
+          "venue": "Journal of Personality and Social Psychology, 83(3), 693-710",
+          "doi": "10.1037/0022-3514.83.3.693",
+          "design": "meta-analysis plus three primary studies",
+          "finding": "Population correlation between locus of control and emotional stability (reversed neuroticism) = .40 (k = 31, N = 6,538). Across study samples, locus of control correlated .31 with conscientiousness, .26 with extraversion, .24 with openness and .19 with agreeableness (Table 8)."
+        },
+        {
+          "authors": "Morrison, K. A.",
+          "year": 1997,
+          "title": "Personality correlates of the Five-Factor Model for a sample of business owners/managers: Associations with scores on self-monitoring, Type A behavior, locus of control, and subjective well-being",
+          "venue": "Psychological Reports, 80(1), 255-272",
+          "doi": "10.2466/pr0.80.1.255-272",
+          "design": "cross-sectional survey (N = 307 franchise owner/managers)",
+          "finding": "Locus of control scores were most strongly correlated with the positive pole of neuroticism (emotional stability), conscientiousness, and extraversion (abstract; coefficients not read)."
+        },
+        {
+          "authors": "Chen, S. X., Fok, H. K., Bond, M. H., & Matsumoto, D.",
+          "year": 2006,
+          "title": "Personality and beliefs about the world revisited: Expanding the nomological network of social axioms",
+          "venue": "Personality and Individual Differences, 41(2), 201-211",
+          "doi": "10.1016/j.paid.2006.01.009",
+          "design": "cross-sectional survey (N = 117 Hong Kong students)",
+          "finding": "Fate control (a generalized belief about whether outcomes can be shaped) and religiosity showed the weakest associations with personality; none of their correlations with NEO-FFI domains reached significance."
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 5,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Proactive personality overlaps substantially with the Big Five: it is positively associated with conscientiousness, extraversion and openness and negatively with neuroticism, but essentially unrelated to agreeableness. Overlap is large enough that proactive personality adds little prediction of job performance beyond the Big Five in one meta-analysis.",
+      "operationalizations": "Dispositional traits = Big Five. Agentic disposition = proactive personality (Bateman & Crant's 17-item scale or Seibert et al.'s 10-item short form); 'personal initiative' dispositions in the Tornau & Frese meta-analysis.",
+      "basis": null,
+      "caveat": "'Agentic disposition' is operationalized solely as proactive personality; other agentic traits (assertiveness, dominance, plasticity) are not covered. Tornau & Frese's table is the one I read directly; Fuller & Marler's and Thomas et al.'s abstracts report the same pattern but I did not see their coefficients directly. Tornau & Frese was later corrected (corrigendum, Applied Psychology 2015) and I used the 'fully corrected' version.",
+      "studies": [
+        {
+          "authors": "Tornau, K., & Frese, M.",
+          "year": 2013,
+          "title": "Construct clean-up in proactivity research: A meta-analysis on the nomological net of work-related proactivity concepts and their incremental validities",
+          "venue": "Applied Psychology: An International Review, 62(1), 44-96",
+          "doi": "10.1111/j.1464-0597.2012.00514.x",
+          "design": "meta-analysis (163 samples, N = 36,079)",
+          "finding": "Proactive personality correlated with the Big Five (sample-weighted r / reliability-corrected rho): conscientiousness .39/.49, extraversion .36/.44, openness .28/.35, neuroticism -.24/-.29, agreeableness -.02/-.03. The authors conclude proactive personality concepts are highly correlated with the Big Five and show little incremental validity for performance."
+        },
+        {
+          "authors": "Fuller, B., Jr., & Marler, L. E.",
+          "year": 2009,
+          "title": "Change driven by nature: A meta-analytic review of the proactive personality literature",
+          "venue": "Journal of Vocational Behavior, 75(3), 329-345",
+          "doi": "10.1016/j.jvb.2009.05.008",
+          "design": "meta-analysis",
+          "finding": "Abstract reports proactive personality is positively related to four of the Big Five factors (extraversion, openness, conscientiousness, and emotional stability/neuroticism) and unrelated to social desirability; agreeableness is not listed among the related factors."
+        },
+        {
+          "authors": "Bateman, T. S., & Crant, J. M.",
+          "year": 1993,
+          "title": "The proactive component of organizational behavior: A measure and correlates",
+          "venue": "Journal of Organizational Behavior, 14(2), 103-118",
+          "doi": "10.1002/job.4030140202",
+          "design": "cross-sectional survey (scale development)",
+          "finding": "Scale-development paper; a second sample was used to relate the proactive scale to the Big Five domains. Later papers I read summarize the original result as positive correlations with conscientiousness and extraversion and none with the other three traits; I did not read the primary coefficients."
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Proactive personality and self-efficacy are moderately-to-strongly positively associated, whether self-efficacy is general, role-breadth (confidence in proactive, broad-role tasks), or career-specific. Evidence also suggests self-efficacy is a mechanism through which proactive dispositions turn into proactive behavior, though direction of causality is not settled.",
+      "operationalizations": "Agentic disposition = proactive personality (Bateman & Crant 17-item or Seibert short form). Self-efficacy = generalized self-efficacy (Schwarzer & Jerusalem GSE) and role breadth self-efficacy (Parker).",
+      "basis": null,
+      "caveat": "Agentic disposition is operationalized as proactive personality only. Role-breadth self-efficacy is specific to proactive/interpersonal work tasks and overlaps conceptually with proactivity, which may inflate the association. All designs here are correlational; Bandura's theory would also predict reciprocal causation (proactive behavior builds efficacy).",
+      "studies": [
+        {
+          "authors": "Tornau, K., & Frese, M.",
+          "year": 2013,
+          "title": "Construct clean-up in proactivity research: A meta-analysis on the nomological net of work-related proactivity concepts and their incremental validities",
+          "venue": "Applied Psychology: An International Review, 62(1), 44-96",
+          "doi": "10.1111/j.1464-0597.2012.00514.x",
+          "design": "meta-analysis (163 samples, N = 36,079)",
+          "finding": "Proactive personality correlated with self-efficacy at r = .48 (reliability-corrected .65; k = 6-9 effect sizes) and with role-breadth self-efficacy at .42 (corrected .49; k = 3-5)."
+        },
+        {
+          "authors": "Parker, S. K., Williams, H. M., & Turner, N.",
+          "year": 2006,
+          "title": "Modeling the antecedents of proactive behavior at work",
+          "venue": "Journal of Applied Psychology, 91(3), 636-652",
+          "doi": "10.1037/0021-9010.91.3.636",
+          "design": "cross-sectional survey (N = 282 wire makers)",
+          "finding": "Proactive personality was significantly associated with proactive work behavior via role breadth self-efficacy (and flexible role orientation), supporting a cognitive-motivational mediation model (abstract; path coefficients not read)."
+        },
+        {
+          "authors": "Doğanülkü, H. A., & Korkmaz, O.",
+          "year": 2023,
+          "title": "The role of proactive personality and general self-efficacy in proactive career behavior: a mediation model",
+          "venue": "International Journal for Educational and Vocational Guidance, 25(2), 539-563",
+          "doi": "10.1007/s10775-023-09597-9",
+          "design": "cross-sectional survey (N = 457 Turkish university students)",
+          "finding": "Proactive personality and general self-efficacy correlated r = .63 (p < .01); the study tested a mediation model linking proactive personality, general self-efficacy and proactive career behavior."
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 12,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "The one meta-analysis that estimated it finds only a small positive association between proactive personality and internal locus of control, based on few effect sizes, and the original scale validation is described by later authors as showing no significant relation; the link is thin and may depend on sample/measure.",
+      "operationalizations": "Agentic disposition = proactive personality (Bateman & Crant scale). Beliefs about control = internal locus of control scales (Rotter-type).",
+      "basis": null,
+      "caveat": "Evidence is sparse: Tornau & Frese's locus-of-control estimate for proactive personality rests on 3-5 effect sizes and is heterogeneous. The claim that Bateman & Crant (1993) found no significant locus-of-control correlation comes from later papers I read (Crant 1996; Trifiletti et al.), not from the primary paper's results, and secondary sources conflict (one non-peer-reviewed scale database reports r = .34, which I do not rely on). The two constructs are conceptually different (instrumental action tendency vs. outcome-expectancy belief), so a small association is not surprising.",
+      "studies": [
+        {
+          "authors": "Tornau, K., & Frese, M.",
+          "year": 2013,
+          "title": "Construct clean-up in proactivity research: A meta-analysis on the nomological net of work-related proactivity concepts and their incremental validities",
+          "venue": "Applied Psychology: An International Review, 62(1), 44-96",
+          "doi": "10.1111/j.1464-0597.2012.00514.x",
+          "design": "meta-analysis (163 samples, N = 36,079)",
+          "finding": "Internal locus of control correlated positively but weakly with proactive personality (sample-weighted r = .13, corrected rho = .18; k = 3-5 effect sizes, heterogeneous) and somewhat more with personal initiative (.20/.26)."
+        },
+        {
+          "authors": "Bateman, T. S., & Crant, J. M.",
+          "year": 1993,
+          "title": "The proactive component of organizational behavior: A measure and correlates",
+          "venue": "Journal of Organizational Behavior, 14(2), 103-118",
+          "doi": "10.1002/job.4030140202",
+          "design": "cross-sectional survey (scale development)",
+          "finding": "Original scale validation (abstract: correlates with need for achievement, need for dominance and criterion measures). Later descriptions I read state that the scale was not significantly associated with locus of control, offered as discriminant validity; I did not read the primary coefficients."
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "b": 12,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Generalized self-efficacy and internal locus of control are substantially positively correlated (meta-analytic rho = .56), and both load on a single higher-order 'core self-evaluations' factor, although locus of control is the weakest indicator of that factor.",
+      "operationalizations": "Self-efficacy = generalized self-efficacy scales (e.g., Sherer, Chen et al. GSE). Beliefs about control = locus of control scales (Rotter I-E, Levenson, Spector WLCS).",
+      "basis": null,
+      "caveat": "Matches generalized self-efficacy and locus of control, not task-specific self-efficacy. Judge et al. interpret the overlap as the measures indexing one higher-order trait, so the two may not be empirically separable; the dimension 12 wording ('people can influence circumstances') is broader than personal locus of control.",
+      "studies": [
+        {
+          "authors": "Judge, T. A., Erez, A., Bono, J. E., & Thoresen, C. J.",
+          "year": 2002,
+          "title": "Are measures of self-esteem, neuroticism, locus of control, and generalized self-efficacy indicators of a common core construct?",
+          "venue": "Journal of Personality and Social Psychology, 83(3), 693-710",
+          "doi": "10.1037/0022-3514.83.3.693",
+          "design": "meta-analysis plus three primary studies",
+          "finding": "Locus of control and generalized self-efficacy: population correlation .56 (95% CI .40-.69, k = 13, N = 3,088). The authors found the measures loaded on a single factor and reported poor discriminant validity among them."
+        },
+        {
+          "authors": "Bono, J. E., & Judge, T. A.",
+          "year": 2003,
+          "title": "Core self-evaluations: a review of the trait and its role in job satisfaction and job performance",
+          "venue": "European Journal of Personality, 17(S1), S5-S18",
+          "doi": "10.1002/per.481",
+          "design": "review",
+          "finding": "Review of the core self-evaluations trait that restates the Judge et al. (2002) meta-analytic relations among its indicators, including locus of control with generalized self-efficacy (.56)."
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "b": 20,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Members' self-efficacy is associated with their collective efficacy beliefs at the individual level, but the two are distinct constructs whose antecedents differ and whose link depends on task interdependence; collective efficacy is theorized as an emergent group property, not the sum of members' self-efficacy.",
+      "operationalizations": "Self-efficacy = task- or teamwork-specific self-efficacy (e.g., individual efficacy for the team task). Collective efficacy = individuals' ratings of the team's capability, aggregated to team level or used at individual level.",
+      "basis": null,
+      "caveat": "Watson et al. is read from its abstract (no coefficient seen). Evidence is mostly from sport and student/lab teams, and collective efficacy there is often measured as individual beliefs about the team, so some association with self-efficacy is expected from shared method.",
+      "studies": [
+        {
+          "authors": "Watson, C. B., Chemers, M. M., & Preiser, N.",
+          "year": 2001,
+          "title": "Collective efficacy: A multilevel analysis",
+          "venue": "Personality and Social Psychology Bulletin, 27(8), 1057-1068",
+          "doi": "10.1177/0146167201278012",
+          "design": "multilevel field study (college basketball teams)",
+          "finding": "Examined individual-level influences on collective efficacy, including self-efficacy (effect size not read)."
+        },
+        {
+          "authors": "Katz-Navon, T. Y., & Erez, M.",
+          "year": 2005,
+          "title": "When collective- and self-efficacy affect team performance",
+          "venue": "Small Group Research, 36(4), 437-465",
+          "doi": "10.1177/1046496405275233",
+          "design": "laboratory experiment",
+          "finding": "Collective efficacy emerged as a meaningful team-level construct and predicted performance only under high task interdependence; under low interdependence self-efficacy (not collective efficacy) explained performance."
+        },
+        {
+          "authors": "Chen, G., & Bliese, P. D.",
+          "year": 2002,
+          "title": "The role of different levels of leadership in predicting self- and collective efficacy: Evidence for discontinuity",
+          "venue": "Journal of Applied Psychology, 87(3), 549-556",
+          "doi": "10.1037/0021-9010.87.3.549",
+          "design": "cross-sectional multilevel survey (2,585 soldiers in 86 units)",
+          "finding": "Self-efficacy was predicted by individual experience, role clarity and psychological strain, whereas collective efficacy was predicted mainly by the unit's shared perception of upper-level leadership, indicating different antecedents (discontinuity) at the two levels; the association between the two was not the focus."
+        },
+        {
+          "authors": "Bandura, A.",
+          "year": 2000,
+          "title": "Exercise of human agency through collective efficacy",
+          "venue": "Current Directions in Psychological Science, 9(3), 75-78",
+          "doi": "10.1111/1467-8721.00064",
+          "design": "theoretical",
+          "finding": "Theory: collective efficacy is an emergent group-level property, not simply the sum of members' personal efficacy beliefs."
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 23,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "Studies correlating cognitive motivation/ability with chronic need for structure find weak, inconsistent associations: need for structure shows small negative correlations with need for cognition and cognitive complexity, and a non-significant link to a quick intelligence test, while tolerance of ambiguity (the opposite of preferring structure) is slightly positively related to measured IQ.",
+      "operationalizations": "Cognitive characteristics = need for cognition (Cacioppo & Petty), cognitive complexity (Bieri REP), a quick intelligence test, and a multidimensional intelligence test (GIA). Degree (preferred structure) = Personal Need for Structure scale, the preference-for-order/structure facet of the Need for Closure Scale, and tolerance/intolerance of ambiguity scales.",
+      "basis": null,
+      "caveat": "Loose match: Personal Need for Structure is a cognitive-motivational trait rather than a preference for organizational structure, and no study tested cognitive characteristics against preference for explicit, prescriptive workplace structure. Samples are mostly undergraduates; neurodiversity and cognitive style (the core of dimension 2) were not tested against structure preference. Effects are small and not consistent across samples.",
+      "studies": [
+        {
+          "authors": "Neuberg, S. L., & Newsom, J. T.",
+          "year": 1993,
+          "title": "Personal need for structure: Individual differences in the desire for simple structure",
+          "venue": "Journal of Personality and Social Psychology, 65(1), 113-131",
+          "doi": "10.1037/0022-3514.65.1.113",
+          "design": "scale validation",
+          "finding": "Abstract reports reliability and convergent and discriminant validity. As tabulated in Cacioppo et al. (1996), total Personal Need for Structure correlated r = .01 (n.s.) in one sample and r = -.23 in another with need for cognition."
+        },
+        {
+          "authors": "Cacioppo, J. T., Petty, R. E., Feinstein, J. A., & Jarvis, W. B. G.",
+          "year": 1996,
+          "title": "Dispositional differences in cognitive motivation: The life and times of individuals varying in need for cognition",
+          "venue": "Psychological Bulletin, 119(2), 197-253",
+          "doi": "10.1037/0033-2909.119.2.197",
+          "design": "review with meta-analytic summaries",
+          "finding": "Pooled across samples, need for cognition correlated negatively with personal need for structure (mean r = -.16), desire for structure (-.08) and response to lack of structure (-.18), i.e. small effects."
+        },
+        {
+          "authors": "Webster, D. M., & Kruglanski, A. W.",
+          "year": 1994,
+          "title": "Individual differences in need for cognitive closure",
+          "venue": "Journal of Personality and Social Psychology, 67(6), 1049-1062",
+          "doi": "10.1037/0022-3514.67.6.1049",
+          "design": "scale validation (cross-sectional)",
+          "finding": "The Need for Closure Scale (which includes a preference-for-order-and-structure facet) correlated positively with the Personal Need for Structure scale (r = .24) and intolerance of ambiguity (r = .29), negatively with need for cognition (r = -.28) and cognitive complexity (r = -.30), and non-significantly with a quick intelligence test (r = -.17)."
+        },
+        {
+          "authors": "Cuppello, S., Treglown, L., & Furnham, A.",
+          "year": 2023,
+          "title": "Intelligence, personality and tolerance of ambiguity",
+          "venue": "Journal of Intelligence, 11(6), 102",
+          "doi": "10.3390/jintelligence11060102",
+          "design": "cross-sectional survey (N = 3,836 adults)",
+          "finding": "Ambiguity acceptance correlated r = .18 with IQ totals: a small positive association between acceptance of ambiguity (lower need for structure) and measured intelligence."
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 23,
+      "status": "hypothesized",
+      "direction": null,
+      "summary": "No study I found relates a general profile of personal work-style preferences to preferred degree of structure; the relationship is addressed indirectly through person-environment fit research, which treats preference for structure as one preference whose match with actual job structure affects satisfaction and reactions to control.",
+      "operationalizations": "Personal preferences = employees' stated preference for job formalization, preference for autonomy, or Personal Need for Structure (12-item version). Degree = perceived job formalization / close monitoring (structure actually provided) and individual preferred level of structure.",
+      "basis": "Dimension 23 (preferred degree of structure) is itself a specific personal preference, so the link is largely implied by how the two dimensions are defined. Person-environment fit theory (supplies-values fit) proposes that satisfaction is highest when the structure provided matches the preferred structure; the cited studies test that idea, not the correlation between structure preference and other preferences. Multiple distinct searches (preference for structure at work; fit and formalization preference; need for structure and monitoring; autonomy preference vs. need for structure) found no direct test.",
+      "caveat": "Both studies treat preference for structure as a moderator or fit variable, not as an outcome correlated with other preferences.",
+      "studies": [
+        {
+          "authors": "Rietzschel, E. F., Slijkhuis, M., & Van Yperen, N. W.",
+          "year": 2014,
+          "title": "Close monitoring as a contextual stimulator: How need for structure affects the relation between close monitoring and work outcomes",
+          "venue": "European Journal of Work and Organizational Psychology, 23(3), 394-404",
+          "doi": "10.1080/1359432X.2012.752897",
+          "design": "cross-sectional field survey (N = 295)",
+          "finding": "Employees low in Personal Need for Structure reacted unfavorably to close monitoring, whereas high-need employees reacted favorably, consistent with preference-environment fit."
+        },
+        {
+          "authors": "Lee, Y., & Antonakis, J.",
+          "year": 2014,
+          "title": "When preference is not satisfied but the individual is: How power distance moderates person-job fit",
+          "venue": "Journal of Management, 40(3), 641-675",
+          "doi": "10.1177/0149206311436080",
+          "design": "cross-sectional survey (N = 772 employees, six countries)",
+          "finding": "Fit between preferred and perceived formalization was associated with satisfaction, and this relation was moderated by power distance."
+        }
+      ]
+    },
+    {
+      "a": 4,
+      "b": 14,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Measures of team/collective orientation overlap with, and are positively correlated with, a stated preference for working in groups rather than alone (and negatively with preference for solitude or individualism); in effect, preference for group work is one concrete personal work preference that team orientation measures tap.",
+      "operationalizations": "Personal preferences = preference for group work vs. solo work (Shaw et al. 7-item scale), preference for solitude, individualism. Team orientation = Driskell et al.'s Collective Orientation Scale, psychological collectivism (which includes a 'preference for in-groups' facet), collectivistic orientation.",
+      "basis": null,
+      "caveat": "Loose and partly circular match: dimension 4 is a broad category of preferred ways of working, and the only preference tested against team orientation is the preference for group vs. solo work, which is conceptually part of team orientation (convergent validity rather than a discovered relationship). The preference-for-solitude correlation (r = -.28) is reported in a published paper but originates from an earlier dissertation. Kiffin-Petersen & Cordery's direction (individualism lowers preference for teamwork) is taken from a systematic review's description plus the abstract.",
+      "studies": [
+        {
+          "authors": "Hagemann, V., & Kluge, A.",
+          "year": 2017,
+          "title": "Complex problem solving in teams: The impact of collective orientation on team process demands",
+          "venue": "Frontiers in Psychology, 8, 1730",
+          "doi": "10.3389/fpsyg.2017.01730",
+          "design": "experimental team study (reports validation correlations for the German Collective Orientation scale)",
+          "finding": "Describes the German collective orientation scale (adapted from Driskell et al.) as correlating r = .34 with cooperative interdependence and r = -.28 with preference for solitude, citing the first author's earlier validation work."
+        },
+        {
+          "authors": "Kiffin-Petersen, S., & Cordery, J.",
+          "year": 2003,
+          "title": "Trust, individualism and job characteristics as predictors of employee preference for teamwork",
+          "venue": "The International Journal of Human Resource Management, 14(1), 93-116",
+          "doi": "10.1080/09585190210158538",
+          "design": "cross-sectional survey (N = 218)",
+          "finding": "Individualism and propensity to trust were examined as dispositional predictors of employees' preference for teamwork, with situational trust (in co-workers, management) the stronger predictors; a systematic review summarizes individualism as negatively related to teamwork preference."
+        },
+        {
+          "authors": "Shaw, J. D., Duffy, M. K., & Stark, E. M.",
+          "year": 2000,
+          "title": "Interdependence and preference for group work: Main and congruence effects on the satisfaction and performance of group members",
+          "venue": "Journal of Management, 26(2), 259-279",
+          "doi": "10.1016/s0149-2063(99)00045-8",
+          "design": "field survey of group members",
+          "finding": "Preference for group work (a scale derived from individualism-collectivism research) was positively related to group-member satisfaction and interacted with task interdependence to predict performance; included as the source of the preference-for-group-work construct rather than a direct test of its correlation with team orientation."
+        },
+        {
+          "authors": "Jackson, C. L., Colquitt, J. A., Wesson, M. J., & Zapata-Phelan, C. P.",
+          "year": 2006,
+          "title": "Psychological collectivism: A measurement validation and linkage to group member performance",
+          "venue": "Journal of Applied Psychology, 91(4), 884-899",
+          "doi": "10.1037/0021-9010.91.4.884",
+          "design": "cross-sectional survey (3 studies)",
+          "finding": "Conceptualizes collectivism as including 'preference for in-groups' (working in groups rather than alone) as one facet of a general psychological collectivism construct"
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 22,
+      "status": "hypothesized",
+      "direction": null,
+      "summary": "No study directly tests whether people's own functional needs predict what conditions they believe should be created for others. Adjacent research shows that people's judgments about others' jobs and motives are biased by their own standing (false consensus in job-autonomy ratings) or sometimes contrast with their own (others seen as more extrinsically motivated), and theory holds that needs for autonomy, competence and relatedness should guide work design.",
+      "operationalizations": "Functional needs = raters' own standing on job characteristics (autonomy, dealing with others), self-reported motives (intrinsic vs. extrinsic), and, in SDT, basic psychological needs. Philosophy of work design = ratings of others' job characteristics, predictions of what motivates others, and managers' willingness to assign enriching tasks.",
+      "basis": "Self-determination theory (Gagne & Deci 2005) proposes that autonomy, competence and relatedness are universal needs and that work climates and managers should be designed to satisfy them; egocentric-projection and false-consensus research suggest that decision makers' own preferences may shape what they believe others need. Both are proposed links rather than direct tests of own functional needs predicting design beliefs; no direct test was found after multiple distinct searches.",
+      "caveat": "All empirical entries are proxies: none measures 'functional needs' (conditions enabling sustainable functioning) or a philosophy of work design as defined here. Heath (1999) shows a contrast, not projection, for motives.",
+      "studies": [
+        {
+          "authors": "Gagné, M., & Deci, E. L.",
+          "year": 2005,
+          "title": "Self-determination theory and work motivation",
+          "venue": "Journal of Organizational Behavior, 26(4), 331-362",
+          "doi": "10.1002/job.322",
+          "design": "theoretical / review",
+          "finding": "Defines basic psychological needs (competence, autonomy, relatedness) as universal necessities and argues that work climates, including managerial autonomy support, that satisfy them promote autonomous motivation and well-being."
+        },
+        {
+          "authors": "Heath, C.",
+          "year": 1999,
+          "title": "On the social psychology of agency relationships: Lay theories of motivation overemphasize extrinsic incentives",
+          "venue": "Organizational Behavior and Human Decision Processes, 78(1), 25-62",
+          "doi": "10.1006/obhd.1999.2826",
+          "design": "laboratory and field studies",
+          "finding": "People predict that others are more motivated than themselves by extrinsic incentives (pay, job security) and less by intrinsic incentives (learning)."
+        },
+        {
+          "authors": "Oliver, J., Bakker, A. B., Demerouti, E., & de Jong, R. D.",
+          "year": 2005,
+          "title": "Projection of own on others' job characteristics: Evidence for the false consensus effect in job characteristics information",
+          "venue": "International Journal of Selection and Assessment, 13(1), 63-74",
+          "doi": "10.1111/j.0965-075x.2005.00300.x",
+          "design": "cross-sectional survey (N = 133)",
+          "finding": "Non-incumbents' own standing on job autonomy and dealing with others influenced how they rated those characteristics for other people's jobs, consistent with a false consensus effect."
+        },
+        {
+          "authors": "Lu, D., & Meng, L.",
+          "year": 2025,
+          "title": "Walk in my shoes: Does perspective-taking enable better work design?",
+          "venue": "Journal of Business Research, 199, 115516",
+          "doi": "10.1016/j.jbusres.2025.115516",
+          "design": "multi-study",
+          "finding": "Managers adopting the manager's perspective were less likely to assign enriching tasks than people adopting the employee's perspective, and perspective-taking narrowed the gap."
+        }
+      ]
+    }
+  ]
+}

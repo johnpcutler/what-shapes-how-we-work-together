@@ -1,0 +1,410 @@
+{
+  "batch": "C",
+  "pairs": [
+    {
+      "a": 13,
+      "b": 19,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study found that measures individual-level individualism/collectivism and beliefs about individual vs. collective responsibility together. Cross-cultural work comparing individualist and collectivist cultural groups is consistent with a link: East Asian and Indian samples attribute outcomes more to groups and hold broader social-responsibility norms than Americans, with the nuance that what grounds blame also differs.",
+      "operationalizations": "IC side: country/cultural-group comparisons (U.S. vs. Japan/Hong Kong/China/India), not individual-level IC scales. Responsibility side: attribution of causality or blame to individual vs. group dispositions, moral obligation to help, and responsibility/punishment judgments for a harm-doer.",
+      "basis": "Theoretical and cross-cultural proposal that collectivist self-construals locate agency and accountability in the group (Menon et al. 1999) and extend moral obligations further (Miller et al. 1990). Treated as hypothesized because both sides are proxy-measured; the dimension \"individual vs. collective responsibility\" as framed on the map (what individuals should own vs. what we should own together) has not been measured directly against an IC scale.",
+      "caveat": "Proxy evidence on both sides; nationality is a coarse stand-in for individualism/collectivism, and attribution/blame tasks are not the same as a normative belief about who should take responsibility. Cultural groups differ in many other ways. Effect sizes not reported here because the studies compare group means across cultures.",
+      "studies": [
+        {
+          "authors": "Menon, T., Morris, M. W., Chiu, C., & Hong, Y.",
+          "year": 1999,
+          "title": "Culture and the construal of agency: Attribution to individual versus group dispositions",
+          "venue": "Journal of Personality and Social Psychology, 76(5), 701-717",
+          "doi": "10.1037/0022-3514.76.5.701",
+          "design": "content analysis + two vignette experiments (U.S., Japan, Hong Kong)",
+          "finding": "East Asian (Japanese, Hong Kong) perceivers were more likely than North Americans to attribute causality for outcomes to dispositions of groups/organizations rather than to the individual actor; U.S. press coverage of \"rogue trader\" scandals emphasised the individual trader, Japanese coverage the organization."
+        },
+        {
+          "authors": "Miller, J. G., Bersoff, D. M., & Harwood, R. L.",
+          "year": 1990,
+          "title": "Perceptions of social responsibilities in India and in the United States: Moral imperatives or personal decisions?",
+          "venue": "Journal of Personality and Social Psychology, 58(1), 33-47",
+          "doi": "10.1037/0022-3514.58.1.33",
+          "design": "cross-cultural vignette study (N = 400 Indian and American adults and children)",
+          "finding": "Indians tended to regard failure to help someone in need as a moral matter across need levels and relationships; Americans did so mainly for life-threatening need or a parent responding to a child's moderate need, otherwise treating helping as a personal decision. The authors conclude Indian culture holds a broader and more stringent view of social responsibilities."
+        },
+        {
+          "authors": "Feinberg, M., Fang, R., Liu, S., & Peng, K.",
+          "year": 2019,
+          "title": "A world of blame to go around: Cross-cultural determinants of responsibility and punishment judgments",
+          "venue": "Personality and Social Psychology Bulletin, 45(4), 634-651",
+          "doi": "10.1177/0146167218794631",
+          "design": "four cross-cultural vignette/experimental studies (U.S. vs. China)",
+          "finding": "Perceived personal agency of the harm-doer more strongly predicted responsibility and punishment judgments for individualists (Americans), whereas perceived severity of harm to others was the stronger predictor for collectivists (Chinese). Shows that collectivism is not simply \"less individual blame\"; it changes what grounds accountability."
+        }
+      ]
+    },
+    {
+      "a": 13,
+      "b": 31,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Collectivism is positively associated with endorsement of the Loyalty foundation, both correlationally (r = .59 with MFQ-2 Loyalty) and in a priming experiment where a collectivism prime raised Loyalty relative to neutral and individualism primes. The evidence concerns the collectivism pole; no clear individualism-specific result was extracted.",
+      "operationalizations": "IC side: Triandis & Gelfand (1998) Individualism-Collectivism Scale (collectivism subscale) and cultural-schema thought primes (Trafimow-style). Loyalty side: MFQ-2 Loyalty subscale (Atari, Zakharin & Bates) and MFQ-1 Ingroup/Loyalty (Yilmaz).",
+      "basis": null,
+      "caveat": "The MFQ-2 authors expected the association, so some conceptual and item overlap is likely (the ICS collectivism items include respect for group decisions and group loyalty content). The Turkish priming sample is small (N = 111) and the MFQ-1 Loyalty subscale had low reliability there (alpha = .48). Correlational, not causal, except for the priming study.",
+      "studies": [
+        {
+          "authors": "Atari, M., Haidt, J., Graham, J., Koleva, S., Stevens, S. T., & Dehghani, M.",
+          "year": 2023,
+          "title": "Morality beyond the WEIRD: How the nomological network of morality varies across cultures",
+          "venue": "Journal of Personality and Social Psychology, 125(5), 1157-1188",
+          "doi": "10.1037/pspp0000470",
+          "design": "cross-sectional survey (scale development and validation; Study 3 convergent-validity samples, N = 1,410 across U.S., India, Canada)",
+          "finding": "Study 3 correlated MFQ-2 foundation scores with the Collectivism subscale of the Triandis & Gelfand (1998) Individualism-Collectivism Scale. In the accepted-manuscript correlation table (Table 9) Collectivism correlated r = .59 with Loyalty and r = .60 with Authority (also .40 with Care, .39 Proportionality, .42 Purity, .18 Equality). The Loyalty-Collectivism link was a pre-registered prediction and was supported; the Authority-Collectivism correlation was not one of the pre-registered predictions. Each criterion measure was collected in a subset of the samples, and the table does not give a separate Individualism row."
+        },
+        {
+          "authors": "Zakharin, M., & Bates, T. C.",
+          "year": 2023,
+          "title": "Moral Foundations Theory: Validation and replication of the MFQ-2",
+          "venue": "Personality and Individual Differences, 214, 112339",
+          "doi": "10.1016/j.paid.2023.112339",
+          "design": "cross-sectional survey replication (U.K. N = 809; U.S. N = 835; 7-month follow-up)",
+          "finding": "Re-tested the 18 pre-registered MFQ-2 criterion predictions from Atari et al. (2023) in independent U.K./U.S. samples. The predicted positive association between MFQ-2 Loyalty and the Triandis & Gelfand Collectivism scale replicated (also Loyalty with Group Loyalty Scale and Schwartz loyalty/security values)."
+        },
+        {
+          "authors": "Yilmaz, O., Harma, M., Bahcekapili, H. G., & Cesur, S.",
+          "year": 2016,
+          "title": "Validation of the Moral Foundations Questionnaire in Turkey and its relation to cultural schemas of individualism and collectivism",
+          "venue": "Personality and Individual Differences, 99, 149-154",
+          "doi": "10.1016/j.paid.2016.04.090",
+          "design": "experiment (random assignment to individualism / collectivism / neutral thought prime; N = 111 Turkish undergraduates) plus CFA validation study",
+          "finding": "A collectivism prime raised MFQ Loyalty scores relative to both the neutral prime (p = .004) and the individualism prime (p < .001); an individualism prime raised Harm scores relative to neutral. Groups did not differ on Authority or Sanctity (ps > .60), and the combined binding-foundations score did not differ significantly across primes."
+        }
+      ]
+    },
+    {
+      "a": 13,
+      "b": 32,
+      "status": "mixed",
+      "direction": "moderated",
+      "summary": "Collectivism correlates substantially with MFQ-2 Authority (r = .60), and authoritarianism relates to collectivism but, within the horizontal/vertical framework, only to vertical collectivism and vertical individualism, not horizontal collectivism. A collectivism prime did not shift Authority scores. So the link depends on whether collectivism is vertical or horizontal, and on correlational vs. experimental design.",
+      "operationalizations": "IC side: Triandis & Gelfand ICS collectivism (Atari); Singelis/Triandis horizontal-vertical IC scales and other collectivism measures (Kemmelmeier); thought primes (Yilmaz). Authority side: MFQ-2 Authority and MFQ-1 Authority (Atari, Yilmaz); right-wing-authoritarianism-type measures of authoritarianism (Kemmelmeier).",
+      "basis": null,
+      "caveat": "Kemmelmeier measured authoritarianism, which is related to but not the same as a moral weight on respecting legitimate hierarchy. The Authority-Collectivism correlation in Atari et al. was not a pre-registered prediction and comes from an accepted-manuscript table. Hofstede-style power distance and individualism are also conceptually entangled at the culture level.",
+      "studies": [
+        {
+          "authors": "Atari, M., Haidt, J., Graham, J., Koleva, S., Stevens, S. T., & Dehghani, M.",
+          "year": 2023,
+          "title": "Morality beyond the WEIRD: How the nomological network of morality varies across cultures",
+          "venue": "Journal of Personality and Social Psychology, 125(5), 1157-1188",
+          "doi": "10.1037/pspp0000470",
+          "design": "cross-sectional survey (scale development and validation; Study 3 convergent-validity samples, N = 1,410 across U.S., India, Canada)",
+          "finding": "Study 3 correlated MFQ-2 foundation scores with the Collectivism subscale of the Triandis & Gelfand (1998) Individualism-Collectivism Scale. In the accepted-manuscript correlation table (Table 9) Collectivism correlated r = .59 with Loyalty and r = .60 with Authority (also .40 with Care, .39 Proportionality, .42 Purity, .18 Equality). The Loyalty-Collectivism link was a pre-registered prediction and was supported; the Authority-Collectivism correlation was not one of the pre-registered predictions. Each criterion measure was collected in a subset of the samples, and the table does not give a separate Individualism row."
+        },
+        {
+          "authors": "Kemmelmeier, M., Burnstein, E., Krumov, K., Genkova, P., Kanagawa, C., Hirshberg, M. S., Erb, H.-P., Wieczorkowska, G., & Noels, K. A.",
+          "year": 2003,
+          "title": "Individualism, collectivism, and authoritarianism in seven societies",
+          "venue": "Journal of Cross-Cultural Psychology, 34(3), 304-322",
+          "doi": "10.1177/0022022103034003005",
+          "design": "cross-sectional survey (Study 1 U.S. N = 382; Study 2 seven societies, N = 1,018)",
+          "finding": "Study 1: authoritarianism was related to three measures of collectivism but unrelated to three measures of individualism. Study 2 (Triandis horizontal/vertical framework): authoritarianism correlated with vertical individualism and vertical collectivism but was unrelated to horizontal collectivism; horizontal individualism was unrelated except in post-Communist societies."
+        },
+        {
+          "authors": "Yilmaz, O., Harma, M., Bahcekapili, H. G., & Cesur, S.",
+          "year": 2016,
+          "title": "Validation of the Moral Foundations Questionnaire in Turkey and its relation to cultural schemas of individualism and collectivism",
+          "venue": "Personality and Individual Differences, 99, 149-154",
+          "doi": "10.1016/j.paid.2016.04.090",
+          "design": "experiment (random assignment to individualism / collectivism / neutral thought prime; N = 111 Turkish undergraduates) plus CFA validation study",
+          "finding": "A collectivism prime raised MFQ Loyalty scores relative to both the neutral prime (p = .004) and the individualism prime (p < .001); an individualism prime raised Harm scores relative to neutral. Groups did not differ on Authority or Sanctity (ps > .60), and the combined binding-foundations score did not differ significantly across primes."
+        }
+      ]
+    },
+    {
+      "a": 14,
+      "b": 20,
+      "status": "mixed",
+      "direction": "moderated",
+      "summary": "Direct evidence on the association between team orientation and collective efficacy is thin. Personal collective efficacy was associated with horizontal allocentrism in student teams, a lab study measured both and found collective orientation adds to the prediction of performance beyond efficacy, and cross-cultural work shows efficacy matters more for performance where collectivism is high.",
+      "operationalizations": "Team orientation side: collective orientation (Driskell-type collective orientation scale in Hagemann et al.), allocentrism/idiocentrism (Alavi & McCormick), and cultural collectivism as a proxy (Gibson). Collective efficacy side: group/team efficacy and personal collective efficacy beliefs about the team's capability, task-specific.",
+      "basis": null,
+      "caveat": "Loose measure match: allocentrism and cultural collectivism are not the same as the team-orientation (preference for working collectively) construct. Gibson (1999) tests moderation of the efficacy-performance link, not the efficacy level. I did not extract the direct collective orientation-efficacy correlation from Hagemann et al. The Kilcullen meta-analysis, the main team-orientation meta-analysis, did not report collective efficacy among its abstract-listed correlates.",
+      "studies": [
+        {
+          "authors": "Alavi, S. B., & McCormick, J.",
+          "year": 2018,
+          "title": "Why do I think my team is capable? A study of some antecedents of team members' personal collective efficacy beliefs",
+          "venue": "Educational Psychology, 38(9), 1147-1162",
+          "doi": "10.1080/01443410.2018.1500680",
+          "design": "two-stage longitudinal field survey, multilevel (86 university student teams)",
+          "finding": "Personal collective efficacy beliefs were associated with self-efficacy for teamwork, with horizontal allocentrism (a collectivist/collective-orientation measure), and with perceived integrating of ideas and task interdependence. The abstract does not report an association for vertical allocentrism or other orientation facets."
+        },
+        {
+          "authors": "Hagemann, V., Ontrup, G., & Kluge, A.",
+          "year": 2020,
+          "title": "Collective orientation and its implications for coordination and team performance in interdependent work contexts",
+          "venue": "Team Performance Management, 27(1/2), 30-65",
+          "doi": "10.1108/tpm-03-2020-0020",
+          "design": "laboratory study (58 two-person teams, simulated firefighting task)",
+          "finding": "Both collective orientation (CO) and group efficacy were measured. Team performance correlated with group efficacy (r = .48), CO (r = .29) and group potency (r = .25); CO still added to the prediction of performance when group efficacy and potency were in the model (step-3 beta = .17, p < .05). Suggests the two are not redundant; I did not extract the direct CO-efficacy correlation."
+        },
+        {
+          "authors": "Gibson, C. B.",
+          "year": 1999,
+          "title": "Do they do what they believe they can? Group efficacy and group effectiveness across tasks and cultures",
+          "venue": "Academy of Management Journal, 42(2), 138-152",
+          "doi": "10.5465/257089",
+          "design": "two cross-cultural field studies (moderation analysis)",
+          "finding": "Group efficacy was positively related to group effectiveness when task uncertainty was low, work was interdependent, and collectivism was high; with high task uncertainty, independent work and low collectivism it was unrelated. Collectivism here moderates the efficacy-performance link; the paper does not report collectivism/team orientation as a predictor of efficacy level."
+        }
+      ]
+    },
+    {
+      "a": 14,
+      "b": 15,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "Team orientation is theorised to involve a belief that coordination and cooperation improve team performance, and meta-analytic evidence ties it to shared mental models, trust and coordination; but no study tested team orientation against measured beliefs about what makes collaboration effective.",
+      "operationalizations": "Team orientation: attitudinal preference for working with others / collective orientation. Instrumental beliefs: not measured directly in found studies; closest proxies are shared team mental models and teamwork processes.",
+      "basis": "Salas et al. (2005) conceptualise team orientation as an attitude including a tendency to improve performance through coordination and use of others' inputs, supported by shared mental models and trust; Kilcullen et al. (2022) meta-analytically link team orientation to those mechanisms. The link between orientation and what a person believes makes collaboration effective is implied by this definition but not tested.",
+      "caveat": "A 1991 dissertation on members' implicit theories of team development (what team-development factors people think matter) was found but has no DOI and could not be Crossref-verified, so it is excluded. Shared mental models are team-level cognition, not an individual's causal beliefs about collaboration.",
+      "studies": [
+        {
+          "authors": "Salas, E., Sims, D. E., & Burke, C. S.",
+          "year": 2005,
+          "title": "Is there a \"Big Five\" in teamwork?",
+          "venue": "Small Group Research, 36(5), 555-599",
+          "doi": "10.1177/1046496405277134",
+          "design": "theoretical/conceptual review",
+          "finding": "Proposes team orientation as one of five core teamwork components and an attitudinal one, described in the excerpt I read as not only a preference for working with others but also a tendency to enhance individual performance through coordination, evaluation and use of other members' task inputs. Proposes shared mental models, closed-loop communication and mutual trust as supporting coordinating mechanisms. Frames team orientation as partly a belief about how collaboration improves performance, but reports no test of the link to beliefs about what makes collaboration effective."
+        },
+        {
+          "authors": "Kilcullen, M. P., Bisbey, T. M., Rosen, M. A., & Salas, E.",
+          "year": 2022,
+          "title": "Does team orientation matter? A state-of-the-science review, meta-analysis, and multilevel framework",
+          "venue": "Journal of Organizational Behavior, 44(2), 355-375",
+          "doi": "10.1002/job.2622",
+          "design": "meta-analysis (39 articles, 210 effects)",
+          "finding": "Team orientation was positively related to communication, coordination, cooperation, trust, shared mental models, backup behaviors, cohesion, innovation, satisfaction, leadership and team performance, negatively to conflict, and (unexpectedly) negatively to individual-level performance. Neither instrumental beliefs about what makes collaboration effective nor collective efficacy appear among the abstract-reported correlates."
+        }
+      ]
+    },
+    {
+      "a": 16,
+      "b": 17,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Implicit leadership and implicit followership theories are positively but modestly correlated (r around .25-.32 for like-valenced prototype or anti-prototype factors), and the positive follower prototype is essentially unrelated to the leader anti-prototype, consistent with related but distinct schemas.",
+      "operationalizations": "ILT: Epitropaki & Martin implicit leadership scale, Leadership Prototype and Anti-prototype second-order factors. IFT: Sy (2010) Implicit Followership Scale, Followership Prototype and Anti-prototype.",
+      "basis": null,
+      "caveat": "One primary study (the instrument-development paper itself, a convenience/online sample) supplies the correlations. Two unpublished theses on leader-follower ILT/IFT congruence were found but have no DOI and are excluded. Correlations do not show that one set of beliefs shapes the other.",
+      "studies": [
+        {
+          "authors": "Sy, T.",
+          "year": 2010,
+          "title": "What do you think of followers? Examining the content, structure, and consequences of implicit followership theories",
+          "venue": "Organizational Behavior and Human Decision Processes, 113(2), 73-84",
+          "doi": "10.1016/j.obhdp.2010.06.001",
+          "design": "five studies / seven samples (N = 1,362 overall); correlational validation",
+          "finding": "In the Study 3 correlation table, the second-order IFT Followership Prototype correlated r = .28 with the ILT Leadership Prototype and .25 with the Leadership Anti-prototype; the Followership Anti-prototype correlated .01 with the Leadership Prototype and .32 with the Leadership Anti-prototype (ILTs measured with the Epitropaki & Martin scale). The author describes these as moderate associations supporting convergent but not redundant (discriminant) validity."
+        }
+      ]
+    },
+    {
+      "a": 16,
+      "b": 32,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Followers who prioritise the group-binding moral foundations (which include Authority) tend to endorse dominant or tyrannical leader prototypes, and individual power distance orientation predicts preference for authoritarian leadership; effects concern the dominant/authoritarian end of leader prototypes, not ILTs in general.",
+      "operationalizations": "ILT side: endorsement of tyrannical traits within the Epitropaki & Martin ILT instrument; preference for dominant versus prestige leaders; preference for authoritarian/moral/transformational leadership. Authority side: MFQ binding foundations (loyalty+authority+sanctity composite), MFQ Authority congruence, and individual power distance orientation as a proxy.",
+      "basis": null,
+      "caveat": "Loose match: the main studies use a binding-foundations composite or power distance orientation rather than the Authority foundation alone, and the \"ILT\" side is mostly preference for specific leader styles. Egorov et al. address leader perceptions rather than prototype content. Mostly self-report cross-sectional designs.",
+      "studies": [
+        {
+          "authors": "Mirowska, A., Chiu, C.-Y., & Hackett, R. D.",
+          "year": 2021,
+          "title": "The allure of tyrannical leaders: Moral foundations, belief in a dangerous world, and follower gender",
+          "venue": "Journal of Business Ethics, 181(2), 355-374",
+          "doi": "10.1007/s10551-021-04963-5",
+          "design": "cross-sectional survey, two independent samples of working adults; mediation model",
+          "finding": "Endorsement of tyrannical leader traits (a component of implicit leadership theory, ILT scale of Epitropaki & Martin) was linked to belief in a dangerous world through the binding foundations (loyalty, authority, sanctity); this binding-foundations path was stronger among men. Individualizing foundations (care, fairness) were directly negatively associated with endorsing the tyrannical prototype."
+        },
+        {
+          "authors": "Miller, H. M., Hasty, C. R., Kievit, D. L., Plant, E. A., & Maner, J. K.",
+          "year": 2025,
+          "title": "The role of political partisanship and moral beliefs in leadership selection",
+          "venue": "Social Psychological and Personality Science, 16(8), 884-894",
+          "doi": "10.1177/19485506241307261",
+          "design": "survey studies with statistical mediation",
+          "finding": "Conservatives prioritised group-binding moral foundations more than liberals, and those priorities statistically mediated conservatives' support for dominant leaders (assertive, formal authority, intimidation); liberals' higher individualizing priorities mediated support for prestige-based leaders."
+        },
+        {
+          "authors": "Lin, X., & Sun, J.",
+          "year": 2018,
+          "title": "Chinese employees' leadership preferences and the relationship with power distance orientation and core self-evaluation",
+          "venue": "Frontiers of Business Research in China, 12, article 1",
+          "doi": "10.1186/s11782-018-0027-9",
+          "design": "cross-sectional survey (N = 423 Chinese employees)",
+          "finding": "Framed explicitly as implicit-leadership-theory research. Individual power distance orientation correlated r = .52 with preference for authoritarian leadership (regression beta = .47) and r = -.23 with preference for moral leadership."
+        },
+        {
+          "authors": "Egorov, M., Kalshoven, K., Pircher Verdorfer, A., & Peus, C.",
+          "year": 2020,
+          "title": "It's a match: Moralization and the effects of moral foundations congruence on ethical and unethical leadership perception",
+          "venue": "Journal of Business Ethics, 167(4), 707-723",
+          "doi": "10.1007/s10551-019-04178-9",
+          "design": "dyadic field survey, polynomial regression with response surface analysis (67 leader-follower dyads)",
+          "finding": "Congruence between leader and follower moral foundations significantly affected perceptions of ethical/unethical leadership for the fairness, loyalty and authority foundations but not care or sanctity. Concerns perceptions of actual leaders rather than the content of followers' ideal-leader prototypes."
+        }
+      ]
+    },
+    {
+      "a": 17,
+      "b": 18,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "IFTs and follower role orientations are often treated as the same construct, but the one direct test found only partial overlap: negative IFT traits (antiprototype) correlate with a passive role orientation, while positive IFT traits do not correlate with a co-production orientation.",
+      "operationalizations": "IFT: Sy (2010) Implicit Followership Scale. Role orientation here: Carsten et al. follower role orientation scales (co-production and passive) in Fast; an IFT-scale-based role-orientation profile in Gesang. The dimension \"what do I consider within my sphere of responsibility\" is closest to role breadth/flexible role orientation (Parker), which neither study measured.",
+      "basis": null,
+      "caveat": "Loose measure match on the role-orientation side: follower role orientation (beliefs about the follower role relative to a leader) is narrower than role breadth/flexible role orientation. Fast (2025) is a single survey; the r = .23 value comes from the dissertation version of the study, and the journal abstract says only \"small statistical significance\". Gesang (2022) uses the IFT scale itself to define role orientation, so it is not independent evidence of association.",
+      "studies": [
+        {
+          "authors": "Fast, C.",
+          "year": 2025,
+          "title": "Exploring the perspectives of leaders and followers on implicit beliefs (both traits and roles) about followers",
+          "venue": "Journal of Management Development, 45(1), 54-65",
+          "doi": "10.1108/jmd-11-2024-0375",
+          "design": "cross-sectional survey (203 leaders and followers, Canada/U.S.)",
+          "finding": "Correlated Sy's Implicit Followership Scale with the Carsten et al. co-production and passive follower role-orientation scales. IFT antiprototype traits correlated with and predicted passive role orientation (small effect; r = .23 in the dissertation version of the study), whereas IFT prototype traits showed no correlation with co-production orientation. The author argues the two are distinct constructs."
+        },
+        {
+          "authors": "Gesang, E.",
+          "year": 2022,
+          "title": "How do you see your role as a follower? A quantitative exploration of followers' role orientation",
+          "venue": "Frontiers in Psychology, 13, 952925",
+          "doi": "10.3389/fpsyg.2022.952925",
+          "design": "two-wave survey with latent profile analysis (German employees, n = 211 at T1, 69 at T2)",
+          "finding": "Used an Implicit Followership Theory scale to capture followers' role orientation and found three profiles (Anti-Prototype, Moderate Anti-Prototype, Moderate Prototype); the Moderate Prototype profile scored highest on conscientiousness and personal initiative. The author concludes IFTs and role orientations are often used synonymously but need to be differentiated more rigorously."
+        }
+      ]
+    },
+    {
+      "a": 18,
+      "b": 19,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study measured role orientation (how broadly people define their responsibilities) against beliefs about individual versus collective responsibility. Cross-national evidence shows employees from more collectivist (Confucian Asian) contexts define OCB as part of their job more broadly, which is indirectly consistent with collective responsibility widening role boundaries.",
+      "operationalizations": "Role orientation side: role breadth, i.e. whether OCB is seen as in-role or extra-role. Collective responsibility side: not measured; culture (Confucian Asian vs. Anglo, Hong Kong/Japan vs. U.S./Australia) is the only proxy.",
+      "basis": "Conceptually, both constructs concern where the boundary of felt responsibility lies (my job vs. beyond my job; mine vs. ours). Morrison's role-definition work and the role-breadth literature suggest that role boundaries are socially constructed, so shared-responsibility beliefs plausibly widen them. This is reasoning from definitions plus indirect cultural evidence.",
+      "caveat": "Proxy evidence at the culture level only. Role breadth in these studies is largely about citizenship behavior toward co-workers and the organization, and the meta-analysis found affiliative OCB (not change-oriented behavior) is what is more likely to be in-role.",
+      "studies": [
+        {
+          "authors": "Lam, S. S. K., Hui, C., & Law, K. S.",
+          "year": 1999,
+          "title": "Organizational citizenship behavior: Comparing perspectives of supervisors and subordinates across four international samples",
+          "venue": "Journal of Applied Psychology, 84(4), 594-601",
+          "doi": "10.1037/0021-9010.84.4.594",
+          "design": "cross-cultural dyadic survey (431 supervisor-subordinate dyads; U.S., Australia, Japan, Hong Kong)",
+          "finding": "Supervisors defined subordinates' job roles more broadly than subordinates did, and participants from Hong Kong and Japan were more likely than those from the U.S. and Australia to regard some categories of OCB as an expected part of the job."
+        },
+        {
+          "authors": "Jiao, C., Richards, D. A., & Hackett, R. D.",
+          "year": 2013,
+          "title": "Organizational citizenship behavior and role breadth: A meta-analytic and cross-cultural analysis",
+          "venue": "Human Resource Management, 52(5), 697-714",
+          "doi": "10.1002/hrm.21555",
+          "design": "meta-analysis (combined N = 9,222)",
+          "finding": "Confucian Asians considered OCB part of their job to a greater extent than Anglos; affiliative OCB (helping, conscientiousness, courtesy) was more likely seen as in-role than change-oriented OCB (voice, taking charge, initiative); OCB-inclusive role breadth correlated strongly with OCB (corrected r = .43)."
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 18,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "Proactive personality was found to predict flexible role orientation in the original UK wire-maker model, but two replication studies found no significant path from proactive personality to flexible role orientation.",
+      "operationalizations": "Agentic disposition: proactive personality scale (Bateman & Crant type). Role orientation: Parker's flexible role orientation scale (ownership of broader, more open-ended roles).",
+      "basis": null,
+      "caveat": "The original study is a single occupational sample (UK wire makers). Hawthorne's replications use different samples, and the author questions the discriminant validity of the FRO measure (similarity to trust/monitoring items). Role breadth self-efficacy, a different but related role-perception construct, is not covered here.",
+      "studies": [
+        {
+          "authors": "Parker, S. K., Williams, H. M., & Turner, N.",
+          "year": 2006,
+          "title": "Modeling the antecedents of proactive behavior at work",
+          "venue": "Journal of Applied Psychology, 91(3), 636-652",
+          "doi": "10.1037/0021-9010.91.3.636",
+          "design": "cross-sectional survey (N = 282 U.K. wire makers) with structural model; rater validation subsample",
+          "finding": "Proactive personality was significantly associated with proactive work behavior via both role breadth self-efficacy and flexible role orientation, i.e. proactive personality was modeled as an antecedent of flexible role orientation (how broadly one defines one's job)."
+        },
+        {
+          "authors": "Hawthorne, B. N.",
+          "year": 2024,
+          "title": "Re-exploring the antecedents of proactivity at work",
+          "venue": "Management Review Quarterly, 75(2), 1143-1183",
+          "doi": "10.1007/s11301-023-00404-x",
+          "design": "replication and extension, two SEM studies (N = 521; N = 479)",
+          "finding": "Replicating the Parker et al. (2006) model, the paper reports no significant path between proactive personality and flexible role orientation in either study, and that flexible role orientation dropped out of the best-fitting model; proactive personality instead had a direct effect on personal initiative. It also raises a discriminant-validity concern about the FRO measure."
+        }
+      ]
+    },
+    {
+      "a": 21,
+      "b": 22,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study measured a person's philosophy of where agency comes from alongside their philosophy of work design. Indirect evidence suggests managers' beliefs about employees (malleability, Theory X/Y assumptions) predict coaching and participation, and that enabling work conditions are associated with employees' felt empowerment.",
+      "operationalizations": "Philosophy of agency: closest proxies are managers' implicit person theories (malleable vs. fixed) and Theory X/Y assumptions about employees' capacity for self-direction. Philosophy of work design: managers' propensity for participative decision making and coaching; and, from the meta-analysis, actual work-design features rather than beliefs about them.",
+      "basis": "McGregor's Theory X/Y holds that managers' assumptions about employee capacity and self-direction drive the work conditions they create, and agency theories (Bandura; Spreitzer) imply that environments enable or constrain agency. In the map, the two dimensions are two halves of this chain (what enables agency, therefore what conditions to build); the connection is largely implied by how they are defined.",
+      "caveat": "All evidence is indirect: managers' assumptions are measured with other instruments, and Seibert et al. concern actual conditions and employees' experienced empowerment, not beliefs of the designer. Theory X/Y is only a partial stand-in for a philosophy of agency.",
+      "studies": [
+        {
+          "authors": "Heslin, P. A., VandeWalle, D., & Latham, G. P.",
+          "year": 2006,
+          "title": "Keen to help? Managers' implicit person theories and their subsequent employee coaching",
+          "venue": "Personnel Psychology, 59(4), 871-902",
+          "doi": "10.1111/j.1744-6570.2006.00057.x",
+          "design": "three studies: longitudinal field study, field replication, experiment",
+          "finding": "Managers who held an incremental (malleable) implicit person theory were rated by employees as engaging in more subsequent coaching; inducing incremental beliefs increased entity-theorist managers' willingness to coach. Concerns beliefs about the malleability of employees, not a measured philosophy of agency or of work design."
+        },
+        {
+          "authors": "Russ, T. L.",
+          "year": 2011,
+          "title": "Theory X/Y assumptions as predictors of managers' propensity for participative decision making",
+          "venue": "Management Decision, 49(5), 823-836",
+          "doi": "10.1108/00251741111130887",
+          "design": "cross-sectional survey (144 U.S. managers), linear regression",
+          "finding": "Managers' Theory X/Y assumptions about employees were linked to their propensity for participative decision making: Theory Y managers saw participation as positive for their power and effectiveness, Theory X managers as a threat to their power."
+        },
+        {
+          "authors": "Seibert, S. E., Wang, G., & Courtright, S. H.",
+          "year": 2011,
+          "title": "Antecedents and consequences of psychological and team empowerment in organizations: A meta-analytic review",
+          "venue": "Journal of Applied Psychology, 96(5), 981-1003",
+          "doi": "10.1037/a0022676",
+          "design": "meta-analysis (142 articles, 151 samples); reused from philosophies.json and re-verified via Crossref",
+          "finding": "Contextual antecedents including work design and managerial practices were positively related to psychological empowerment, more strongly as a set than individual characteristics. Speaks to actual work conditions and experienced agency, not to the beliefs of the person designing the work."
+        }
+      ]
+    },
+    {
+      "a": 22,
+      "b": 23,
+      "status": "hypothesized",
+      "direction": "unclear",
+      "summary": "Theory suggests that managers who hold control-oriented (Theory X-type) assumptions favour more prescriptive structure and tight formalization, while Theory Y-type philosophies favour enabling conditions and less prescription, but I found no study relating a work-design philosophy to a measured preference for structure. The theory also warns that formalization is not uniformly controlling: it can be enabling.",
+      "operationalizations": "Philosophy of work design: Theory X/Y type beliefs about the conditions that should be created for others (control vs. autonomy). Degree: preference for amount/explicitness of structure (Neuberg & Newsom-style need for structure or formalization); no study measured both.",
+      "basis": "Adler & Borys (1996) argue the effect of formalization depends on whether it is designed to enable or to coerce, and link low-bureaucracy designs to Theory Y. Theory X/Y logic implies the work-design philosophy shapes how much structure is imposed. This is reasoning from theory with no direct empirical test.",
+      "caveat": "Direction is unclear: a Theory Y philosophy is compatible with highly explicit structure if it is enabling, so \"degree\" of structure and \"philosophy\" of why it exists may be orthogonal. Studies on managers' X/Y assumptions that I found concern participation and delegation, not preference for structure, and a multilevel Theory X/Y performance study could not be verified in Crossref and was excluded.",
+      "studies": [
+        {
+          "authors": "Adler, P. S., & Borys, B.",
+          "year": 1996,
+          "title": "Two types of bureaucracy: Enabling and coercive",
+          "venue": "Administrative Science Quarterly, 41(1), 61-89",
+          "doi": "10.2307/2393986",
+          "design": "theoretical/conceptual article with literature review",
+          "finding": "Argues that formalization can be enabling (helps employees master tasks) or coercive (a way for management to extract compliance), and that its effect on employees depends on which. Notes the conventional alignment of low bureaucracy with a Theory Y rather than Theory X management style, and that control-oriented views rest on low-trust Theory X assumptions. No empirical test of the pair."
+        }
+      ]
+    }
+  ]
+}

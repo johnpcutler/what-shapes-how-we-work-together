@@ -27,7 +27,7 @@
       color-scheme: light;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 130px; }
     body {
       margin: 0;
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -216,6 +216,31 @@
     .about h2 { font-size: 16px; color: var(--text); margin: 0 0 8px; }
     .about p { margin: 0 0 8px; }
 
+    /* Connections */
+    .conn { display: grid; gap: 8px; }
+    .conn-head { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
+    .conn-legend { font-size: 12.5px; color: var(--muted); margin: 0; }
+    .conn-item { border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; background: color-mix(in srgb, var(--c) 3%, var(--surface)); }
+    .conn-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .st { font-size: 11px; font-weight: 700; letter-spacing: .03em; padding: 2px 8px; border-radius: 999px; }
+    .st.validated { background: #dcfce7; color: #166534; }
+    .st.mixed { background: #ffedd5; color: #9a3412; }
+    .st.hypothesized { background: #e0e7ff; color: #3730a3; }
+    .conn-other { font: inherit; font-size: 14px; font-weight: 600; color: var(--text); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--c) 55%, transparent); text-underline-offset: 3px; }
+    .conn-other:hover { color: var(--c); }
+    .conn-other .cn { color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; margin-right: 4px; }
+    .dir { font-size: 11px; color: var(--muted); }
+    .conn-sum { margin: 6px 0 0; font-size: 13.5px; color: var(--text); }
+    details.cd { margin-top: 6px; }
+    details.cd > summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    .cd-body { margin-top: 6px; font-size: 13px; color: var(--muted); display: grid; gap: 6px; }
+    .cd-body b { color: var(--text); }
+    ul.cstudies { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 8px; }
+    ul.cstudies li { color: var(--text); }
+    ul.cstudies .f { color: var(--muted); display: block; }
+    .card.flash { animation: flash 1.6s ease; }
+    @keyframes flash { 0%,100% { box-shadow: var(--shadow); } 25% { box-shadow: 0 0 0 3px var(--c), var(--shadow); } }
+
     .empty { display: none; text-align: center; color: var(--muted); padding: 64px 0; }
     .empty.show { display: block; }
 
@@ -275,6 +300,7 @@
     <h2 style="margin-top:20px;">About the evidence</h2>
     <p>The evidence panels are a separate, AI-assisted layer added afterward. They are not part of the original framework and are not a validation of it. For each dimension, AI research agents searched for studies connecting a related research literature to work beliefs, collaboration beliefs and behavior, or team outcomes. Which literature maps to which dimension is an interpretation, and it may differ from the research the framework drew on.</p>
     <p>Every citation was checked against Crossref for a matching DOI, title, year and first author, so the papers exist and are cited correctly. The one-line findings, summaries and relevance notes were written by AI from each paper&rsquo;s abstract or landing page; read the source before relying on them.</p>
+    <p><b>Connections</b> between dimensions are listed at the top of each evidence tab. They come from a separate search over 72 candidate pairs chosen from theory, so they are not a complete map. <b>Validated</b> means at least one study measured both constructs (or established stand-ins for them) and reported an association; many of those rely on loose proxies or on subscales of a single questionnaire, which the details note. <b>Mixed</b> means studies conflict or depend on context. <b>Hypothesized</b> means the link is proposed in theory or inferred from how the dimensions are defined, with no direct test found.</p>
     <p>Tags show how closely a study fits: <span class="tag direct">direct</span> measures this construct in a work or collaboration setting, <span class="tag adjacent">adjacent</span> is a closely related construct or a non-work setting, <span class="tag theoretical">theoretical</span> is a conceptual or seminal work. This is a curated starting point, not a systematic review, and for some dimensions the evidence is thin; those are flagged on the card.</p>
   </section>
 
@@ -286,6 +312,7 @@
   </footer>
 
   <script src="evidence.js"></script>
+  <script src="connections.js"></script>
   <script>
     const GROUPS = [
       { id: "individual", short: "Individual", title: "Individual characteristics and functioning", color: "#0d9488", items: [
@@ -363,15 +390,16 @@
     const norm = x => (x || "").toLowerCase();
     const evBlob = n => {
       const e = EVIDENCE[n]; if (!e) return "";
-      return norm([e.synthesis, e.note].concat(e.studies.map(t => t[0] + " " + t[1] + " " + t[2] + " " + t[3] + " " + t[8])).join(" "));
+      return connBlob(n) + " " + norm([e.synthesis, e.note].concat(e.studies.map(t => t[0] + " " + t[1] + " " + t[2] + " " + t[3] + " " + t[8])).join(" "));
     };
     const link = (t, doi) => doi ? '<a href="https://doi.org/' + encodeURI(doi) + '" target="_blank" rel="noopener">' + t + '</a>' : t;
     function evidenceHTML(it, term, forceOpen) {
       const e = EVIDENCE[it.n]; if (!e) return "";
       const open = (forceOpen || openIds.has(it.n)) ? " open" : "";
       return '<details class="ev" data-n="' + it.n + '"' + (forceOpen && !openIds.has(it.n) ? ' data-auto="1"' : '') + open + '>' +
-        '<summary>Evidence &middot; ' + e.studies.length + ' studies</summary>' +
+        '<summary>Evidence &middot; ' + e.studies.length + ' studies' + ((CONN[it.n] || []).length ? ' &middot; ' + CONN[it.n].length + ' connections' : '') + '</summary>' +
         '<div class="ev-body">' +
+          connectionsHTML(it.n, term) +
           (e.synthesis ? '<div class="synth"><b>What the evidence suggests</b>' + hi(e.synthesis, term) + '</div>' : '') +
           (e.note ? '<div class="note"><b>Evidence note:</b> ' + hi(e.note, term) + '</div>' : '') +
           '<ol class="studies">' + e.studies.map(t => {
@@ -383,6 +411,43 @@
           }).join("") + '</ol>' +
         '</div></details>';
     }
+    const TITLE = {};
+    GROUPS.forEach(g => g.items.forEach(it => TITLE[it.n] = it.title));
+    const CONN = {};
+    (typeof CONNECTIONS !== "undefined" ? CONNECTIONS : []).forEach(c => {
+      (CONN[c.a] = CONN[c.a] || []).push({ other: c.b, c });
+      (CONN[c.b] = CONN[c.b] || []).push({ other: c.a, c });
+    });
+    const ORDER = { validated: 0, mixed: 1, hypothesized: 2 };
+    const STLABEL = { validated: "Validated", mixed: "Mixed", hypothesized: "Hypothesized" };
+    const connBlob = n => (CONN[n] || []).map(x => TITLE[x.other] + " " + x.c.summary + " " + (x.c.studies || []).map(t => t[0] + " " + t[2]).join(" ")).join(" ").toLowerCase();
+    function connectionsHTML(n, term) {
+      const list = (CONN[n] || []).slice().sort((x, y) => (ORDER[x.c.status] - ORDER[y.c.status]) || (x.other - y.other));
+      if (!list.length) return "";
+      return '<div class="conn"><div class="conn-head">Connections to other dimensions</div>' +
+        '<p class="conn-legend"><b>Validated</b>: a study measured both and reported an association. <b>Mixed</b>: studies conflict or depend on context. <b>Hypothesized</b>: proposed in theory, or only indirect evidence found.</p>' +
+        list.map(({ other, c }) => {
+          const studies = c.studies || [];
+          const detail = (c.ops || c.basis || c.caveat || studies.length) ?
+            '<details class="cd"><summary>Details' + (studies.length ? ' &middot; ' + studies.length + (studies.length === 1 ? ' study' : ' studies') : '') + '</summary><div class="cd-body">' +
+              (c.ops ? '<div><b>Measured as:</b> ' + hi(c.ops, term) + '</div>' : '') +
+              (c.basis ? '<div><b>Basis for the proposed link:</b> ' + hi(c.basis, term) + '</div>' : '') +
+              (c.caveat ? '<div><b>Caveat:</b> ' + hi(c.caveat, term) + '</div>' : '') +
+              (studies.length ? '<ul class="cstudies">' + studies.map(t => '<li>' + hi(t[0], term) + ' (' + t[1] + '). ' + link('<b>' + hi(t[2], term) + '</b>', t[4]) + ' <span class="venue">' + esc(t[3]) + '</span>' + (t[5] ? ' <span class="tag">' + esc(t[5]) + '</span>' : '') + '<span class="f">' + hi(t[6], term) + '</span></li>').join("") + '</ul>' : '') +
+            '</div></details>' : '';
+          return '<div class="conn-item"><div class="conn-top"><span class="st ' + c.status + '">' + STLABEL[c.status] + '</span>' +
+            '<button type="button" class="conn-other" data-goto="' + other + '"><span class="cn">' + pad(other) + '</span>' + esc(TITLE[other]) + '</button>' +
+            (c.direction && c.direction !== c.status ? '<span class="dir">' + esc(c.direction) + '</span>' : '') + (c.status === "validated" && (c.studies || []).length === 1 ? '<span class="dir">&middot; single study</span>' : '') + '</div>' +
+            '<p class="conn-sum">' + hi(c.summary, term) + '</p>' + detail + '</div>';
+        }).join("") + '</div>';
+    }
+    content.addEventListener("click", ev => {
+      const b = ev.target.closest && ev.target.closest("[data-goto]"); if (!b) return;
+      const n = +b.dataset.goto;
+      q.value = ""; activeGroup = null; openIds.add(n); render();
+      const el = document.getElementById("dim-" + n);
+      if (el) { el.scrollIntoView({ block: "start" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1800); }
+    });
     const toggleAll = $("#toggleAll");
     toggleAll.onclick = () => {
       const allOpen = openIds.size === 40;
@@ -438,7 +503,7 @@
             '<div class="range">Dimensions ' + pad(g.items[0].n) + '&ndash;' + pad(g.items[g.items.length - 1].n) + '</div></div>' +
           '</div>' +
           '<div class="grid">' + items.map(it =>
-            '<article class="card">' +
+            '<article class="card" id="dim-' + it.n + '">' +
               '<span class="num">' + pad(it.n) + '</span>' +
               '<h3>' + hi(it.title, term) + '</h3>' +
               '<p>' + hi(it.question, term) + '</p>' +

@@ -1,0 +1,491 @@
+{
+  "batch": "F",
+  "pairs": [
+    {
+      "a": 9,
+      "b": 38,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Longitudinal panel studies find that generalized trust is associated with life experiences: adverse experiences such as peer victimization, family disadvantage, aversive parenting and parental separation go with lower trust, and adult life events shift trust. Those shifts are usually transitory, and trust shows high rank-order stability.",
+      "operationalizations": "Trust side: the single-item generalized trust question ('most people can be trusted' vs 'can't be too careful') in an Australian panel, the BHPS (UK) and z-proso (Zurich). Experience side: specific life events and exposures (adult life events, peer victimization, family background), not a global 'what experiences taught me about work, people and institutions' measure.",
+      "basis": null,
+      "caveat": "Experiences are measured as discrete life events or exposures, not as work- or institution-specific lessons. Effects are modest and largely temporary. Workplace-specific trust beliefs (e.g., trust in employers/colleagues) were not the outcome in these studies. Causal language is limited because event exposure is not randomized.",
+      "studies": [
+        {
+          "authors": "Kumove",
+          "year": 2024,
+          "title": "Take Five? Testing the Cultural and Experiential Theories of Generalised Trust Against Five Criteria",
+          "venue": "Political Studies",
+          "doi": "10.1177/00323217231224971",
+          "design": "longitudinal panel survey (large representative Australian dataset)",
+          "finding": "Tests whether generalised trust is a fixed trait ('cultural' theory) or changes with life experience ('experiential' theory). Reports that trust is affected by both early-life factors and adult experiences, but the impact of adult experiences is usually transitory; trust has high rank-order but low mean-level stability."
+        },
+        {
+          "authors": "Dawson",
+          "year": 2017,
+          "title": "How Persistent Is Generalised Trust?",
+          "venue": "Sociology",
+          "doi": "10.1177/0038038517718991",
+          "design": "longitudinal panel survey (BHPS, 1991-2008; balanced panel of 3,700 individuals)",
+          "finding": "Generalised trust is relatively stable. It is open to change, but changes are temporary, with individuals tending to revert to their initial long-term level. Past trust is positively associated with later trust (a 'true state dependence' effect of about 10.8 percentage points)."
+        },
+        {
+          "authors": "Bürgin, Bechtiger, Janousch, Steinhoff et al.",
+          "year": 2026,
+          "title": "Family background and peer victimization are associated with generalized trust from adolescence to adulthood",
+          "venue": "Communications Psychology",
+          "doi": "10.1038/s44271-026-00474-z",
+          "design": "longitudinal cohort (z-proso, n = 1,481; ages 13-24)",
+          "finding": "Socioeconomic disadvantage, aversive parenting and parental divorce/separation were associated with lower trust; maternal trust and parental involvement with higher trust. Peer victimization was associated with lower trust, with the strongest associations for increases in victimization at ages 17 and 20."
+        }
+      ]
+    },
+    {
+      "a": 12,
+      "b": 38,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "Panel studies of job insecurity and unemployment report that adverse work experiences can lower perceived control, but findings conflict: some report a temporary decline, some no lasting change, and one reports increased internal control after plant closure. Results depend on the control measure, the sample and the time window.",
+      "operationalizations": "Control side: locus of control (Levenson's powerful-others/chance/internal scale; SOEP locus-of-control items) or a general 'personal control' scale. Experience side: unemployment, forced plant closure, and prolonged job insecurity as specific experiences.",
+      "basis": null,
+      "caveat": "Experience is operationalized as a single work-life event (job loss, insecurity). The studies do not capture accumulated experience across a career. Mixed and often transitory effects argue against reading this as a simple 'experience shapes control beliefs' relationship.",
+      "studies": [
+        {
+          "authors": "Glavin",
+          "year": 2013,
+          "title": "The Impact of Job Insecurity and Job Degradation on the Sense of Personal Control",
+          "venue": "Work and Occupations",
+          "doi": "10.1177/0730888413481031",
+          "design": "two-wave panel survey of American workers",
+          "finding": "Prolonged job insecurity was associated with reduced personal control, and the effect increased with age. Changes in job quality did not explain the relationship."
+        },
+        {
+          "authors": "Preuss, M., & Hennecke, J.",
+          "year": 2018,
+          "title": "Biased by success and failure: How unemployment shapes locus of control",
+          "venue": "Labour Economics, 53, 63-74",
+          "doi": "10.1016/j.labeco.2018.05.007",
+          "design": "longitudinal panel (German Socio-Economic Panel)",
+          "finding": "Job loss from plant closure had no long-lasting effect on locus of control, but control perception fell by about 30 percent of one SD during unemployment and vanished once people found a new job."
+        },
+        {
+          "authors": "Legerski, Cornwall, & O'Neil",
+          "year": 2006,
+          "title": "Changing Locus of Control: Steelworkers Adjusting to Forced Unemployment",
+          "venue": "Social Forces",
+          "doi": "10.1353/sof.2006.0054",
+          "design": "two-wave longitudinal survey of displaced steelworkers (about 6 and 18 months after shutdown)",
+          "finding": "Locus of control (Levenson-based scale) changed over time. The authors report heightened perceptions of both internal and external control among men forced into unemployment, which they link to reference-group comparisons and institutional constraints."
+        },
+        {
+          "authors": "Infurna, F. J., Gerstorf, D., Ram, N., & Schupp, J.",
+          "year": 2016,
+          "title": "Maintaining perceived control with unemployment facilitates future adjustment",
+          "venue": "Journal of Vocational Behavior, 93, 103-119",
+          "doi": "10.1016/j.jvb.2016.01.006",
+          "design": "longitudinal panel with case-matched controls (SOEP; N = 413 unemployed + 413 matched)",
+          "finding": "On average, perceived control remained relatively stable with unemployment. There were sizeable individual differences: women and those with fewer years of education showed greater declines. Steeper declines predicted a higher risk of staying unemployed and lower later life satisfaction."
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "b": 38,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Past performance and mastery experiences are consistently and positively associated with self-efficacy. In academic settings the correlation is the strongest of Bandura's four sources, and a within-person meta-analysis finds past performance predicts later self-efficacy more strongly than self-efficacy predicts later performance.",
+      "operationalizations": "Self-efficacy: task- or domain-specific efficacy beliefs (mostly academic or task-specific). Experience: mastery experiences / performance accomplishments (self-reported sources of efficacy) or objective prior performance.",
+      "basis": null,
+      "caveat": "Evidence is mostly from academic and laboratory task settings. 'Accumulated experiences' in the map is broader (work, people, institutions); mastery experience is the best-tested slice. Most designs are correlational, though the within-person meta-analysis supports a temporal ordering for performance.",
+      "studies": [
+        {
+          "authors": "Sitzmann, T., & Yeo, G.",
+          "year": 2013,
+          "title": "A Meta-Analytic Investigation of the Within-Person Self-Efficacy Domain: Is Self-Efficacy a Product of Past Performance or a Driver of Future Performance?",
+          "venue": "Personnel Psychology, 66(3), 531-568",
+          "doi": "10.1111/peps.12035",
+          "design": "meta-analysis (within-person)",
+          "finding": "The within-person past performance to self-efficacy corrected correlation was .40 and stayed positive (rho = .30) after controlling for the linear trajectory. The self-efficacy to performance relationship was weak and nonsignificant (rho = .06) after the same control. The authors conclude that self-efficacy is primarily a product of past performance."
+        },
+        {
+          "authors": "Byars-Winston, Diestelmann, Savoy, & Hoyt",
+          "year": 2017,
+          "title": "Unique effects and moderators of effects of sources on self-efficacy: A model-based meta-analysis",
+          "venue": "Journal of Counseling Psychology",
+          "doi": "10.1037/cou0000219",
+          "design": "model-based meta-analysis (k = 61 studies of academic self-efficacy, N = 8,965)",
+          "finding": "Performance accomplishments showed by far the strongest unique association with self-efficacy beliefs. Subject area, grade level and sample composition moderated the associations."
+        },
+        {
+          "authors": "Usher & Pajares",
+          "year": 2008,
+          "title": "Sources of Self-Efficacy in School: Critical Review of the Literature and Future Directions",
+          "venue": "Review of Educational Research",
+          "doi": "10.3102/0034654308321456",
+          "design": "critical review",
+          "finding": "Mastery experience is typically the most influential source of self-efficacy. The table of reviewed studies gives a median correlation of .58 between mastery experience and self-efficacy, with differences by gender, ethnicity, ability and domain."
+        }
+      ]
+    },
+    {
+      "a": 38,
+      "b": 39,
+      "status": "hypothesized",
+      "direction": "unclear",
+      "summary": "No study was found that measures 'accumulated experiences' and 'cultural/professional socialization' as separate constructs and reports their association. The nearest evidence treats prior work experience as a moderator of how organizational socialization tactics work, with effects differing by outcome.",
+      "operationalizations": "Experience side in the closest studies: prior (related) work experience or newcomer type (recent graduate vs experienced hire). Socialization side: organizational socialization tactics (Van Maanen & Schein) and professional education. These are organizational and educational proxies, not the map's 'assumptions absorbed from communities and institutions'.",
+      "basis": "Occupational socialization theory (Mortimer & Lorence, 1979) treats work experience as the mechanism through which socialization changes values, so the two are partly overlapping by definition: socialization is a process through which accumulated experiences are acquired. The organizational socialization literature treats prior experience as a moderator of newcomer adjustment. After searches on socialization x experience, newcomer prior experience, occupational value socialization and cultural-schema formation, no study reported a direct association between the two constructs. The link rests on definitional overlap and the moderation findings.",
+      "caveat": "Moderation by prior experience is not the same as an association between the constructs. The two dimensions overlap conceptually, so a link is partly built into their definitions.",
+      "studies": [
+        {
+          "authors": "Mortimer & Lorence",
+          "year": 1979,
+          "title": "Work Experience and Occupational Value Socialization: A Longitudinal Study",
+          "venue": "American Journal of Sociology",
+          "doi": "10.1086/226938",
+          "design": "longitudinal (10-year panel of male college graduates)",
+          "finding": "Work autonomy and income influenced intrinsic, people-oriented and extrinsic occupational values over ten years, and rewarding occupational experiences reinforced the values that had guided earlier job selection. This is evidence that work experience acts as a socializing force on values (not a test of the two dimensions as separate constructs)."
+        },
+        {
+          "authors": "Saks, A. M., Uggerslev, K. L., & Fassina, N. E.",
+          "year": 2007,
+          "title": "Socialization tactics and newcomer adjustment: A meta-analytic review and test of a model",
+          "venue": "Journal of Vocational Behavior, 70(3), 413-446",
+          "doi": "10.1016/j.jvb.2006.12.004",
+          "design": "meta-analysis",
+          "finding": "Relationships between socialization tactics and adjustment outcomes were stronger for recent graduates than for other (more experienced) newcomers overall. A few relationships (e.g., sequential and fixed tactics with perceived fit) were stronger for other newcomers."
+        },
+        {
+          "authors": "Kowtha",
+          "year": 2018,
+          "title": "Organizational socialization of newcomers: the role of professional socialization",
+          "venue": "International Journal of Training and Development",
+          "doi": "10.1111/ijtd.12120",
+          "design": "survey of new graduates at an Asian university; moderation analysis",
+          "finding": "Prior related work experience and professional education moderated the effects of socialization tactics on role clarity, role conflict and organizational commitment. The moderators had effects on different outcomes and in opposite directions."
+        }
+      ]
+    },
+    {
+      "a": 13,
+      "b": 39,
+      "status": "mixed",
+      "direction": "moderated",
+      "summary": "Cultural background is associated with individualism and collectivism, but the pattern is not clean. A major meta-analysis found that European Americans were more individualistic than some groups but not others, and that results differ across individualism-collectivism measures. Country-level scores and individual-level scales are not interchangeable.",
+      "operationalizations": "Individualism/collectivism: individual-level scales (self-reported values/self-concept) or Hofstede country scores. Socialization: cultural group membership (nation, ethnicity) used as a proxy for cultural socialization. The map's socialization dimension (assumptions absorbed about work) was not measured directly.",
+      "basis": null,
+      "caveat": "Cultural socialization is inferred from group membership, not measured as absorbed beliefs. National-level and individual-level measures are not equivalent (ecological-fallacy risk), and the convergence of measures depends on response-style corrections. Professional socialization was not tested here.",
+      "studies": [
+        {
+          "authors": "Oyserman, Coon, & Kemmelmeier",
+          "year": 2002,
+          "title": "Rethinking individualism and collectivism: Evaluation of theoretical assumptions and meta-analyses",
+          "venue": "Psychological Bulletin",
+          "doi": "10.1037/0033-2909.128.1.3",
+          "design": "meta-analysis",
+          "finding": "European Americans were more individualistic (valuing personal independence) and less collectivistic (duty to in-groups) than others in many comparisons. However, they were not more individualistic than African Americans or Latinos, and not less collectivistic than Japanese or Koreans. Among Asians, only Chinese showed large effects. Moderate effects were found on self-concept and relationality."
+        },
+        {
+          "authors": "Schimmack, Oishi, & Diener",
+          "year": 2005,
+          "title": "Individualism: A Valid and Important Dimension of Cultural Differences Between Nations",
+          "venue": "Personality and Social Psychology Review",
+          "doi": "10.1207/s15327957pspr0901_2",
+          "design": "cross-national student survey and re-analysis",
+          "finding": "Hofstede's individualism scores showed little convergent validity with more recent measures of individualism and collectivism in uncorrected data, but convergent validity appeared once national differences in response style were statistically controlled. The authors conclude individualism is a valid dimension of national cultural differences but its measurement needs improvement."
+        }
+      ]
+    },
+    {
+      "a": 8,
+      "b": 39,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Work values are associated with socialization influences, but as both selection and socialization effects. Longitudinal studies show work experience and job rewards shape work values, values become more stable with age, and country explains only a small share of variation in work values (most is within-country).",
+      "operationalizations": "Work values: occupational reward values (intrinsic, extrinsic, people-oriented), job values, Hofstedeian work values, professional nursing values. Socialization: occupational socialization via job conditions/rewards, national culture (country), and professional training/transition.",
+      "basis": null,
+      "caveat": "Socialization is proxied by occupational experience, country or training stage rather than a direct measure of assumptions absorbed from communities. The occupational studies are older and US-based, and the evidence supports both selection and socialization. The nursing study does not isolate socialization from other transition effects.",
+      "studies": [
+        {
+          "authors": "Mortimer & Lorence",
+          "year": 1979,
+          "title": "Work Experience and Occupational Value Socialization: A Longitudinal Study",
+          "venue": "American Journal of Sociology",
+          "doi": "10.1086/226938",
+          "design": "longitudinal (10-year panel of male college graduates)",
+          "finding": "Work autonomy and income influenced intrinsic, people-oriented and extrinsic values. Rewarding occupational experiences reinforced the same values that had been the basis of earlier work selection."
+        },
+        {
+          "authors": "Johnson, M. K.",
+          "year": 2001,
+          "title": "Job Values in the Young Adult Transition: Change and Stability with Age",
+          "venue": "Social Psychology Quarterly, 64(4), 297",
+          "doi": "10.2307/3090156",
+          "design": "longitudinal (nationally representative panel study)",
+          "finding": "On average young people attached less importance to various job rewards during the transition to adulthood. Job values became increasingly stable with age, though they continued to change as a function of the rewards received at work."
+        },
+        {
+          "authors": "van Hoorn, A.",
+          "year": 2014,
+          "title": "Differences in work values: understanding the role of intra- versus inter-country variation",
+          "venue": "The International Journal of Human Resource Management",
+          "doi": "10.1080/09585192.2013.872165",
+          "design": "cross-sectional multilevel analysis of individual-level Hofstedeian values",
+          "finding": "Roughly 85% of total variation in work values was within countries; between-country variation accounted for about 9-17%. Region and socioeconomic stratum were additional sources of variation."
+        },
+        {
+          "authors": "Lee & Ji",
+          "year": 2024,
+          "title": "Professional Nursing Values in Nursing Students During Transitional Period to Nurses From the Perspective of Generation Z: A Longitudinal Study",
+          "venue": "Journal of Advanced Nursing",
+          "doi": "10.1111/jan.16637",
+          "design": "longitudinal (3 annual waves, n = 366)",
+          "finding": "Professional nursing values were highest in senior students, fell most among first-year newly graduated nurses, and rose slightly in the second year, consistent with professional values shifting during the move into practice."
+        }
+      ]
+    },
+    {
+      "a": 39,
+      "b": 40,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Socialization is associated with identity in two ways. Organizational socialization tactics are positively associated with newcomers' organizational/team identification, and cultural background is associated with differences in life-narrative form (e.g., more coherent life narratives in individualistic contexts). Qualitative work describes professional identity being built through socialization.",
+      "operationalizations": "Socialization: organizational socialization tactics/strategies, institutionalized socialization periods, and cultural group membership (e.g., Turkish vs German samples). Identity: organizational/team identification (social identity) in the quantitative work; life-narrative coherence and content in the cultural-narrative studies. Narrative identity is only measured in the cultural-comparison studies.",
+      "basis": null,
+      "caveat": "Identity is mostly measured as organizational identification, which is a narrower construct than 'who I am' and narrative identity. The cultural-narrative studies compare small, mostly student groups. Socialization is operationalized as organizational practices or cultural group, not as absorbed assumptions about work.",
+      "studies": [
+        {
+          "authors": "Awan & Abbas",
+          "year": 2024,
+          "title": "Organizational socialization strategies and newcomers' identity development: A social identity perspective",
+          "venue": "Human Resource Development Quarterly",
+          "doi": "10.1002/hrdq.21527",
+          "design": "time-lagged three-wave field survey (350 newcomers)",
+          "finding": "Organizational socialization was positively related to perceived social validation (2 months later), which was positively related to team identity and organizational identity (4 months later). Person-group fit moderated the link with team identity."
+        },
+        {
+          "authors": "Ashforth, B. K., & Saks, A. M.",
+          "year": 1996,
+          "title": "Socialization tactics: Longitudinal effects on newcomer adjustment",
+          "venue": "Academy of Management Journal, 39(1), 149-178",
+          "doi": "10.2307/256634",
+          "design": "longitudinal field study (business graduates at 4 and 10 months)",
+          "finding": "Institutionalized (vs individualized) socialization tactics were positively related to job satisfaction, organizational commitment and organizational identification, and negatively related to role innovation, role ambiguity, role conflict, stress symptoms and intentions to quit."
+        },
+        {
+          "authors": "Zhu, Tatachari, & Chattopadhyay",
+          "year": 2017,
+          "title": "Newcomer Identification: Trends, Antecedents, Moderators, and Consequences",
+          "venue": "Academy of Management Journal",
+          "doi": "10.5465/amj.2015.0466",
+          "design": "five-wave longitudinal field study (1,346 newcomers)",
+          "finding": "Organizational identification, perceived prestige and psychological contract fulfilment rose during institutionalized socialization, then fell right after it, and then recovered and stabilized."
+        },
+        {
+          "authors": "Altunnar & Habermas",
+          "year": 2018,
+          "title": "Life Narratives Are More Other-Centered, More Negative, and Less Coherent in Turkey Than in Germany: Comparing Provincial-Turkish, Metropolitan-Turkish, Turkish-German, and Native German Educated Young Adults",
+          "venue": "Frontiers in Psychology",
+          "doi": "10.3389/fpsyg.2018.02466",
+          "design": "cross-sectional comparative study (N = 96)",
+          "finding": "Life narratives differed across cultural groups: global narrative coherence and autobiographical arguments were higher in the more individualistic German context, and conformity to a cultural concept of biography partially mediated the cultural effect on coherence. Turkish narratives contained more family-related events and were more negative."
+        },
+        {
+          "authors": "Pratt, Rockmann, & Kaufmann",
+          "year": 2006,
+          "title": "Constructing Professional Identity: The Role of Work and Identity Learning Cycles in the Customization of Identity Among Medical Residents",
+          "venue": "Academy of Management Journal",
+          "doi": "10.5465/amj.2006.20786060",
+          "design": "qualitative longitudinal (six-year study of medical residents)",
+          "finding": "Professional identity construction was triggered by a mismatch between what residents did and who they were, and resolved through identity customization processes (enriching, patching, splinting) that were part of work and identity learning cycles. This is theory-building and does not test an association statistically."
+        }
+      ]
+    },
+    {
+      "a": 14,
+      "b": 40,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study was found that relates a team-orientation measure to narrative identity. Indirect evidence links interdependent/relational self-construal (an identity-related construct) to collectivism and to group-work preferences or group effectiveness, and identity theory describes personal, relational and collective levels of self-definition.",
+      "operationalizations": "Team side in proxies: collectivism scale scores, teamwork predisposition, group-work preference. Identity side in proxies: independent/interdependent self-construal and relational vs individual self-concept. Narrative identity (life-story) was not measured in any of the pair-relevant studies found.",
+      "basis": "Brewer & Gardner (1996) argue that personal, relational and collective levels of self-definition are distinct, and that collective self-definition carries a motivation to belong, which suggests that people with a more collective/relational self-definition would value working collectively. Self-construal studies support this at the level of attitudes. After searches on self-construal x collectivism/team preference, collective identity x team orientation, narrative identity agency/communion x collectivism and team identification, no direct test with a team-orientation measure and a narrative-identity measure was found.",
+      "caveat": "All empirical studies use self-construal or self-concept as the identity measure, which is a loose match for 'identity and narrative identity'. Some team-side measures are very close to the identity-side measures (e.g., teamwork predisposition scored as part of relational self-concept), which risks circularity. The summaries here come from abstracts and the scale-validation paper.",
+      "studies": [
+        {
+          "authors": "Brewer & Gardner",
+          "year": 1996,
+          "title": "Who is this \"We\"? Levels of collective identity and self representations",
+          "venue": "Journal of Personality and Social Psychology",
+          "doi": "10.1037/0022-3514.71.1.83",
+          "design": "conceptual review plus three experiments",
+          "finding": "Argues that personal, relational and collective levels of self-definition are distinct forms of self-representation with different origins, sources of self-worth and social motivations; priming interpersonal or collective 'we' altered similarity judgments and self-descriptions."
+        },
+        {
+          "authors": "Lu, L., & Gilmour, R.",
+          "year": 2007,
+          "title": "Developing a new measure of independent and interdependent views of the self",
+          "venue": "Journal of Research in Personality, 41(1), 249-257",
+          "doi": "10.1016/j.jrp.2006.09.005",
+          "design": "scale development and validation (N = 606 Chinese students and adults in the validation sample)",
+          "finding": "Interdependent self correlated strongly with collectivism (r = .75) and independent self moderately with individualism (r = .43), supporting concurrent validity of the self-view scales against Triandis & Gelfand's I-C measure. Collectivism here is general, not team-specific."
+        },
+        {
+          "authors": "Oetzel, J. G., & Bolton-Oetzel, K.",
+          "year": 1997,
+          "title": "Exploring the Relationship Between Self-Construal and Dimensions of Group Effectiveness",
+          "venue": "Management Communication Quarterly, 10(3), 289-315",
+          "doi": "10.1177/0893318997010003002",
+          "design": "cross-sectional survey (N = 535)",
+          "finding": "Task, relational and personal group effectiveness were all positively associated with both independent and interdependent self-construal. Relational effectiveness was better explained by interdependent self-construal and task effectiveness by independent self-construal."
+        },
+        {
+          "authors": "Narayan, A., & Steele-Johnson, D.",
+          "year": 2012,
+          "title": "Individual and relational self-concepts in a team context",
+          "venue": "Team Performance Management, 18(5/6), 236-255",
+          "doi": "10.1108/13527591211251122",
+          "design": "laboratory study of dyads (n = 470)",
+          "finding": "Trust in others was influenced primarily by relational self-concept (specifically teamwork predisposition), while subjective task complexity was influenced mainly by individual self-concept. Intrinsic motivation and satisfaction were influenced by both."
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "b": 40,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Personal values are linked to identity, with caveats on measurement. A seminal study found that self-enhancement versus self-transcendence values predicted role-identity formation (volunteer identity) after controlling for earlier identity measures. Studies of narrative identity show that values can be read from life stories, but narrative-derived values correlate only weakly with self-reported values.",
+      "operationalizations": "Values: Schwartz-based self-enhancement/self-transcendence value scales (Hitlin) and Portrait Values Questionnaire (Fischer et al.). Identity: a volunteer role-identity measure (Hitlin) and values coded from autobiographical narratives (Fischer et al.).",
+      "basis": null,
+      "caveat": "Narrative identity was operationalized as a text-extracted values measure, not as a coded life-story structure, and the correlations were small (about .07-.12 on average), which also limits support. Hitlin's identity outcome is a single role identity, not narrative identity. Only two studies were verified.",
+      "studies": [
+        {
+          "authors": "Hitlin, S.",
+          "year": 2003,
+          "title": "Values as the Core of Personal Identity: Drawing Links between Two Theories of Self",
+          "venue": "Social Psychology Quarterly, 66(2), 118-137",
+          "doi": "10.2307/1519843",
+          "design": "conceptual argument with an empirical test",
+          "finding": "Argues values are a cohesive force within personal identity. Values along the self-enhancement/self-transcendence dimension were significant predictors of the volunteer identity, even when previous measures of the identity were controlled."
+        },
+        {
+          "authors": "Fischer, Karl, Fetvadjiev, Grener, et al.",
+          "year": 2022,
+          "title": "Opportunities and Challenges of Extracting Values in Autobiographical Narratives",
+          "venue": "Frontiers in Psychology",
+          "doi": "10.3389/fpsyg.2022.886455",
+          "design": "three studies (N = 106, 152, 150) comparing text-derived values with the Portrait Values Questionnaire",
+          "finding": "Value-relevant information could be extracted from autobiographical narratives, but the extracted values showed average correlations of only 0.07 (Study 1) and 0.12 (Study 2) with self-reported values. Narratives emphasized achievement more than self-reports did, and the value structure from narratives diverged from the theoretical structure."
+        }
+      ]
+    },
+    {
+      "a": 14,
+      "b": 38,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "One verified study found that positive past experience working in teams was associated with a higher collectivistic orientation (preference for group goals and collective work). The evidence is a single correlational student-sample study, so it is thin.",
+      "operationalizations": "Team orientation: self-reported collectivistic orientation in teams (collectivism scale). Experience: self-reported positive past experience working in teams.",
+      "basis": null,
+      "caveat": "Single study with 148 individuals in 33 student groups on a lab task. Experience is self-reported and limited to prior team experience; the study is correlational, and orientation may also shape which team experiences people seek or remember positively. The pair-relevant detail comes from the abstract and a later review citing it (Kirkman et al., 2006).",
+      "studies": [
+        {
+          "authors": "Eby, L. T., & Dobbins, G. H.",
+          "year": 1997,
+          "title": "Collectivistic orientation in teams: an individual and group-level analysis",
+          "venue": "Journal of Organizational Behavior, 18(3), 275-295",
+          "doi": "10.1002/(SICI)1099-1379(199705)18:3<275::AID-JOB796>3.0.CO;2-C",
+          "design": "cross-sectional study (148 individuals in 33 groups on a complex interdependent task)",
+          "finding": "Individual-difference variables of self-efficacy for teamwork, need for social approval and positive past experience working in teams were related to self-reported collectivism. Team-level collectivistic orientation was related to cooperative team behaviors, which mediated the link with team performance."
+        }
+      ]
+    },
+    {
+      "a": 32,
+      "b": 39,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Endorsement of the Authority/respect moral foundation is associated with socialization influences: religious upbringing (especially religious schooling) is linked to higher endorsement of authority, and world region is a significant predictor of foundation scores. The cultural pattern for authority is smaller and less clear than for other foundations, and direct evidence on professional socialization is lacking.",
+      "operationalizations": "Authority orientation: the Authority/respect subscale of the Moral Foundations Questionnaire (MFQ and MFQ-2). Socialization: religious upbringing (worship attendance, family religious discussion, religious schooling) and cultural region/cultural distance from the US.",
+      "basis": null,
+      "caveat": "Socialization is operationalized as religious upbringing or regional culture, not as workplace/professional assumptions absorbed. The cultural studies are cross-sectional and the samples are mostly online and not representative. Qualitative studies describe hierarchical professional training cultures encouraging deference, but no study measuring Authority and professional socialization together was found. A simulation study of health-profession students found respect for authority did not predict failure to challenge a senior, so authority orientation and obedience in practice are not the same thing.",
+      "studies": [
+        {
+          "authors": "Smith",
+          "year": 2023,
+          "title": "Linking Religious Upbringing to Young Adult Moral Formation",
+          "venue": "Journal for the Scientific Study of Religion",
+          "doi": "10.1111/jssr.12835",
+          "design": "longitudinal survey (National Study of Youth and Religion)",
+          "finding": "Different aspects of religious upbringing in adolescence were linked to young-adult moral foundations (MFQ) and values. Religious exposure was associated with the binding foundations: worship attendance and family religious discussion predicted loyalty and purity, and religious schooling was associated with fairness and authority. Religious factors outweighed sociodemographics and parent political ideology."
+        },
+        {
+          "authors": "Graham, Nosek, Haidt, Iyer, et al.",
+          "year": 2011,
+          "title": "Mapping the moral domain",
+          "venue": "Journal of Personality and Social Psychology",
+          "doi": "10.1037/a0021847",
+          "design": "scale development and cross-cultural validation (large online samples)",
+          "finding": "The five-factor MFQ structure fit in all 11 world regions tested, and world region was a significant predictor of all five foundation scores even controlling for politics, age, gender, religious attendance and education, indicating cultural variation in moral concerns."
+        },
+        {
+          "authors": "Atari, Haidt, Graham, Koleva, et al.",
+          "year": 2023,
+          "title": "Morality beyond the WEIRD: How the nomological network of morality varies across cultures",
+          "venue": "Journal of Personality and Social Psychology",
+          "doi": "10.1037/pspp0000470",
+          "design": "cross-cultural scale validation (MFQ-2; studies across up to 25 populations)",
+          "finding": "Cultural distance from the US (higher WEIRDness distance) was associated with higher Authority scores (r = .15), alongside larger associations for Purity (r = .43) and Loyalty (r = .25)."
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Big Five traits and cognitive characteristics are modestly related. Openness is the strongest Big Five correlate of intelligence, neuroticism is slightly negative, and the other traits are near zero. Openness and conscientiousness are also associated with a rational/analytic thinking style and need for cognition, whereas analytic and intuitive styles are essentially uncorrelated with each other.",
+      "operationalizations": "Dispositional traits: Big Five/HEXACO domains and facets. Cognitive characteristics: intelligence (general, fluid, crystallized), cognitive abilities, and cognitive styles (rational/analytic vs experiential/intuitive; need for cognition).",
+      "basis": null,
+      "caveat": "'Cognitive characteristics' in the map includes pattern recognition and sense-making styles, which are only partly covered by ability and style measures. Effects are small to moderate, and the two large meta-analyses differ in their estimates (e.g., about .20 vs .26 for openness depending on method and ability definition).",
+      "studies": [
+        {
+          "authors": "Anglim, Dunlop, Wee, Horwood, et al.",
+          "year": 2022,
+          "title": "Personality and intelligence: A meta-analysis",
+          "venue": "Psychological Bulletin",
+          "doi": "10.1037/bul0000373",
+          "design": "meta-analysis (N = 162,636, k = 272)",
+          "finding": "Openness (rho = .20) and neuroticism (rho = -.09) were the strongest Big Five correlates of intelligence, and openness correlated more with crystallized than fluid intelligence. Facets related to intellectual engagement and unconventionality were more strongly related to intelligence than other openness facets."
+        },
+        {
+          "authors": "Stanek & Ones",
+          "year": 2023,
+          "title": "Meta-analytic relations between personality and cognitive ability",
+          "venue": "Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.2212794120",
+          "design": "meta-analysis",
+          "finding": "Global openness and general mental ability correlated .26 (95% CI [.25, .27]). Intellect-related traits (intellect, need for cognition, curiosity, ideas) were positive correlates of cognitive abilities, while the experiencing aspect of openness was negligibly related to most non-invested abilities."
+        },
+        {
+          "authors": "Wang, Highhouse, Lake, Petersen, et al.",
+          "year": 2015,
+          "title": "Meta-analytic Investigations of the Relation Between Intuition and Analysis",
+          "venue": "Journal of Behavioral Decision Making",
+          "doi": "10.1002/bdm.1903",
+          "design": "meta-analysis (k = 80, n = 27,501) plus a second meta-analysis of subscale combinations",
+          "finding": "Intuition and analysis were essentially uncorrelated (corrected r = .04). In the trait table, rationality correlated with openness (corrected r = .35) and conscientiousness (.28), while intuition correlated with extraversion (.21)."
+        },
+        {
+          "authors": "Pacini & Epstein",
+          "year": 1999,
+          "title": "The relation of rational and experiential information processing styles to personality, basic beliefs, and the ratio-bias phenomenon",
+          "venue": "Journal of Personality and Social Psychology",
+          "doi": "10.1037//0022-3514.76.6.972",
+          "design": "two cross-sectional studies (scale validation)",
+          "finding": "A rational thinking style was most strongly related to ego strength, openness and conscientiousness and inversely to neuroticism and conservatism. An experiential style was most strongly related to extraversion and agreeableness. The two styles were independent of each other."
+        }
+      ]
+    }
+  ]
+}

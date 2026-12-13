@@ -1,0 +1,383 @@
+{
+  "batch": "B",
+  "pairs": [
+    {
+      "a": 7,
+      "b": 8,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Work values are theorised and found to be specific expressions of general personal values: in a representative Israeli sample the four work-value types (intrinsic, extrinsic, social, prestige) line up with the four higher-order Schwartz value types in the predicted pattern, and a facet-theory study found life values and work values occupy related but distinct regions of one value space.",
+      "operationalizations": "Personal values: Schwartz Value Survey, higher-order types (openness to change, conservation, self-enhancement, self-transcendence) in Ros et al.; Elizur & Sagie used a list of life values and work values rated for importance. Work values: Israeli national-sample work-goal items grouped into intrinsic, extrinsic, social and prestige indices (Ros et al.); work-value items rated for importance (Elizur & Sagie).",
+      "basis": null,
+      "caveat": "Overlap is partly definitional: Ros et al. treat work values as the application of basic values to the work setting, so the pattern tests a theoretical derivation rather than two independent constructs. Correlations are modest (about .2-.3), and the Elizur & Sagie sample is small (N = 165) with a structural (not correlational-coefficient) analysis. Cross-sectional, self-report.",
+      "studies": [
+        {
+          "authors": "Ros, M., Schwartz, S. H., & Surkiss, S.",
+          "year": 1999,
+          "title": "Basic Individual Values, Work Values, and the Meaning of Work",
+          "venue": "Applied Psychology, 48(1), 49-71",
+          "doi": "10.1111/j.1464-0597.1999.tb00048.x",
+          "design": "cross-sectional survey (representative national sample, N = 999, Israel) plus two Spanish samples",
+          "finding": "Four types of work values emerged and their intercorrelations matched the predicted circular structure. Indexes correlated with basic-value types as hypothesised: extrinsic work values with conservation (r = .24) and openness to change (r = -.28); intrinsic work values with conservation (r = -.23) and openness to change (r = .23); social work values with self-transcendence (r = .25) and self-enhancement (r = -.32); prestige work values with self-transcendence (r = -.23) and self-enhancement (r = .29); all p < .001. Social and prestige work values also related more weakly (|r| about .16-.22) to the other value dimension."
+        },
+        {
+          "authors": "Elizur, D., & Sagie, A.",
+          "year": 1999,
+          "title": "Facets of Personal Values: A Structural Analysis of Life and Work Values",
+          "venue": "Applied Psychology, 48(1), 73-87",
+          "doi": "10.1111/j.1464-0597.1999.tb00049.x",
+          "design": "cross-sectional survey, smallest space analysis (N = 165 Israeli managers and workers)",
+          "finding": "Life values and work values formed a three-dimensional conical structure in which they occupied two distinct regions, each further partitioned by modality (material, affective, cognitive) and focus. The authors discuss the result in terms of spillover versus compensation between life and work. This supports a shared structure but also shows the two sets of values are empirically separable."
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "b": 31,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Across five large cross-cultural samples (N = 32,492), Schwartz conservation values (tradition, conformity, security) were positively associated with the in-group/loyalty moral foundation (r about .19-.23), while openness-to-change values (self-direction, stimulation, hedonism) were negatively associated with it. A multi-rater twin study found the conservation values dimension and the binding foundations are related but distinct.",
+      "operationalizations": "Personal values: Schwartz Value Survey (SVS-57), Portrait Values Questionnaire (PVQ-40 / PVQ-21 / PVQ-57), scored as 10 value categories and higher-order dimensions. Loyalty: in-group/loyalty subscale of the Moral Foundations Questionnaire (MFQ-32 or 22-item short form); in Zapko-Willmes et al. loyalty is only available as part of an aggregate 'binding foundations' score (loyalty + authority + sanctity).",
+      "basis": null,
+      "caveat": "The direction depends on which value type is considered (positive for conservation, negative for openness to change, near zero for several others). Loyalty is measured with the MFQ, whose loyalty subscale is a broad group-allegiance measure. Zapko-Willmes et al. do not isolate loyalty from the other binding foundations. All evidence is self-report, mostly online convenience samples.",
+      "studies": [
+        {
+          "authors": "Feldman, G.",
+          "year": 2020,
+          "title": "Personal Values and Moral Foundations: Examining Relations and Joint Prediction of Moral Variables",
+          "venue": "Social Psychological and Personality Science, 12(5), 676-686",
+          "doi": "10.1177/1948550620933434",
+          "design": "mini meta-analysis of five large cross-cultural samples (overall N = 32,492), CFA and MDS",
+          "finding": "All three conservation values correlated positively with in-group/loyalty (r = .19-.23 for tradition, conformity, security); self-direction (r about -.21), stimulation (about -.12) and hedonism (about -.16) correlated negatively. Values and foundations were supported as unique constructs with theoretically patterned links (binding foundations near conservation values in MDS space)."
+        },
+        {
+          "authors": "Zapko-Willmes, A., Schwartz, S. H., Richter, J., & Kandler, C.",
+          "year": 2021,
+          "title": "Basic value orientations and moral foundations: Convergent or discriminant constructs?",
+          "venue": "Journal of Research in Personality, 92, 104099",
+          "doi": "10.1016/j.jrp.2021.104099",
+          "design": "multi-rater (self and informant) and twin-family study with latent variable and twin models",
+          "finding": "The Conservation value dimension and the aggregate Binding foundations factor correlated about .51-.56 within rater in the largest dyad sample (n = 924). The authors conclude the constructs are empirically related but distinct, with partial structural convergence and a shared genetic basis plus unique genetic variance in each."
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "b": 32,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Conservation values (tradition, conformity, security) are positively associated with the authority/respect moral foundation (r about .19-.30 across five large samples), and openness-to-change values are negatively associated with it; the strongest single links are conformity and tradition. A multi-rater twin study indicates the two value/foundation sets are related but not identical.",
+      "operationalizations": "Personal values: SVS-57 / PVQ versions with 10 Schwartz value categories and higher-order dimensions. Authority: authority/respect subscale of the Moral Foundations Questionnaire (MFQ-32 or short form); in Zapko-Willmes et al. only an aggregate 'binding foundations' factor (loyalty + authority + sanctity) is analysed.",
+      "basis": null,
+      "caveat": "As for loyalty: effect sizes are small to moderate, sign depends on value type, and the MFQ authority subscale mixes respect for authority and tradition/obedience content, which overlaps in content with the Schwartz tradition and conformity values. Self-report; mostly online samples.",
+      "studies": [
+        {
+          "authors": "Feldman, G.",
+          "year": 2020,
+          "title": "Personal Values and Moral Foundations: Examining Relations and Joint Prediction of Moral Variables",
+          "venue": "Social Psychological and Personality Science, 12(5), 676-686",
+          "doi": "10.1177/1948550620933434",
+          "design": "mini meta-analysis of five large cross-cultural samples (overall N = 32,492)",
+          "finding": "Authority/respect correlated positively with conservation values (tradition r = .27, conformity r = .30, security r = .19) and negatively with self-direction (r about -.25), stimulation (about -.17) and hedonism (about -.19). The conservation versus openness-to-change contrast showed very strong shape consistency with the binding foundations."
+        },
+        {
+          "authors": "Zapko-Willmes, A., Schwartz, S. H., Richter, J., & Kandler, C.",
+          "year": 2021,
+          "title": "Basic value orientations and moral foundations: Convergent or discriminant constructs?",
+          "venue": "Journal of Research in Personality, 92, 104099",
+          "doi": "10.1016/j.jrp.2021.104099",
+          "design": "multi-rater (self and informant) and twin-family study",
+          "finding": "Conservation values and Binding foundations (which include authority) were strongly but not fully overlapping (within-rater r about .51-.56, n = 924); full convergence was not supported."
+        }
+      ]
+    },
+    {
+      "a": 8,
+      "b": 22,
+      "status": "hypothesized",
+      "direction": "unclear",
+      "summary": "No study was found that measures a person's work values and their beliefs about how work should be designed for others. The closest evidence is indirect: people's own values and their valuation of intrinsic job characteristics predict how they actually design work for others, and the work-design literature argues that designers' assumptions about what workers want shape the design.",
+      "operationalizations": "Closest proxy (Parker et al. 2019): work design behaviour (enriching task allocation, enriching work strategy selection in simulated tasks) predicted by Schwartz life values and by 'valence', i.e. valuing intrinsic work characteristics (a work-value-like measure) as a mediator. No measure of an explicit design philosophy or belief.",
+      "basis": "Conceptual: a philosophy of work design (what conditions we should create for others) plausibly draws on the designer's own work values (e.g. autonomy, security, status) and on beliefs about what others value. Parker et al. 2019 provide a behavioural test; Grant & Parker 2009 discuss designers' and employees' values in work design.",
+      "caveat": "Parker et al. measure design behaviour in simulations rather than beliefs or philosophy, and the work-value-like variable (valence of intrinsic work characteristics) is task-specific and a mediator, not a measured trait work-values scale. The conclusion that the link is plausible rests on proxy evidence only; no direct test of the pair was found in four targeted searches.",
+      "studies": [
+        {
+          "authors": "Parker, S. K., Andrei, D. M., & Van den Broeck, A.",
+          "year": 2019,
+          "title": "Poor work design begets poor work design: Capacity and willingness antecedents of individual work design behavior",
+          "venue": "Journal of Applied Psychology, 104(7), 907-928",
+          "doi": "10.1037/apl0000383",
+          "design": "experimental/simulation studies and surveys (Study 2 N = 218; Study 3 N = 602)",
+          "finding": "People higher in openness-to-change values were more likely to choose enriching work strategies for others (Study 3 beta = .37), and those higher in conservation values scored lower on enriching task allocation. Valuing intrinsic work characteristics (valence) was positively related to enriching work strategy selection (B = .20) and mediated the openness-to-change effect. This shows that designers' own value-related orientations are associated with how they design work for others, but it is behaviour, not design philosophy."
+        },
+        {
+          "authors": "Grant, A. M., & Parker, S. K.",
+          "year": 2009,
+          "title": "Redesigning Work Design Theories: The Rise of Relational and Proactive Perspectives",
+          "venue": "Academy of Management Annals, 3(1), 317-375",
+          "doi": "10.5465/19416520903047327",
+          "design": "theoretical review",
+          "finding": "Argues that as employees increasingly expect work that fits their preferences, values and motives, managers must design more flexible jobs, and that work design is shaped by the proactive and relational perspectives of both designers and incumbents. Conceptual support for a values-to-design link, with no direct test."
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "b": 14,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "In a field sample of members of self-managing teams, propensity to trust strangers was associated with preference for working in a team, but the association was weaker than that of situational trust (in co-workers and in management), and trust in co-workers partially mediated it.",
+      "operationalizations": "Social trust: propensity to trust strangers (dispositional trust, Mayer et al. relational trust model), not social cynicism. Team orientation: employees' preference for teamwork / attitude towards working in teams.",
+      "basis": null,
+      "caveat": "Only one directly relevant study was found. Effect sizes were not available from the abstract I read. Propensity to trust is a narrower construct than the broader social trust / cynicism belief (cynicism is about others' intentions and institutions in general). Cross-sectional field survey; 218 employees in 40 self-managing teams. Studies of collectivism and trust propensity (e.g. Trust Propensity Across Cultures) concern a different construct from team orientation and were not counted.",
+      "studies": [
+        {
+          "authors": "Kiffin-Petersen, S., & Cordery, J.",
+          "year": 2003,
+          "title": "Trust, individualism and job characteristics as predictors of employee preference for teamwork",
+          "venue": "The International Journal of Human Resource Management, 14(1), 93-116",
+          "doi": "10.1080/09585190210158538",
+          "design": "cross-sectional survey (218 employees, 40 self-managing work teams)",
+          "finding": "Trust in co-workers and trust in management were stronger predictors of preference for teamwork than propensity to trust. Trust in co-workers partially mediated the relationship between propensity to trust strangers and preference for working in a team, implying an association between dispositional trust and team preference that works largely through situational trust."
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "b": 20,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study was found that links generalized social trust or cynicism (beliefs about others' intentions in general) to collective efficacy. Only proxy evidence exists: trust among team members is positively associated with collective efficacy, and social cynicism is weakly negatively associated with a related efficacy belief.",
+      "operationalizations": "Closest proxies: cognitive trust among team members (4-item scale adapted from Kanawattanachai & Yoo) and collective efficacy in 39 teams (Chou et al.); group trust as a moderator of group efficacy formation in 100 work groups (Lee et al.); social cynicism (Social Axioms Survey) and perceived protection efficacy against COVID-19 across 35 cultures (Ye et al.). None measure generalized trust propensity or cynicism alongside collective efficacy.",
+      "basis": "Conceptual: collective efficacy depends on believing that teammates will contribute and act in good faith, so people who hold cynical beliefs about others' motives should hold lower collective efficacy; Ye et al. state this argument for social cynicism but test it only with a related efficacy outcome.",
+      "caveat": "All evidence is proxy. Team-specific cognitive trust is situational and referent-specific, unlike generalized social trust / cynicism. The Ye et al. outcome is perceived efficacy of protective measures, not collective efficacy of a work group. Dispositional trust effects on collective efficacy were searched for and not found.",
+      "studies": [
+        {
+          "authors": "Chou, H.-W., Lin, Y.-H., Chang, H.-H., & Chuang, W.-W.",
+          "year": 2013,
+          "title": "Transformational Leadership and Team Performance",
+          "venue": "SAGE Open, 3(3)",
+          "doi": "10.1177/2158244013497027",
+          "design": "cross-sectional survey, PLS path model (39 teams per abstract)",
+          "finding": "Cognitive trust among team members had a significant positive path to collective efficacy (beta = .50), larger than cognitive trust in the team leader (beta = .34). This is situational team trust, not generalized social trust."
+        },
+        {
+          "authors": "Lee, D., Stajkovic, A. D., & Sergent, K.",
+          "year": 2016,
+          "title": "A field examination of the moderating role of group trust in group efficacy formation",
+          "venue": "Journal of Occupational and Organizational Psychology, 89(4), 856-876",
+          "doi": "10.1111/joop.12161",
+          "design": "field study of 100 work groups (China), moderation analysis",
+          "finding": "Group trust interacted with some antecedents of group efficacy (group vicarious learning and group positive affect), so trust conditions how group efficacy forms. The abstract does not report a simple trust-efficacy correlation."
+        },
+        {
+          "authors": "Ye, F. T., Hui, B. P. H., Ng, J. C. K., Lam, B. C. P., Au, A. K. Y., Wu, W. C. H., Ng, H. K. Y., & Chen, S. X.",
+          "year": 2024,
+          "title": "Social axioms and psychological toll: A study of emotional, behavioral, and cognitive responses across 35 cultures during the COVID-19 pandemic",
+          "venue": "Applied Psychology: Health and Well-Being, 16(4), 1679-1698",
+          "doi": "10.1111/aphw.12545",
+          "design": "cross-sectional survey, multilevel modelling (N = 18,171, 35 cultures)",
+          "finding": "Social cynicism was negatively correlated with perceived protection efficacy (r = -.13, N = 18,171) and positively with negative emotional responses. The authors reason that a cynical worldview undermines the belief that collective cooperation can overcome challenges, but they measure a personal-protection efficacy outcome, not collective efficacy."
+        }
+      ]
+    },
+    {
+      "a": 10,
+      "b": 23,
+      "status": "hypothesized",
+      "direction": "negative",
+      "summary": "No study was found that measures belief in social complexity (the Social Axioms Survey factor) alongside a preference for more or less explicit, prescriptive structure. The expected link is inverse (people who believe there are multiple ways and that behavior varies by situation should prefer less rigid, less prescriptive structure) but this is inferred from how social complexity is defined.",
+      "operationalizations": "Social complexity: Social Axioms Survey 'social complexity' (social flexibility) factor. The nearest tested correlate is cognitive flexibility (Cognitive Flexibility Scale), not preference for structure. 'Degree' (preference for how explicit and prescriptive structure should be) was not measured in any social-axioms study found; Personal Need for Structure and Need for Closure are related constructs but were not linked to social complexity in the studies found.",
+      "basis": "Implied by the definition: social complexity items assert 'no rigid rules, multiple ways of achieving a given outcome, behavior varies across situations' (Leung et al. 2002), which is close to a preference against rigid, prescriptive structure. No source states or tests this link explicitly.",
+      "caveat": "Link is implied by definitions, not by any empirical source or explicit theory. Singelis et al. is a proxy at best (a correlate of social complexity, not a measure of structure preference). At least five searches (social axioms with need for structure, need for closure, tolerance of ambiguity, rule following, organisational behavior, personality) found no direct test.",
+      "studies": [
+        {
+          "authors": "Leung, K., Bond, M. H., de Carrasquel, S. R., Muñoz, C., Hernández, M., Murakami, F., Yamaguchi, S., Bierbrauer, G., & Singelis, T. M.",
+          "year": 2002,
+          "title": "Social Axioms: The Search for Universal Dimensions of General Beliefs About How the World Functions",
+          "venue": "Journal of Cross-Cultural Psychology, 33(3), 286-302",
+          "doi": "10.1177/0022022102033003005",
+          "design": "scale development, factor analysis across five cultures",
+          "finding": "Defines social complexity as the belief that there are no rigid rules but multiple ways of achieving a given outcome and that behavior is inconsistent across situations. Nothing is reported on structure preferences."
+        },
+        {
+          "authors": "Singelis, T. M., Hubbard, C., Her, P., & An, S.",
+          "year": 2003,
+          "title": "Convergent validation of the Social Axioms Survey",
+          "venue": "Personality and Individual Differences, 34(2), 269-282",
+          "doi": "10.1016/s0191-8869(02)00043-0",
+          "design": "cross-sectional validation study (N = 182 US female students)",
+          "finding": "Social flexibility (later 'social complexity') correlated positively with cognitive flexibility (r = .29, p < .001). This shows social complexity goes with flexible thinking, which is only a loose proxy for a lower preference for prescriptive structure."
+        }
+      ]
+    },
+    {
+      "a": 10,
+      "b": 28,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study was found that tests social complexity beliefs against preferences for how readily structure should change or how much discretion people should have to depart from it. The proposed link is that believing in situational variation and multiple legitimate routes should go with preferring flexible, discretionary structure; the nearest evidence concerns a separate 'rule relativity' belief.",
+      "operationalizations": "Social complexity: Social Axioms Survey factor. Malleability: not measured. Closest proxy: 'rule relativity beliefs' (belief that rules should guide rather than dictate behavior) and hypothetical rule-breaking in workers (Zhang et al.), which was not measured alongside social complexity.",
+      "basis": "Implied by the definition of social complexity (no rigid rules, multiple ways to reach an outcome, behavior varies by situation; Leung et al. 2002). No empirical source or explicit theory proposing the link was found.",
+      "caveat": "The only empirical study listed does not measure social complexity; it is a separate, related belief about rules. The link is inferred from definitions. At least four searches (social axioms with rule following, rule violation, openness to change / innovation, organisational flexibility, need for structure) found no direct test.",
+      "studies": [
+        {
+          "authors": "Leung, K., Bond, M. H., de Carrasquel, S. R., Muñoz, C., Hernández, M., Murakami, F., Yamaguchi, S., Bierbrauer, G., & Singelis, T. M.",
+          "year": 2002,
+          "title": "Social Axioms: The Search for Universal Dimensions of General Beliefs About How the World Functions",
+          "venue": "Journal of Cross-Cultural Psychology, 33(3), 286-302",
+          "doi": "10.1177/0022022102033003005",
+          "design": "scale development, factor analysis across five cultures",
+          "finding": "Defines social complexity as the belief that there are no rigid rules, that multiple ways exist to reach an outcome, and that behavior varies by situation; it does not examine attitudes to changing or departing from structure."
+        },
+        {
+          "authors": "Zhang, S., O'Connor, P., & Gardiner, E.",
+          "year": 2023,
+          "title": "Some rules should be broken: Developing a measure of constructive rule beliefs",
+          "venue": "Personality and Individual Differences, 207, 112145",
+          "doi": "10.1016/j.paid.2023.112145",
+          "design": "scale development and validation survey (N = 291 workers)",
+          "finding": "A two-factor measure of constructive rule beliefs was developed; only the rule relativity dimension (the belief that rules should guide rather than dictate behavior) was strongly associated with hypothetical rule-breaking. This is a proxy for beliefs about departing from structure; social complexity was not measured."
+        }
+      ]
+    },
+    {
+      "a": 11,
+      "b": 12,
+      "status": "mixed",
+      "direction": "positive",
+      "summary": "Reward for application (a Social Axioms Survey factor) and internal locus of control are conceptually close, and the Social Axioms literature expects them to go together, but the direct evidence is small and inconsistent: one US validation found no significant link, while a larger later sample found a moderate negative correlation with external locus of control.",
+      "operationalizations": "Reward for application: Social Axioms Survey / SAS II (belief that effort, knowledge and planning lead to positive outcomes). Beliefs about control: Rotter's Internal-External Locus of Control Scale (Singelis et al., 29 forced-choice items) and a 23-item Locus of Control scale (Tong et al., higher score = external).",
+      "basis": null,
+      "caveat": "Only two verified studies; the measures differ (Rotter I-E in one, a 23-item forced-choice scale in the other) and the first has low reliability for the axioms scale (alpha about .53). Both are student samples. A third report (a Portuguese student sample) found a positive correlation with mastery, but I could not verify its DOI and it is not counted. Direction of coding (higher LOC score = external) should be kept in mind when reading the correlations.",
+      "studies": [
+        {
+          "authors": "Singelis, T. M., Hubbard, C., Her, P., & An, S.",
+          "year": 2003,
+          "title": "Convergent validation of the Social Axioms Survey",
+          "venue": "Personality and Individual Differences, 34(2), 269-282",
+          "doi": "10.1016/s0191-8869(02)00043-0",
+          "design": "cross-sectional validation study (N = 182 US female students)",
+          "finding": "Reward for application correlated r = .14 with Rotter's Internal-External Locus of Control scale (not significant); the authors report that their prediction of a link with internal locus of control was not supported. Fate control correlated .18 (p < .05) with external locus of control."
+        },
+        {
+          "authors": "Tong, K. K., Chen, J. H., & He, M.",
+          "year": 2023,
+          "title": "The psychometric property of a short-form of the Social Axioms Survey (SAS II)",
+          "venue": "BMC Psychology, 11(1)",
+          "doi": "10.1186/s40359-023-01401-1",
+          "design": "cross-sectional validation study (N = 435 college students)",
+          "finding": "Reward for application correlated r = -.28 (p < .001) with locus of control scored so that higher = external, i.e. stronger reward-for-application beliefs went with a more internal locus of control; fate control correlated r = .21 with external locus of control."
+        }
+      ]
+    },
+    {
+      "a": 6,
+      "b": 11,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Higher reward-for-application beliefs (belief that effort and knowledge pay off) are associated with higher self-efficacy in the small number of studies that measure both; the evidence base is thin, and a closely related construct (personal belief in a just world) points the same way.",
+      "operationalizations": "Self-efficacy: General Self-Efficacy Scale (Schwarzer & Jerusalem) in Chen et al.; self-efficacy facet of conscientiousness in Nudelman & Otto. Reward for application: Social Axioms Survey subscale (Chen et al.); personal belief in a just world, i.e. belief that one's efforts will be rewarded (Nudelman & Otto), a related but different construct.",
+      "basis": null,
+      "caveat": "The direct study (Chen et al.) reports the association only in a footnote and I did not read the coefficient. The second study uses a related but not identical belief measure and a facet-level self-efficacy score. Cross-sectional, self-report, culturally varied samples. Cross-cultural differences complicate the pattern (Hong Kong respondents reported the highest reward-for-application and lowest self-efficacy), so the relation holds within samples but not necessarily across cultures.",
+      "studies": [
+        {
+          "authors": "Chen, S. X., Lam, B. C. P., Wu, W. C. H., Ng, J. C. K., Buchtel, E. E., Guan, Y., & Deng, H.",
+          "year": 2016,
+          "title": "Do people's world views matter? The why and how",
+          "venue": "Journal of Personality and Social Psychology, 110(5), 743-765",
+          "doi": "10.1037/pspp0000061",
+          "design": "cross-sectional surveys across four cultural groups (Study 2 N = 566)",
+          "finding": "In Study 2 (Generalized Self-Efficacy Scale and the reward-for-application subscale of the SAS), the authors state that reward for application was positively correlated with self-efficacy (coefficient not read). They also note that Hong Kong Chinese reported the highest reward for application and the lowest self-efficacy among the four groups, so the relation does not hold across groups. In Study 1, reward for application predicted self-esteem positively (HK beta = .16; US beta = .14)."
+        },
+        {
+          "authors": "Nudelman, G., & Otto, K.",
+          "year": 2019,
+          "title": "Personal Belief in a Just World and Conscientiousness: A meta-analysis, facet-level examination, and mediation model",
+          "venue": "British Journal of Psychology, 112(1), 92-119",
+          "doi": "10.1111/bjop.12438",
+          "design": "meta-analysis (17 samples, N = 5,810) plus survey of a US representative sample (n = 311)",
+          "finding": "Personal belief in a just world (belief that one's efforts will be rewarded) was positively correlated with conscientiousness (r = .16 in the meta-analysis) and, in the survey, with the self-efficacy facet; internal locus of control mediated these associations. A proxy for reward-for-application beliefs, not the Social Axioms construct."
+        }
+      ]
+    },
+    {
+      "a": 12,
+      "b": 21,
+      "status": "hypothesized",
+      "direction": "positive",
+      "summary": "No study was found that measures beliefs about control (e.g. locus of control) together with beliefs about where agency comes from and what enables it. The link is proposed in theory (control and efficacy beliefs are core ingredients of personal, proxy and collective agency), and the closest empirical evidence is on locus of control and psychological empowerment, which is mixed.",
+      "operationalizations": "Beliefs about control: locus of control (Rotter-type scales) in Spreitzer; locus of control as part of core self-evaluations in Seibert et al. Philosophy of agency: not measured as a belief; the proxy outcome is psychological empowerment (meaning, competence, self-determination, impact), a state rather than a philosophy of where agency originates.",
+      "basis": "Bandura's agentic perspective distinguishes personal, proxy and collective agency, all resting on the core belief that one can produce effects through action; Spreitzer and Seibert et al. treat locus of control / positive self-evaluations as dispositional antecedents of feeling empowered.",
+      "caveat": "No source measures a philosophy of agency (beliefs about where agency comes from and what enables it, individual versus structural or collective). Empowerment is a related experienced state. Findings are mixed even at the proxy level: Spreitzer's industrial sample showed no relation of locus of control to empowerment, whereas the meta-analysis shows a strong link for a composite that includes locus of control but is not separable from it.",
+      "studies": [
+        {
+          "authors": "Bandura, A.",
+          "year": 2001,
+          "title": "Social Cognitive Theory: An Agentic Perspective",
+          "venue": "Annual Review of Psychology, 52(1), 1-26",
+          "doi": "10.1146/annurev.psych.52.1.1",
+          "design": "theoretical review",
+          "finding": "Describes personal, proxy and collective modes of agency and argues that the belief that one can produce effects by one's actions is the foundation of agency. Gives the theoretical frame in which beliefs about control and views of what enables agency sit together; no direct test."
+        },
+        {
+          "authors": "Spreitzer, G. M.",
+          "year": 1995,
+          "title": "Psychological Empowerment in the Workplace: Dimensions, Measurement, and Validation",
+          "venue": "Academy of Management Journal, 38(5), 1442-1465",
+          "doi": "10.5465/256865",
+          "design": "cross-sectional survey (industrial and insurance samples)",
+          "finding": "Hypothesised that internal locus of control is positively related to psychological empowerment; a later summary by the author states that self-esteem was related to empowerment whereas locus of control appeared to have no relationship."
+        },
+        {
+          "authors": "Seibert, S. E., Wang, G., & Courtright, S. H.",
+          "year": 2011,
+          "title": "Antecedents and consequences of psychological and team empowerment in organizations: A meta-analytic review",
+          "venue": "Journal of Applied Psychology, 96(5), 981-1003",
+          "doi": "10.1037/a0022676",
+          "design": "meta-analysis",
+          "finding": "A category of positive self-evaluation traits (locus of control, self-esteem, generalized self-efficacy, emotional stability combined) was strongly related to psychological empowerment (corrected r = .48, N = 5,273, k = 9); locus of control was not analysed separately."
+        }
+      ]
+    },
+    {
+      "a": 13,
+      "b": 14,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Individual-level collectivism is positively associated with team orientation in the small number of direct tests, and team-level collectivism goes with lower resistance to team-based work. The association is modest and partly depends on how collectivism is measured, since several scales include a preference-for-group-work item.",
+      "operationalizations": "Individualism/collectivism: four-item individual-level collectivism-individualism cultural value scale (Yoo et al.) in Mustafa et al.; team-level collectivism values in Kirkman & Shapiro; in the Oyserman meta-analysis, collectivism scales that do and do not include preference for group work. Team orientation: five-item teamwork orientation scale ('I feel positive about working in teams') in Mustafa et al.; resistance to team-related aspects of self-managing teams in Kirkman & Shapiro (reverse of team orientation).",
+      "basis": null,
+      "caveat": "Direct evidence is limited to one small student study (beta = .21, N = 120) and one team-level field study. Measurement overlap is a concern: collectivism scales often contain preference-for-group-work items, so part of the association may be definitional (Oyserman et al. found including or excluding such items did not change effect sizes, and that preference for group work does not consistently track collectivism within the US). Cross-sectional, self-report.",
+      "studies": [
+        {
+          "authors": "Mustafa, G., Glavee-Geo, R., & Rice, P. M.",
+          "year": 2017,
+          "title": "Teamwork orientation and personal learning: The role of individual cultural values and value congruence",
+          "venue": "SA Journal of Industrial Psychology, 43(1)",
+          "doi": "10.4102/sajip.v43i0.1446",
+          "design": "cross-sectional survey, PLS-SEM (N = 120 business students in project teams, Norway)",
+          "finding": "Collectivism (as opposed to individualism) was positively associated with teamwork orientation (standardized beta = .21, p < .05); the link was stronger for students high on uncertainty avoidance and weaker for those endorsing high power distance."
+        },
+        {
+          "authors": "Kirkman, B. L., & Shapiro, D. L.",
+          "year": 2001,
+          "title": "The Impact of Team Members' Cultural Values on Productivity, Cooperation, and Empowerment in Self-Managing Work Teams",
+          "venue": "Journal of Cross-Cultural Psychology, 32(5), 597-617",
+          "doi": "10.1177/0022022101032005005",
+          "design": "field survey of 81 self-managing work teams in four countries",
+          "finding": "Teams higher in collectivism were more productive, cooperative and empowered, and these relations were fully mediated by team members' resistance to the team-related aspect of self-managing work teams. This links collectivism to a team-orientation-like attitude (low resistance to teamwork) at the team level."
+        },
+        {
+          "authors": "Oyserman, D., Coon, H. M., & Kemmelmeier, M.",
+          "year": 2002,
+          "title": "Rethinking individualism and collectivism: Evaluation of theoretical assumptions and meta-analyses",
+          "venue": "Psychological Bulletin, 128(1), 3-72",
+          "doi": "10.1037/0033-2909.128.1.3",
+          "design": "meta-analysis and review",
+          "finding": "Meta-analytic effect sizes for collectivism did not change when items about preference for group work were included or excluded, and the authors conclude that preferring to work in groups is multiply determined and not consistently associated with collectivism in within-US comparisons; duty to in-group is the core of collectivism. Qualifies how tightly collectivism and team preference are linked."
+        }
+      ]
+    }
+  ]
+}

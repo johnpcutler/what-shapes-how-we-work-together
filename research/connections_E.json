@@ -1,0 +1,482 @@
+{
+  "batch": "E",
+  "pairs": [
+    {
+      "a": 29,
+      "b": 30,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Harm/care and fairness/reciprocity endorsement are positively associated (moderate-to-strong) in large MFQ datasets, which is why Moral Foundations Theory groups them as 'individualizing' foundations; yet confirmatory work keeps them as two distinct factors rather than one.",
+      "operationalizations": "Both sides: Moral Foundations Questionnaire (MFQ; Graham et al., 2011) Harm/Care and Fairness/Reciprocity subscales (relevance + judgment items). Wormley et al. used latent factors from a bifactor model; Catena-Fernandez & Magallares used a Spanish 30-item MFQ with observed subscale means.",
+      "basis": null,
+      "caveat": "All evidence is inter-subscale correlation within one questionnaire (shared method, shared response style/acquiescence), so some of the association is method variance. Reported magnitudes differ by model (r = .66 observed vs .72 latent). The MFQ Fairness subscale also mixes equality and proportionality content (see pair 30-35), so the overlap with Care is partly item content.",
+      "studies": [
+        {
+          "authors": "Graham, J., Nosek, B. A., Haidt, J., Iyer, R., Koleva, S., & Ditto, P. H.",
+          "year": 2011,
+          "title": "Mapping the moral domain",
+          "venue": "Journal of Personality and Social Psychology, 101(2), 366-385",
+          "doi": "10.1037/a0021847",
+          "design": "scale development / confirmatory factor analyses in large online samples",
+          "finding": "Five intercorrelated factors (including Harm and Fairness) fit better than models with fewer factors or hierarchical models with two superordinate (individualizing / binding) factors, i.e., Harm and Fairness are related but separable. (Specific Harm-Fairness r not read from the pages accessed.)"
+        },
+        {
+          "authors": "Wormley, A. S., Scott, M., Grimm, K. J., & Cohen, A. B.",
+          "year": 2023,
+          "title": "Measuring Morality: An Examination of the Moral Foundation Questionnaire's Factor Structure",
+          "venue": "Personality and Social Psychology Bulletin, 51(2), 314-328",
+          "doi": "10.1177/01461672231191362",
+          "design": "confirmatory factor analysis across five samples (total N = 464,229)",
+          "finding": "In the best-fitting bifactor model (with judgment and relevance method factors), the Harm and Fairness factors correlated .72."
+        },
+        {
+          "authors": "Zakharin, M., & Bates, T. C.",
+          "year": 2021,
+          "title": "Remapping the foundations of morality: Well-fitting structural model of the Moral Foundations Questionnaire",
+          "venue": "PLOS ONE, 16(10), e0258910",
+          "doi": "10.1371/journal.pone.0258910",
+          "design": "five studies, total N = 11,496 (US, Australia, China samples in replications), structural modeling",
+          "finding": "The harm/care and fairness/reciprocity foundations were preserved intact as separate factors in the well-fitting model, with a higher-level 'individualizing' factor above them (supported alongside a 'binding' factor)."
+        },
+        {
+          "authors": "Catena-Fernandez, C., & Magallares, A.",
+          "year": 2025,
+          "title": "Moral Foundations and Obesity: The Role of Binding vs. Individualizing Foundations in Shaping Weight Stigma",
+          "venue": "International Review of Social Psychology, 38(1), 11",
+          "doi": "10.5334/irsp.1068",
+          "design": "cross-sectional survey (N about 250, Spanish adults)",
+          "finding": "The Harm and Fairness subscales were averaged into an individualizing composite after being found to correlate r(249) = .66."
+        },
+        {
+          "authors": "Kohler, L. J. E., Steinberg, U., & Egorov, M.",
+          "year": 2025,
+          "title": "Combining Moral Foundations and Justice Sensitivity Perspectives to Understand Political Orientation",
+          "venue": "Social Psychology, 56(3), 122-139",
+          "doi": "10.1027/1864-9335/a000579",
+          "design": "cross-sectional survey, nationally representative German sample (N = 2,042)",
+          "finding": "In the perspective-specific moral-foundations instrument, the Care and Fairness second-order factors correlated r = .85 (Table 3). Items are rewritten across four perspectives, so this is an upper-bound, method-inflated estimate."
+        }
+      ]
+    },
+    {
+      "a": 31,
+      "b": 32,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Ingroup/loyalty and authority/respect endorsement are strongly positively associated and are the two binding foundations that Graham et al. note 'tend to intercorrelate highly across analyses'; they are nonetheless modeled as separate factors.",
+      "operationalizations": "MFQ Ingroup/Loyalty and Authority/Respect subscales (relevance + judgment items); latent factors in Wormley et al. and Zakharin & Bates; second-order factors of a perspective-specific MFQ-style instrument in Kohler et al.",
+      "basis": null,
+      "caveat": "Only inter-subscale correlations within MFQ-type instruments (shared method). Zakharin & Bates show the MFQ's own loyalty and authority item sets are not clean: loyalty splits into clan vs country loyalty and authority is re-centered on hierarchy, so 'loyalty' and 'authority' orientations as measured overlap partly by item content. Wormley et al. report only a .59-.80 range across the three binding factors, not a loyalty-authority value specifically.",
+      "studies": [
+        {
+          "authors": "Graham, J., Nosek, B. A., Haidt, J., Iyer, R., Koleva, S., & Ditto, P. H.",
+          "year": 2011,
+          "title": "Mapping the moral domain",
+          "venue": "Journal of Personality and Social Psychology, 101(2), 366-385",
+          "doi": "10.1037/a0021847",
+          "design": "scale development / confirmatory factor analyses in large online samples",
+          "finding": "The authors state that Ingroup and Authority tend to intercorrelate highly across their analyses (raising the possibility they rest on a single underlying system), yet a five-correlated-factor model still fit better than hierarchical alternatives."
+        },
+        {
+          "authors": "Wormley, A. S., Scott, M., Grimm, K. J., & Cohen, A. B.",
+          "year": 2023,
+          "title": "Measuring Morality: An Examination of the Moral Foundation Questionnaire's Factor Structure",
+          "venue": "Personality and Social Psychology Bulletin, 51(2), 314-328",
+          "doi": "10.1177/01461672231191362",
+          "design": "confirmatory factor analysis across five samples (total N = 464,229)",
+          "finding": "In the bifactor model, the Authority, Loyalty, and Purity factors were all strongly associated, with estimated correlations ranging .59 to .80."
+        },
+        {
+          "authors": "Zakharin, M., & Bates, T. C.",
+          "year": 2021,
+          "title": "Remapping the foundations of morality: Well-fitting structural model of the Moral Foundations Questionnaire",
+          "venue": "PLOS ONE, 16(10), e0258910",
+          "doi": "10.1371/journal.pone.0258910",
+          "design": "five studies, total N = 11,496, structural modeling with replications",
+          "finding": "Authority/respect was re-focused on hierarchy and ingroup/loyalty divided into loyalty to clan and loyalty to country; both sit under a higher-level 'binding' factor, i.e., they covary through a shared binding dimension."
+        },
+        {
+          "authors": "Kohler, L. J. E., Steinberg, U., & Egorov, M.",
+          "year": 2025,
+          "title": "Combining Moral Foundations and Justice Sensitivity Perspectives to Understand Political Orientation",
+          "venue": "Social Psychology, 56(3), 122-139",
+          "doi": "10.1027/1864-9335/a000579",
+          "design": "cross-sectional survey, nationally representative German sample (N = 2,042)",
+          "finding": "Loyalty and Authority second-order factors correlated r = .85 (Table 3). Items are phrased across four injustice perspectives, so the value is likely inflated by shared method."
+        }
+      ]
+    },
+    {
+      "a": 31,
+      "b": 33,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Loyalty and sanctity endorsement are positively and substantially associated across MFQ datasets; both belong to the 'binding' cluster, though sanctity is the foundation that most often separates in finer-grained models.",
+      "operationalizations": "MFQ Ingroup/Loyalty and Purity/Sanctity subscales (latent factors in Wormley et al.; in De Buck & Pauwels a combined Loyalty/Authority factor with a Sanctity factor from the 20-item MFQ; second-order factors in Kohler et al.).",
+      "basis": null,
+      "caveat": "Inter-subscale correlations within the same instrument (shared method). De Buck & Pauwels could only estimate a merged Loyalty/Authority factor (the five-factor model did not converge in their short MFQ-20), so their r = .72 is not loyalty alone. Zakharin & Bates show purity/sanctity is not unitary (it splits into purity and sanctity), so which 'sanctity' is measured matters.",
+      "studies": [
+        {
+          "authors": "Wormley, A. S., Scott, M., Grimm, K. J., & Cohen, A. B.",
+          "year": 2023,
+          "title": "Measuring Morality: An Examination of the Moral Foundation Questionnaire's Factor Structure",
+          "venue": "Personality and Social Psychology Bulletin, 51(2), 314-328",
+          "doi": "10.1177/01461672231191362",
+          "design": "confirmatory factor analysis across five samples (total N = 464,229)",
+          "finding": "Authority, Loyalty, and Purity factors were strongly intercorrelated (estimated r = .59 to .80 across the three pairs)."
+        },
+        {
+          "authors": "De Buck, A., & Pauwels, L. J. R.",
+          "year": 2023,
+          "title": "Moral Foundations Questionnaire and Moral Foundations Sacredness Scale: Assessing the Factorial Structure of the Dutch Translations",
+          "venue": "Psychologica Belgica, 63(1), 92-104",
+          "doi": "10.5334/pb.1188",
+          "design": "cross-sectional survey, latent-variable CFA of Dutch MFQ-20 and MFSS",
+          "finding": "In the MFQ-20 three-factor model, the Loyalty/Authority factor correlated r = .72 with Sanctity (and Care/Fairness correlated .18 with Loyalty/Authority)."
+        },
+        {
+          "authors": "Zakharin, M., & Bates, T. C.",
+          "year": 2021,
+          "title": "Remapping the foundations of morality: Well-fitting structural model of the Moral Foundations Questionnaire",
+          "venue": "PLOS ONE, 16(10), e0258910",
+          "doi": "10.1371/journal.pone.0258910",
+          "design": "five studies, total N = 11,496, structural modeling with replications",
+          "finding": "Purity/sanctity split into independent purity and sanctity factors, and loyalty into clan and country loyalty; all remain under a supported higher-level 'binding' factor, consistent with covariation among them."
+        },
+        {
+          "authors": "Kohler, L. J. E., Steinberg, U., & Egorov, M.",
+          "year": 2025,
+          "title": "Combining Moral Foundations and Justice Sensitivity Perspectives to Understand Political Orientation",
+          "venue": "Social Psychology, 56(3), 122-139",
+          "doi": "10.1027/1864-9335/a000579",
+          "design": "cross-sectional survey, nationally representative German sample (N = 2,042)",
+          "finding": "Loyalty and Sanctity second-order factors correlated r = .67 (Table 3); likely inflated by the instrument's shared perspective framing."
+        }
+      ]
+    },
+    {
+      "a": 30,
+      "b": 34,
+      "status": "mixed",
+      "direction": "moderated",
+      "summary": "Other-oriented justice sensitivity (observer, beneficiary, perpetrator) is moderately positively associated with endorsing fairness/justice as a moral foundation, but victim-oriented justice sensitivity is reported as unrelated to it; so the link depends on which justice-sensitivity perspective is measured.",
+      "operationalizations": "Fairness orientation: MFQ Fairness/Reciprocity (Graham et al., 2011), described as the 'justice' foundation in the review. Justice sensitivity: Justice Sensitivity Inventory (Schmitt et al., 2010) with victim, observer, beneficiary, perpetrator perspectives.",
+      "basis": null,
+      "caveat": "The key correlations (r .34-.48 with justice and harm/care foundations, N = 131 students, Rothmund et al., 2012) come from an unpublished study reported secondarily in a handbook chapter, and the passage does not separate fairness from harm/care. Kohler et al.'s newer instrument crosses foundations with perspectives by design, so its fairness-perspective correlations are not independent evidence. The pair is therefore rated mixed rather than cleanly validated.",
+      "studies": [
+        {
+          "authors": "Baumert, A., & Schmitt, M.",
+          "year": 2016,
+          "title": "Justice Sensitivity",
+          "venue": "In C. Sabbagh & M. Schmitt (Eds.), Handbook of Social Justice Theory and Research (pp. 161-180). Springer",
+          "doi": "10.1007/978-1-4939-3216-0_9",
+          "design": "review chapter reporting student-sample correlational data (Rothmund, Mannel, & Altzschner, 2012, N = 131)",
+          "finding": "Observer, beneficiary, and perpetrator sensitivity were positively related to moral identity (.21 < r < .36) and to justice and harm/care as moral foundations (.34 < r < .48); victim sensitivity was uncorrelated with these moral dispositions."
+        },
+        {
+          "authors": "Kohler, L. J. E., Steinberg, U., & Egorov, M.",
+          "year": 2025,
+          "title": "Combining Moral Foundations and Justice Sensitivity Perspectives to Understand Political Orientation",
+          "venue": "Social Psychology, 56(3), 122-139",
+          "doi": "10.1027/1864-9335/a000579",
+          "design": "cross-sectional survey, nationally representative German sample (N = 2,042)",
+          "finding": "A 20-factor model crossing the five foundations with the four justice-sensitivity perspectives fit better than foundations-only or perspectives-only models, indicating the two are separable constructs; the Fairness factor correlated .64 to .74 with the four perspective factors (shared-method inflation likely)."
+        }
+      ]
+    },
+    {
+      "a": 34,
+      "b": 35,
+      "status": "mixed",
+      "direction": "moderated",
+      "summary": "Justice sensitivity is largely independent of which distributive principle (equity, equality, need) a person endorses; what small links exist differ by justice-sensitivity perspective (other-oriented perspectives modestly favor equality and need, not equity). A small qualitative study reports a stronger victim-equity link than the representative survey did.",
+      "operationalizations": "Justice sensitivity: victim/observer/beneficiary/(perpetrator) sensitivity scales. Conception of justice: attitudes toward distributive-justice principles (equity, equality, need) in Schmitt et al. (1997); preferred principle used to judge injustice in interviews (Faccenda & Pantaleon).",
+      "basis": null,
+      "caveat": "'Conception of justice' is captured only as preference among distributive rules (not procedural/retributive conceptions). The quantitative figures are from a 1997 German representative sample reported via a review chapter; the qualitative study has only 10 interviewees. The two sources disagree on victim sensitivity and equity.",
+      "studies": [
+        {
+          "authors": "Baumert, A., & Schmitt, M.",
+          "year": 2016,
+          "title": "Justice Sensitivity",
+          "venue": "In C. Sabbagh & M. Schmitt (Eds.), Handbook of Social Justice Theory and Research (pp. 161-180). Springer",
+          "doi": "10.1007/978-1-4939-3216-0_9",
+          "design": "review chapter citing a representative German sample (Schmitt, Maes, & Schmal, 1997)",
+          "finding": "Victim sensitivity was uncorrelated with attitudes toward equity, equality, and need (-.05 < r < .09); observer and beneficiary sensitivity were uncorrelated with equity (-.06 < r < .00) and modestly positively correlated with equality and need (.12 < r < .26). The authors read this as showing justice sensitivity does not involve a specific interpretation of what constitutes an injustice."
+        },
+        {
+          "authors": "Faccenda, L., & Pantaleon, N.",
+          "year": 2011,
+          "title": "Analysis of the relationships between sensitivity to injustice, principles of justice and belief in a just world",
+          "venue": "Journal of Moral Education, 40(4), 491-511",
+          "doi": "10.1080/03057240.2011.627142",
+          "design": "qualitative semi-structured interviews with 10 high school students",
+          "finding": "The equity principle was highly associated with high victim sensitivity and strong belief in a just world, whereas equality and need principles were related to high observer and beneficiary sensitivity and weak belief in a just world."
+        }
+      ]
+    },
+    {
+      "a": 30,
+      "b": 35,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Endorsing the MFQ fairness foundation is positively (moderately) associated with both equality and proportionality conceptions of fairness, more strongly with equality, while equality and proportionality themselves are only weakly related; so a fairness orientation says little about which conception of fair treatment someone holds.",
+      "operationalizations": "Fairness orientation: MFQ-1 Fairness/Reciprocity subscale. Conception of justice: Equality and Proportionality scales from the MFQ-2 (Atari et al., 2023) as the two fairness conceptions. Meindl et al. use distributive-justice belief scales (equality/need vs equity/merit).",
+      "basis": null,
+      "caveat": "Positive direction reflects shared 'fairness' content, not agreement on which principle is fair. Meindl et al. did not (in the abstract read) measure fairness orientation, so it is included only as context on how conceptions of justice divide. MFQ-1 Fairness items mix equality items (e.g., inheritance) and proportionality items.",
+      "studies": [
+        {
+          "authors": "Atari, M., Haidt, J., Graham, J., Koleva, S., Stevens, S. T., & Dehghani, M.",
+          "year": 2023,
+          "title": "Morality beyond the WEIRD: How the nomological network of morality varies across cultures",
+          "venue": "Journal of Personality and Social Psychology, 125(5), 1157-1188",
+          "doi": "10.1037/pspp0000470",
+          "design": "multi-country survey (19 populations) plus a large convergence-validity sample",
+          "finding": "MFQ-1 Fairness was moderately positively correlated with both Equality and Proportionality, more strongly with Equality. Equality and Proportionality were weakly correlated (mean r = .21 across 19 populations; r = .02 in the convergence sample), so the two conceptions are largely distinct."
+        },
+        {
+          "authors": "Meindl, P., Iyer, R., & Graham, J.",
+          "year": 2019,
+          "title": "Distributive Justice Beliefs are Guided by Whether People Think the Ultimate Goal of Society is Well-Being or Power",
+          "venue": "Basic and Applied Social Psychology, 41(6), 359-385",
+          "doi": "10.1080/01973533.2019.1663524",
+          "design": "five studies (total N = 21,515)",
+          "finding": "Two separable types of distributive-justice belief: equality/need (linked to a focus on societal well-being) and equity/merit (linked to a focus on societal power). The abstract does not report a fairness-foundation measure."
+        }
+      ]
+    },
+    {
+      "a": 36,
+      "b": 37,
+      "status": "hypothesized",
+      "direction": null,
+      "summary": "No study was found that measures willingness to compromise principles and relationship-dependence of moral judgment together. Indirect evidence shows that tolerance for bending rules for friends/relatives travels with moral-disengagement-type excuse-making and low rule orientation, and that people judge close others' transgressions more leniently.",
+      "operationalizations": "Closest proxies: 'particularism tolerance' (willingness to bend an impartial rule for friends/family; Particularism vs Bribery Tolerance Scale) versus Moral Disengagement and Rule Orientation (Buchtel et al.); relationship closeness manipulated against leniency of moral judgment (Forbes & Stellar). No direct 'moral consistency' scale was used on either study.",
+      "basis": "Conceptual: both constructs concern whether a principle is applied invariantly. Consistency is invariance across incentives and circumstances; impartiality is invariance across the relationship with the person affected. Relationship-based favoritism can be seen as one kind of circumstance-driven compromise. This is a reading of how the constructs are defined, not a cited theory.",
+      "caveat": "Proxy evidence only: 'Moral Disengagement' and 'Rule Orientation' are not willingness-to-compromise measures, the particularism scale was built in Chinese samples, and Forbes & Stellar test relationship effects on judgment rather than a consistency trait. Four or more distinct searches found no direct test.",
+      "studies": [
+        {
+          "authors": "Buchtel, E. E., Ye, F. T.-F., & Liu, X.",
+          "year": 2026,
+          "title": "The Particularism vs. Bribery Tolerance Scale: Who is Uniquely Vulnerable to Relational Temptations for Bending Rules?",
+          "venue": "Journal of Personality Assessment (online first, 1-17)",
+          "doi": "10.1080/00223891.2026.2685739",
+          "design": "scale development with Rasch and Bayesian SEM, Hong Kong and mainland China samples (Study 2 N = 991)",
+          "finding": "Controlling for shared variance with bribery tolerance, tolerance of bending rules to help friends/relations (particularism) was uniquely associated with moral excuse-making (higher Moral Disengagement, lower Rule Orientation) and not with virtue measures."
+        },
+        {
+          "authors": "Forbes, R. C., & Stellar, J. E.",
+          "year": 2022,
+          "title": "When the ones we love misbehave: Exploring moral processes within intimate bonds",
+          "venue": "Journal of Personality and Social Psychology, 122(1), 16-33",
+          "doi": "10.1037/pspa0000272",
+          "design": "four studies (vignettes, recalled events, daily diary, novel immoral behavior)",
+          "finding": "Participants reported more lenient moral evaluations and less desire to punish when close others (vs strangers or acquaintances) transgressed, indicating the same act is judged differently depending on the relationship."
+        }
+      ]
+    },
+    {
+      "a": 31,
+      "b": 37,
+      "status": "mixed",
+      "direction": "unclear",
+      "summary": "Valuing loyalty relative to fairness predicts a lower willingness to report wrongdoing, including by close others, but the same fairness-minus-loyalty score did not obviously depend on relationship closeness, and a 10-study program found that protecting close wrongdoers occurred regardless of MFQ scores. Evidence for a link between loyalty orientation and relationship-dependent rule application is therefore mixed and indirect.",
+      "operationalizations": "Loyalty orientation: MFQ Ingroup/Loyalty items (Waytz et al. used a fairness-minus-loyalty score), with experimental loyalty primes. Moral impartiality is only proxied by willingness to report/punish a violator who is a stranger, acquaintance, friend, or family member.",
+      "basis": null,
+      "caveat": "Waytz Study 1 is small (about 83 analysable participants), and both fairness and loyalty alone did not predict whistleblowing in Dungan et al.'s summary; only the difference did. Weidman et al. tested MFQ moderation exploratorily and loyalty appeared as a state concern, not a trait. Neither measures impartiality as an individual-difference construct.",
+      "studies": [
+        {
+          "authors": "Waytz, A., Dungan, J., & Young, L.",
+          "year": 2013,
+          "title": "The whistleblower's dilemma and the fairness-loyalty tradeoff",
+          "venue": "Journal of Experimental Social Psychology, 49(6), 1027-1033",
+          "doi": "10.1016/j.jesp.2013.07.002",
+          "design": "five studies: individual-differences survey, experimental value primes, recall study, online-marketplace experiment",
+          "finding": "A fairness-versus-loyalty score (MFQ-based) correlated with willingness to blow the whistle, r(81) = .28; correlations were similar at each level of relationship closeness (stranger .22, acquaintance .28, friend .26, family .25). Priming loyalty over fairness reduced reporting, and willingness fell as closeness to the violator rose in all conditions."
+        },
+        {
+          "authors": "Dungan, J., Waytz, A., & Young, L.",
+          "year": 2014,
+          "title": "Corruption in the Context of Moral Trade-offs",
+          "venue": "Journal of Interdisciplinary Economics, 26(1-2), 97-118",
+          "doi": "10.1177/0260107914540832",
+          "design": "review of experimental evidence with summary of tradeoff studies",
+          "finding": "Summarizing the whistleblowing work, neither fairness scores nor loyalty scores alone predicted willingness to blow the whistle; the difference between them did. The authors frame loyalty as a group-based norm and fairness as a norm applied independent of group membership."
+        },
+        {
+          "authors": "Weidman, A. C., Sowden, W. J., Berg, M. K., & Kross, E.",
+          "year": 2020,
+          "title": "Punish or Protect? How Close Relationships Shape Responses to Moral Violations",
+          "venue": "Personality and Social Psychology Bulletin, 46(5), 693-708",
+          "doi": "10.1177/0146167219873485",
+          "design": "ten studies (N = 2,847), experimental vignettes with exploratory individual-difference measures",
+          "finding": "People anticipated protecting close others who commit moral infractions; this emerged regardless of gender, political orientation, moral foundations, and disgust sensitivity, and was explained in part by perceived disloyalty, self-interest and harm concerns."
+        }
+      ]
+    },
+    {
+      "a": 30,
+      "b": 37,
+      "status": "mixed",
+      "direction": "unclear",
+      "summary": "Valuing fairness over loyalty is associated with greater willingness to report wrongdoing, including by close others, which is suggestive of more impartial rule application; but fairness scores alone did not predict reporting, and protecting close others who transgress was found regardless of MFQ scores. No study measured fairness orientation against an impartiality construct directly.",
+      "operationalizations": "Fairness orientation: MFQ Fairness items (as part of a fairness-minus-loyalty score) and fairness primes. Moral impartiality proxied by willingness to report or punish a violator at varying closeness (stranger to family).",
+      "basis": null,
+      "caveat": "Indirect: the outcome is reporting/punishing willingness, not impartiality as a trait. The one positive result relies on a fairness-versus-loyalty difference score, so it cannot isolate a fairness effect. Weidman et al.'s MFQ moderation test was exploratory.",
+      "studies": [
+        {
+          "authors": "Waytz, A., Dungan, J., & Young, L.",
+          "year": 2013,
+          "title": "The whistleblower's dilemma and the fairness-loyalty tradeoff",
+          "venue": "Journal of Experimental Social Psychology, 49(6), 1027-1033",
+          "doi": "10.1016/j.jesp.2013.07.002",
+          "design": "five studies: individual-differences survey, experimental value primes, recall study, online-marketplace experiment",
+          "finding": "A higher fairness-versus-loyalty score was associated with greater willingness to blow the whistle overall (r(81) = .28), including on family members (r = .25); fairness primes increased reporting, and the closer the violator, the lower the willingness regardless of condition."
+        },
+        {
+          "authors": "Dungan, J., Waytz, A., & Young, L.",
+          "year": 2014,
+          "title": "Corruption in the Context of Moral Trade-offs",
+          "venue": "Journal of Interdisciplinary Economics, 26(1-2), 97-118",
+          "doi": "10.1177/0260107914540832",
+          "design": "review of experimental evidence with summary of tradeoff studies",
+          "finding": "Fairness scores alone did not predict whistleblowing willingness; only the fairness-minus-loyalty difference did."
+        },
+        {
+          "authors": "Weidman, A. C., Sowden, W. J., Berg, M. K., & Kross, E.",
+          "year": 2020,
+          "title": "Punish or Protect? How Close Relationships Shape Responses to Moral Violations",
+          "venue": "Personality and Social Psychology Bulletin, 46(5), 693-708",
+          "doi": "10.1177/0146167219873485",
+          "design": "ten studies (N = 2,847), experimental vignettes with exploratory individual-difference measures",
+          "finding": "Anticipated protection of close others who commit moral violations was observed regardless of moral foundations (MFQ), political orientation, gender and disgust sensitivity."
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "b": 29,
+      "status": "hypothesized",
+      "direction": "unclear",
+      "summary": "No study was found that measures social trust/cynicism together with the care moral foundation. Proxy studies point in a plausible but inconsistent direction: social cynicism predicted lower empathic concern and generalized trust in one manifest-variable model (not in latent models), and individualizing foundations (care plus fairness combined) predicted trust in fellow citizens but not trust in institutions.",
+      "operationalizations": "Social trust/cynicism: Social Axioms 'social cynicism' and a single-item generalized trust measure (Coca & Gavreliuc); trust in fellow citizens, government, and science (Pagliaro et al.). Care: Interpersonal Reactivity Index empathic concern (Coca & Gavreliuc, a proxy for compassion, not for moral weight on harm); MFQ individualizing composite of care and fairness (Pagliaro et al.).",
+      "basis": "Theoretical: assumptions that others are well-intentioned plausibly support prioritizing harm prevention and compassion, while a cynical view of human nature may reduce them; Uslaner-style accounts of 'moralistic' trust as an optimistic, other-regarding value point the same way. Implied by how the constructs are defined, not a tested pathway.",
+      "caveat": "Both proxies are loose: empathic concern is an emotional disposition, not a moral-foundation weighting; the MFQ composite merges care with fairness and the outcome is trust in specific targets rather than generalized social cynicism. Coca & Gavreliuc's effects did not survive latent-variable modeling. Six or more searches found no direct test.",
+      "studies": [
+        {
+          "authors": "Coca, D., & Gavreliuc, A.",
+          "year": 2025,
+          "title": "'Do Good, Expect the Worst': The Indirect Effect of Social Cynicism on Prosocial Behavior via Empathy and Trust",
+          "venue": "International Review of Social Psychology, 38(1)",
+          "doi": "10.5334/irsp.1009",
+          "design": "cross-sectional survey, 239 Romanian adults, structural equation models (manifest and latent)",
+          "finding": "In the manifest model, social cynicism negatively predicted empathic concern (beta = -.25) and generalized trust (beta = -.28), but not perspective-taking; in latent models accounting for measurement error, social cynicism did not significantly predict empathic concern or perspective-taking."
+        },
+        {
+          "authors": "Pagliaro, S., Sacchi, S., Pacilli, M. G., et al.",
+          "year": 2021,
+          "title": "Trust predicts COVID-19 prescribed and discretionary behavioral intentions in 23 countries",
+          "venue": "PLOS ONE, 16(3), e0248334",
+          "doi": "10.1371/journal.pone.0248334",
+          "design": "cross-sectional multi-country survey, multilevel regression (N = 6,948, 23 countries)",
+          "finding": "Individualizing moral foundations (care and fairness) positively predicted trust in fellow citizens and in science; binding foundations positively predicted trust in government and citizens and negatively trust in science. Care was not analyzed separately from fairness."
+        }
+      ]
+    },
+    {
+      "a": 35,
+      "b": 37,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Experiments show that the relationship between people changes which fairness rule is applied: friends/roommates and close teammates tend toward equality or need-based allocation, while strangers tend toward equity (merit). So conceptions of fair treatment are relationship-dependent for many people, which is what moral impartiality asks about.",
+      "operationalizations": "Relationship influence: relationship type manipulated or sampled (roommates vs strangers; close friends vs non-friends). Conception of justice: allocation rule chosen (equality, equity/merit, need).",
+      "basis": null,
+      "caveat": "Match is loose on the impartiality side: the studies treat relationship type as a situational factor (group-level effects, 1980 vintage, student samples and hypothetical allocations), not as an individual-difference 'impartiality' trait. They show the relationship shapes the justice conception applied, not how much individuals differ in this.",
+      "studies": [
+        {
+          "authors": "Austin, W.",
+          "year": 1980,
+          "title": "Friendship and Fairness",
+          "venue": "Personality and Social Psychology Bulletin, 6(3), 402-408",
+          "doi": "10.1177/014616728063011",
+          "design": "experiment (college roommates vs strangers, high vs low task performance)",
+          "finding": "Roommates overlooked differences in merit and chose an equality distribution rule, whereas strangers chose equality when they performed poorly and merit when they excelled; interpreted as an effect of type of relationship on the distributive rule chosen."
+        },
+        {
+          "authors": "Lamm, H., & Schwinger, T.",
+          "year": 1980,
+          "title": "Norms Concerning Distributive Justice: Are Needs Taken Into Consideration in Allocation Decisions?",
+          "venue": "Social Psychology Quarterly, 43(4), 425",
+          "doi": "10.2307/3033962",
+          "design": "questionnaire experiment with hypothetical teammates",
+          "finding": "Need consideration (giving the needier teammate more) was greater when the two teammates were close friends than when they were not, and was scarcely influenced by whether the needier person was responsible for the need."
+        },
+        {
+          "authors": "Clark, M. S., & Reis, H. T.",
+          "year": 1988,
+          "title": "Interpersonal Processes in Close Relationships",
+          "venue": "Annual Review of Psychology, 39, 609-672",
+          "doi": "10.1146/annurev.ps.39.020188.003141",
+          "design": "review",
+          "finding": "Reviews work showing that equality and need rules are more likely to apply in communal/close relationships and equity in exchange relationships or among strangers, with Deutsch, Clark & Mills, and Mikula & Schwinger offering different accounts of which feature of the relationship drives rule preference."
+        },
+        {
+          "authors": "Rai, T. S., & Fiske, A. P.",
+          "year": 2011,
+          "title": "Moral psychology is relationship regulation: Moral motives for unity, hierarchy, equality, and proportionality",
+          "venue": "Psychological Review, 118(1), 57-75",
+          "doi": "10.1037/a0021867",
+          "design": "theoretical",
+          "finding": "Proposes that moral motives (unity, hierarchy, equality, proportionality) depend on how the relationship is construed, so the same act can be moral under one relational framing and immoral under another."
+        }
+      ]
+    },
+    {
+      "a": 9,
+      "b": 36,
+      "status": "hypothesized",
+      "direction": "unclear",
+      "summary": "No study was found that measures social trust/cynicism against a general willingness to compromise principles. Closely related proxies suggest that cynical beliefs about others go with a greater readiness to disengage from moral standards, but the association is modest and shrinks when broader personality traits are controlled.",
+      "operationalizations": "Social trust/cynicism proxied by trait cynicism (distrust of persons and institutions), Machiavellian 'distrust of others', and Machiavellian 'cynical views'. Moral consistency proxied by moral disengagement, Machiavellian 'amoral manipulation', unethical decision making, and dishonesty in tasks.",
+      "basis": "Theoretical: if people expect others to act only out of self-interest, bending one's own principles to avoid being exploited (or to exploit) becomes easier to justify (Detert et al.'s reasoning on cynicism and moral disengagement; Dahling et al.'s definition of Machiavellian distrust and amorality as linked dimensions).",
+      "caveat": "All three are proxy comparisons: moral disengagement and amorality are not the same as willingness to compromise a stated principle for circumstances or incentives, and trait cynicism is not identical to 'social trust'. Within-scale Machiavellianism correlations are shared-method and may reflect a common antagonistic-personality core. Searches (>= 6) found no study using both constructs as defined.",
+      "studies": [
+        {
+          "authors": "Detert, J. R., Trevino, L. K., & Sweitzer, V. L.",
+          "year": 2008,
+          "title": "Moral disengagement in ethical decision making: A study of antecedents and outcomes",
+          "venue": "Journal of Applied Psychology, 93(2), 374-391",
+          "doi": "10.1037/0021-9010.93.2.374",
+          "design": "three-wave survey of 307 undergraduates",
+          "finding": "Trait cynicism (distrust of other persons, groups and institutions) was positively related to moral disengagement (B = .10, p < .001); moral disengagement was positively related to unethical decision making and partly mediated the effects of individual differences."
+        },
+        {
+          "authors": "Dahling, J. J., Whitaker, B. G., & Levy, P. E.",
+          "year": 2009,
+          "title": "The Development and Validation of a New Machiavellianism Scale",
+          "venue": "Journal of Management, 35(2), 219-257",
+          "doi": "10.1177/0149206308318618",
+          "design": "scale development and validation, two studies",
+          "finding": "Within the Machiavellian Personality Scale (Study 2), the Distrust of others and Amorality subscales correlated r = .41 (p < .001); the authors define amorality as selective willingness to deviate from moral standards when gain is available."
+        },
+        {
+          "authors": "Monaghan, C., Bizumic, B., & Williams, T.",
+          "year": 2020,
+          "title": "Two-dimensional Machiavellianism: Conceptualization, theory, and measurement of the views and tactics dimensions",
+          "venue": "Psychological Assessment, 32(3), 277-293",
+          "doi": "10.1037/pas0000784",
+          "design": "scale development, six samples (N = 3,886)",
+          "finding": "Machiavellianism splits into a cynical, untrusting 'views' dimension (linked mainly to misanthropy, hypersensitive narcissism) and an immoral 'tactics' dimension (linked mainly to psychopathy, lower conscientiousness and 'ends justify the means' choices in ethical dilemmas), showing the distrust and compromise facets are distinguishable."
+        },
+        {
+          "authors": "Spiridonova, T., Leib, M., & van Beest, I.",
+          "year": 2025,
+          "title": "Do cynics lie to avoid exploitation, to exploit others, or not at all? A registered report on the relationship between cynicism and dishonesty",
+          "venue": "European Journal of Personality, 39(6), 946-962",
+          "doi": "10.1177/08902070251364410",
+          "design": "registered report, hypothetical dilemmas and an incentivized behavioral task",
+          "finding": "Cynicism predicted dishonesty in hypothetical scenarios and in the behavioral task, but the behavioral effect was smaller and disappeared after controlling for Honesty-Humility and the Dark Factor."
+        }
+      ]
+    }
+  ]
+}

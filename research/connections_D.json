@@ -1,0 +1,482 @@
+{
+  "batch": "D",
+  "pairs": [
+    {
+      "a": 23,
+      "b": 24,
+      "status": "mixed",
+      "direction": "unclear",
+      "summary": "Using org-level proxies (formalization for how explicit/prescriptive structure is; centralization/decentralization for who holds decision authority), meta-analyses find the two are largely unrelated: Walton (2005) found a null formalization-decentralization link while other structural dimensions correlated at about .54, and Wagner (2021) found an adjusted mean of -.03. Older single studies (Hage & Aiken 1967) report only weak links between participation in decisions and formalization.",
+      "operationalizations": "Degree: organizational formalization (written rules, procedures, job codification, rule observation). Authority: centralization / decentralization of decision making, hierarchy of authority, participation in decisions. All are organization- or unit-level descriptive measures from the Aston/Hage-Aiken tradition, not individual preferences.",
+      "basis": null,
+      "caveat": "Loose construct match. The dimensions on the map are about preferences and beliefs (how much structure I want; who should have legitimacy to set it), whereas these studies measure how structure and decision rights actually are distributed in organizations. No study found that correlates individuals' preferred degree of structure with their views on who should set it. Walton's detail was read via Wagner's description; only his abstract was read directly.",
+      "studies": [
+        {
+          "authors": "Walton, E. J.",
+          "year": 2005,
+          "title": "The Persistence of Bureaucracy: A Meta-analysis of Weber's Model of Bureaucratic Control",
+          "venue": "Organization Studies, 26(4), 569-600",
+          "doi": "10.1177/0170840605051481",
+          "design": "meta-analysis (64 primary studies, 1963-1997)",
+          "finding": "Across studies of six structural dimensions, all bivariate relations were positive (average r = .54) with one exception: decentralization (the inverse of centralization) and formalization showed a null relationship. This is a summary of Walton's results as described in Wagner (2021); the abstract itself reports only the .54 average."
+        },
+        {
+          "authors": "Wagner, J. A., III",
+          "year": 2021,
+          "title": "Dimensional research on organization structure: meta-analysis and conceptual redirection",
+          "venue": "Journal of Management & Organization, 31(4), 1854-1871",
+          "doi": "10.1017/jmo.2021.63",
+          "design": "meta-analysis (346 correlations, 155 articles, 1955-2020)",
+          "finding": "Replicated and extended Walton (2005). The adjusted mean correlation between formalization and decentralization was -.03 (not different from zero); several other pairwise relations among structural dimensions weakened over time. The author concludes the bureaucratic dimensional model no longer has consistent empirical support."
+        },
+        {
+          "authors": "Hage, J., & Aiken, M.",
+          "year": 1967,
+          "title": "Relationship of Centralization to Other Structural Properties",
+          "venue": "Administrative Science Quarterly, 12(1)",
+          "doi": "10.2307/2391213",
+          "design": "cross-sectional organizational study (16 health and welfare organizations)",
+          "finding": "Participation in organizational decision making (a centralization index) was weakly related to formalization (job codification, rule observation). Hierarchy of authority (centralization of work decisions) was related to rule observation. The two power-distribution measures (participation vs. hierarchy of authority) were themselves strongly interrelated: when resource decisions were centralized, so were work decisions."
+        }
+      ]
+    },
+    {
+      "a": 23,
+      "b": 32,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "People with a higher personal need for structure tend to score higher on right-wing authoritarianism and to prefer hierarchy at work; need for closure (which includes a preference for order and structure) is associated with endorsing the authority moral foundation. At the cultural level, higher power distance is associated with preferring more standardization.",
+      "operationalizations": "Degree: Personal Need for Structure scale (PNS), 'need for simple structure' facet of the Need for Closure scale, preference for workplace hierarchy, employee preference for standardization/formalization. Authority orientation: right-wing authoritarianism (RWA, authoritarian submission), the 'respect for authority' moral foundation / deference to authority, individual or national power distance.",
+      "basis": null,
+      "caveat": "Match is partial on both sides. PNS and need for closure are general cognitive preferences for simple structure, not specifically preferences about rule-making or work structure; RWA and power distance are close to, but not identical with, the moral weight attached to respecting legitimate authority. Mostly correlational, with student and online samples. The standardization-preference study uses national-culture power distance (a country-level index) rather than individual authority orientation.",
+      "studies": [
+        {
+          "authors": "Jugert, P., Cohrs, J. C., & Duckitt, J.",
+          "year": 2009,
+          "title": "Inter- and intrapersonal processes underlying authoritarianism: The role of social conformity and personal need for structure",
+          "venue": "European Journal of Personality, 23(7), 607-621",
+          "doi": "10.1002/per.735",
+          "design": "cross-sectional survey (two samples, N = 218 and 259; New Zealand, Germany)",
+          "finding": "Personal need for structure and social conformity were independent predictors of right-wing authoritarianism in both samples."
+        },
+        {
+          "authors": "Friesen, J. P., Kay, A. C., Eibach, R. P., & Galinsky, A. D.",
+          "year": 2014,
+          "title": "Seeking structure in social organization: Compensatory control and the psychological advantages of hierarchy",
+          "venue": "Journal of Personality and Social Psychology, 106(4), 590-609",
+          "doi": "10.1037/a0035620",
+          "design": "seven experiments / studies",
+          "finding": "Preference for hierarchy (in workplace contexts) was higher among individuals high in Personal Need for Structure; threats to personal control raised preference for hierarchy even among low-PNS participants, and framing a hierarchy as unstructured reversed the effect."
+        },
+        {
+          "authors": "Van Hiel, A., Pandelaere, M., & Duriez, B.",
+          "year": 2004,
+          "title": "The Impact of Need for Closure on Conservative Beliefs and Racism: Differential Mediation by Authoritarian Submission and Authoritarian Dominance",
+          "venue": "Personality and Social Psychology Bulletin, 30(7), 824-837",
+          "doi": "10.1177/0146167204264333",
+          "design": "cross-sectional survey with structural equation modeling (N = 399, 330, 379)",
+          "finding": "Structural models fit best when the Need for Closure facets (including 'need for simple structure') predicted RWA and social dominance orientation; the effects of need for simple structure on conservative beliefs and racism were fully mediated by RWA (authoritarian submission)."
+        },
+        {
+          "authors": "Federico, C. M., Ekstrom, P., Tagar, M. R., & Williams, A. L.",
+          "year": 2016,
+          "title": "Epistemic Motivation and the Structure of Moral Intuition: Dispositional Need for Closure as a Predictor of Individualizing and Binding Morality",
+          "venue": "European Journal of Personality, 30(3), 227-239",
+          "doi": "10.1002/per.2055",
+          "design": "cross-sectional survey, three samples",
+          "finding": "Need for closure was most strongly related to the binding moral foundations (which include respect for authority); the relationship between need for closure and binding foundations was mediated by right-wing authoritarianism."
+        },
+        {
+          "authors": "Strupp-Levitsky, M., Noorbaloochi, S., Shipley, A., & Jost, J. T.",
+          "year": 2020,
+          "title": "Moral 'foundations' as the product of motivated social cognition: Empathy and other psychological underpinnings of ideological divergence in 'individualizing' and 'binding' concerns",
+          "venue": "PLOS ONE, 15(11), e0241144",
+          "doi": "10.1371/journal.pone.0241144",
+          "design": "cross-sectional survey with regression and path models (two studies)",
+          "finding": "Need for closure was a positive predictor of valuing deference to authority (b = .41, beta = .23, p < .01) and of the binding foundations overall, whereas need for cognition was a negative predictor."
+        },
+        {
+          "authors": "Newburry, W., & Yakova, N.",
+          "year": 2006,
+          "title": "Standardization preferences: a function of national culture, work interdependence and local embeddedness",
+          "venue": "Journal of International Business Studies, 37(1), 44-60",
+          "doi": "10.1057/palgrave.jibs.8400179",
+          "design": "cross-sectional survey (398 employees of an international public relations firm)",
+          "finding": "Employees from high power distance, high uncertainty avoidance and high-context cultures preferred greater standardization; employees from high-individualism cultures preferred less."
+        }
+      ]
+    },
+    {
+      "a": 23,
+      "b": 26,
+      "status": "mixed",
+      "direction": "moderated",
+      "summary": "Structural contingency research has long tested whether the right amount of structure depends on circumstances (task routineness, uncertainty, interdependence), which is the Degree-Utility relationship. A review finds strong technology-structure links with exceptions, a meta-analysis finds they depend on method and sample variables, and field studies show formalization helps or hurts depending on what is formalized and the setting.",
+      "operationalizations": "Degree: organizational/team formalization, standardization, rules and procedures, team autonomy. Utility (what is worth structuring, and when): task routineness, technology, task uncertainty, environmental turbulence, task interdependence (as the circumstances under which structure is or is not worth having).",
+      "basis": null,
+      "caveat": "Utility on the map is partly a normative belief about what is worth structuring; these studies test whether structure fits or pays off in different situations (an objective contingency), not what people believe. Findings are heterogeneous and mostly organization- or team-level. The only study read that includes an individual-level preference (Gibson et al., personal need for structure) is a single mixed-methods study.",
+      "studies": [
+        {
+          "authors": "Fry, L. W.",
+          "year": 1982,
+          "title": "Technology-Structure Research: Three Critical Issues",
+          "venue": "Academy of Management Journal, 25(3), 532-552",
+          "doi": "10.2307/256078",
+          "design": "review of empirical technology-structure studies, 1965-1980",
+          "finding": "With some exceptions, strong support was found for technology-structure relationships; the results were influenced by how technology and structure were conceptualized, the level of analysis and the measures used."
+        },
+        {
+          "authors": "Miller, C. C., Glick, W. H., Wang, Y.-D., & Huber, G. P.",
+          "year": 1991,
+          "title": "Understanding technology-structure relationships: Theory development and meta-analytic theory testing",
+          "venue": "Academy of Management Journal, 34(2), 370-399",
+          "doi": "10.2307/256447",
+          "design": "meta-analysis of three decades of technology-structure research",
+          "finding": "Different definitions of technology and organizational size generally did not explain the mixed results; industrial sector heterogeneity and the size of the units of analysis (method variables) did affect the technology-structure relationships."
+        },
+        {
+          "authors": "Sine, W. D., Mitsuhashi, H., & Kirsch, D. A.",
+          "year": 2006,
+          "title": "Revisiting Burns and Stalker: Formal structure and new venture performance in emerging economic sectors",
+          "venue": "Academy of Management Journal, 49(1), 121-132",
+          "doi": "10.5465/amj.2006.20785590",
+          "design": "longitudinal field study of Internet-sector new ventures, 1996-2001",
+          "finding": "Contrary to the Burns and Stalker proposition that organic structures suit dynamic sectors, ventures with higher founding-team formalization, specialization and administrative intensity outperformed more organic ones in a turbulent, emergent sector."
+        },
+        {
+          "authors": "Gibson, C. B., Dunlop, P. D., & Cordery, J. L.",
+          "year": 2019,
+          "title": "Managing formalization to increase global team effectiveness and meaningfulness of work in multinational organizations",
+          "venue": "Journal of International Business Studies, 50(6), 1021-1052",
+          "doi": "10.1057/s41267-019-00226-8",
+          "design": "mixed-methods: interviews, observation and 2-wave survey of global teams",
+          "finding": "Only formalization processes that promoted knowledge sharing improved team effectiveness; rules set up at team/project start worked better than rules imposed during interaction; members' personal need for structure moderated the effect of team formalization on how meaningful their work felt."
+        },
+        {
+          "authors": "Ryu, S., Neubert, M. J., & González-Mulé, E.",
+          "year": 2022,
+          "title": "Putting the team in the driver's seat: A meta-analysis on the what, why, and when of team autonomy's impact on team effectiveness",
+          "venue": "Personnel Psychology, 75(2), 411-439",
+          "doi": "10.1111/peps.12468",
+          "design": "meta-analysis (415 effect sizes, 69 studies)",
+          "finding": "Task routineness weakened the positive effect of team autonomy on task-focused functioning, team performance and attitudes; task interdependence did not change the effect."
+        }
+      ]
+    },
+    {
+      "a": 24,
+      "b": 25,
+      "status": "mixed",
+      "direction": "negative",
+      "summary": "Hage & Aiken (1967) found participation in organizational decision making and hierarchy of authority over work decisions strongly interrelated; a later re-analysis of the same scales (see caveat) indicates more participation goes with less top-down control, but the size varied and the measures did not clearly behave as indicators of one construct. Theoretical work links culture (power distance) to the form participation takes.",
+      "operationalizations": "Authority: hierarchy of authority (degree to which task decisions must be referred upward) / centralization. Participation: participation in organization-wide decisions about resources and policy (Hage-Aiken index). Both are organizational-level descriptive measures.",
+      "basis": null,
+      "caveat": "These are structural measures of how decision power is distributed, not the individual desire to take part in shaping structure. A later psychometric re-examination of the Aiken-Hage scales (University of Illinois BEBR working paper No. 387, read online; no DOI so not listed as a study) found the participation and hierarchy indices did not show clean convergent/discriminant validity as indicators of 'centralization'; across four samples participation and hierarchy correlated negatively but with inconsistent size (e.g. -.59 in the 1964 wave). The Authority dimension on the map is about legitimacy to set structure, which is broader than the decision-referral measure. Only one primary empirical study is listed.",
+      "studies": [
+        {
+          "authors": "Hage, J., & Aiken, M.",
+          "year": 1967,
+          "title": "Relationship of Centralization to Other Structural Properties",
+          "venue": "Administrative Science Quarterly, 12(1)",
+          "doi": "10.2307/2391213",
+          "design": "cross-sectional organizational study (16 health and welfare organizations)",
+          "finding": "Participation in organizational decision making (a centralization index) was weakly related to formalization (job codification, rule observation). Hierarchy of authority (centralization of work decisions) was related to rule observation. The two power-distribution measures (participation vs. hierarchy of authority) were themselves strongly interrelated: when resource decisions were centralized, so were work decisions."
+        },
+        {
+          "authors": "Sagie, A., & Aycan, Z.",
+          "year": 2003,
+          "title": "A Cross-Cultural Analysis of Participative Decision-Making in Organizations",
+          "venue": "Human Relations, 56(4), 453-473",
+          "doi": "10.1177/0018726703056004003",
+          "design": "theoretical / conceptual cross-cultural analysis",
+          "finding": "Proposes that two cultural dimensions (individualism-collectivism and power distance) map onto four forms of participative decision-making (face-to-face, collective, pseudo, paternalistic) rather than a single more-or-less participation continuum. Conceptual proposal as described in the abstract; not an empirical test."
+        }
+      ]
+    },
+    {
+      "a": 24,
+      "b": 32,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "People who attach more weight to authority/deference (individual power distance, the authority moral foundation) tend to prefer more authoritarian, top-down leadership and care less about voice, i.e. to see authority as properly resting with the leader or hierarchy.",
+      "operationalizations": "Authority (who should have legitimacy to set structure): preference for authoritarian vs. participative/benevolent leadership, endorsement of a tyrannical leader prototype, importance of voice in procedural fairness. Authority orientation: individual-level power distance orientation, binding moral foundations (loyalty, authority, sanctity).",
+      "basis": null,
+      "caveat": "Loose construct match on the Authority side: these studies measure leadership preferences or fairness reactions, not beliefs about who has legitimacy to establish and modify structure per se. Power distance orientation is a widely used proxy for authority orientation but is not identical to the moral-weight construct. Correlational; findings from Chinese employees and mixed-culture scenario samples.",
+      "studies": [
+        {
+          "authors": "Lin, C.-H. V., & Sun, J.-M. J.",
+          "year": 2018,
+          "title": "Chinese employees' leadership preferences and the relationship with power distance orientation and core self-evaluation",
+          "venue": "Frontiers of Business Research in China, 12, Article 6",
+          "doi": "10.1186/s11782-018-0027-9",
+          "design": "cross-sectional survey (N = 423 Chinese employees)",
+          "finding": "Framed by implicit leadership theories. Followers' individual-level power distance orientation was positively associated with preference for authoritarian leadership (beta = .47, p < .01); no significant relation with preference for benevolent or transformational leadership. Authoritarian leadership was the least preferred style overall."
+        },
+        {
+          "authors": "Mirowska, A., Chiu, R. B., & Hackett, R. D.",
+          "year": 2021,
+          "title": "The Allure of Tyrannical Leaders: Moral Foundations, Belief in a Dangerous World, and Follower Gender",
+          "venue": "Journal of Business Ethics, 181(2), 355-374",
+          "doi": "10.1007/s10551-021-04963-5",
+          "design": "cross-sectional survey, two independent samples of working adults (mediation model)",
+          "finding": "Belief in a dangerous world was linked to endorsement of the tyrannical leader prototype (a content dimension from the implicit leadership theory literature, Epitropaki & Martin) via the binding moral foundations (loyalty, authority, sanctity); the binding-foundations path was stronger among men. Individualizing foundations (care/harm) were negatively associated with the tyrannical prototype."
+        },
+        {
+          "authors": "Summereder, S., Streicher, B., & Batinic, B.",
+          "year": 2014,
+          "title": "Voice or Consistency? What You Perceive as Procedurally Fair Depends on Your Level of Power Distance",
+          "venue": "Journal of Cross-Cultural Psychology, 45(2), 192-212",
+          "doi": "10.1177/0022022113505356",
+          "design": "scenario-based cross-cultural study (n = 258) + within-subjects replication (n = 161)",
+          "finding": "Voice was important to perceived procedural fairness only for low-power-distance participants; consistency (rule-like predictability) mattered regardless of power distance. Reaction to voice was moderated by power distance, reaction to consistency was not."
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 25,
+      "status": "validated",
+      "direction": "positive",
+      "summary": "Proactive personality is moderately associated with voice, one of the main ways employees participate in shaping their work arrangements (meta-analytic corrected correlation .34 in Tornau & Frese).",
+      "operationalizations": "Agentic disposition: proactive personality (Bateman & Crant-type scales; personal initiative). Participation: voice behavior (speaking up with ideas/suggestions) as a behavioral form of participation.",
+      "basis": null,
+      "caveat": "Voice behavior is a behavioral proxy for participation, not a measure of how much people want to be involved in shaping structure. The .34 figure is a corrected meta-analytic correlation based on a small number of studies. Proactive personality also overlaps heavily with Big Five traits in this meta-analysis. No study found that measured stated preference for participation in decision making against proactive personality.",
+      "studies": [
+        {
+          "authors": "Tornau, K., & Frese, M.",
+          "year": 2013,
+          "title": "Construct clean-up in proactivity research: A meta-analysis on the nomological net of work-related proactivity concepts and their incremental validities",
+          "venue": "Applied Psychology: An International Review, 62(1), 44-96",
+          "doi": "10.1111/j.1464-0597.2012.00514.x",
+          "design": "meta-analysis (163 independent samples, N = 36,079)",
+          "finding": "Personal initiative, proactive personality, taking charge and voice correlated at about .50 with one another, except that proactive personality correlated lower with taking charge (weighted r = .41) and with voice (weighted r = .34)."
+        }
+      ]
+    },
+    {
+      "a": 25,
+      "b": 35,
+      "status": "validated",
+      "direction": "moderated",
+      "summary": "Having a voice in decisions raises perceived procedural fairness (the voice effect), but how much people weigh it depends on what they believe makes a procedure fair: people who value voice show a stronger voice-fairness link, voice matters less to high-power-distance people, and consistency is often weighted above voice.",
+      "operationalizations": "Participation: opportunity for voice / process control in a decision, perceived voice. Conception of justice: perceived procedural fairness, individually held importance of procedural-justice rules (Leventhal's criteria), 'value of voice', power distance as a cultural belief about legitimate input.",
+      "basis": null,
+      "caveat": "Most studies manipulate or measure experienced voice and then fairness perceptions, which is a link between participation and judged fairness rather than a test of preferred participation against held conceptions of justice. Avery & Quinones treats 'value of voice' as the belief side. Several samples are students or scenario-based.",
+      "studies": [
+        {
+          "authors": "Colquitt, J. A., Conlon, D. E., Wesson, M. J., Porter, C. O. L. H., & Ng, K. Y.",
+          "year": 2001,
+          "title": "Justice at the millennium: A meta-analytic review of 25 years of organizational justice research",
+          "venue": "Journal of Applied Psychology, 86(3), 425-445",
+          "doi": "10.1037/0021-9010.86.3.425",
+          "design": "meta-analysis",
+          "finding": "Describes the process-control / voice effect as one of the most replicated findings in justice research. In the meta-analytic regression, Thibaut and Walker's process-control operationalization alone explained 26% of the variance in procedural fairness perceptions (beta = .51), with Leventhal's rules and interactional justice adding further variance."
+        },
+        {
+          "authors": "Avery, D. R., & Quiñones, M. A.",
+          "year": 2004,
+          "title": "Individual Differences and the Voice Effect",
+          "venue": "Group & Organization Management, 29(1), 106-124",
+          "doi": "10.1177/1059601103252097",
+          "design": "cross-sectional survey of 184 employees + laboratory experiment (N = 98)",
+          "finding": "Employees' value of voice moderated the relationship between perceived voice and procedural fairness in both a field survey and a lab simulation."
+        },
+        {
+          "authors": "van den Bos, K., & Spruijt, N.",
+          "year": 2002,
+          "title": "Appropriateness of decisions as a moderator of the psychology of voice",
+          "venue": "European Journal of Social Psychology, 32(1), 57-72",
+          "doi": "10.1002/ejsp.61",
+          "design": "two experiments",
+          "finding": "The voice effect on procedural judgments appeared when participation was appropriate (decisions important to participants); when participation was inappropriate, the voice effect disappeared or reversed."
+        },
+        {
+          "authors": "Dineen, B. R., Noe, R. A., & Wang, C.",
+          "year": 2004,
+          "title": "Perceived fairness of web-based applicant screening procedures: Weighing the rules of justice and the role of individual differences",
+          "venue": "Human Resource Management, 43(2-3), 127-145",
+          "doi": "10.1002/hrm.20011",
+          "design": "policy-capturing design",
+          "finding": "All manipulated procedural-justice characteristics influenced fairness perceptions, with consistency weighted most heavily, followed by opportunity to provide additional information (a voice-like rule); gender, conscientiousness and application experience moderated several effects."
+        },
+        {
+          "authors": "Summereder, S., Streicher, B., & Batinic, B.",
+          "year": 2014,
+          "title": "Voice or Consistency? What You Perceive as Procedurally Fair Depends on Your Level of Power Distance",
+          "venue": "Journal of Cross-Cultural Psychology, 45(2), 192-212",
+          "doi": "10.1177/0022022113505356",
+          "design": "scenario-based cross-cultural study (n = 258) + within-subjects replication (n = 161)",
+          "finding": "Voice was important to perceived procedural fairness only for low-power-distance participants; consistency (rule-like predictability) mattered regardless of power distance. Reaction to voice was moderated by power distance, reaction to consistency was not."
+        }
+      ]
+    },
+    {
+      "a": 27,
+      "b": 28,
+      "status": "hypothesized",
+      "direction": null,
+      "summary": "No study found that measures how people conceive of a structure (rule, commitment, experiment, scaffold, working agreement) against how readily they think it should change. The link is proposed in theory: rules viewed as resources or agreements leave room for adaptation, while rules viewed as binding commitments or static contract terms do not.",
+      "operationalizations": "Conception: psychological contract type (transactional vs. relational), ostensive vs. performative aspects of routines. Malleability: acceptance of organizational change, adaptation of routines in practice. No direct measure of 'conception of structure' was used in any study found.",
+      "basis": "Feldman & Pentland (2003) argue that routines have an ostensive aspect (the structure as understood by participants) and a performative aspect (the actions that enact and modify it), so how participants understand the structure shapes how it changes; Rousseau's psychological-contract framework distinguishes closed, static transactional terms from open-ended relational ones, which implies different tolerance for change. Six searches covering rule conceptions, psychological contracts and change, routines, and rule-bending found no direct empirical test of the pairing.",
+      "caveat": "Both studies are only indirect. Rousseau & Tijoriwala (1999) is a single hospital field study in which psychological contracts influenced how nurses interpreted the reasons for a change; secondary reviews describe transactional contracts as associated with less tolerance for poorly justified change, but I only read the abstract of the primary study. Psychological contract type is a proxy for how an exchange agreement is conceived, not for the broader set of conceptions on the map.",
+      "studies": [
+        {
+          "authors": "Feldman, M. S., & Pentland, B. T.",
+          "year": 2003,
+          "title": "Reconceptualizing Organizational Routines as a Source of Flexibility and Change",
+          "venue": "Administrative Science Quarterly, 48(1), 94-118",
+          "doi": "10.2307/3556620",
+          "design": "theoretical",
+          "finding": "Proposes that the ostensive aspect of a routine (the abstract idea of it, what we typically think of as structure) and its performative aspect (specific enactments) continually shape each other, so routines produce both stability and change; rules are resources for action that do not fully determine action."
+        },
+        {
+          "authors": "Rousseau, D. M., & Tijoriwala, S. A.",
+          "year": 1999,
+          "title": "What's a good reason to change? Motivated reasoning and social accounts in promoting organizational change",
+          "venue": "Journal of Applied Psychology, 84(4), 514-528",
+          "doi": "10.1037/0021-9010.84.4.514",
+          "design": "field study (501 staff nurses in a hospital implementing empowerment)",
+          "finding": "Nurses' trust in management, their psychological contracts with the hospital and coworkers' beliefs affected the reasons they cited for an organizational change (economic, quality improvement, or self-serving/political)."
+        }
+      ]
+    },
+    {
+      "a": 28,
+      "b": 36,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "Studies of pro-social rule breaking (a behavioral form of discretion to depart from rules) find that more morally disengaged employees engage in it more in some settings, but not consistently: one survey found no main effect of moral disengagement, only an interaction with an independence climate, while others report a positive link.",
+      "operationalizations": "Malleability / discretion to depart: pro-social rule breaking (PSRB; Morrison 2006, Dahling et al. 2012 scales), organizational structure being organic vs. rule-bound. Moral consistency (readiness to compromise a principle): moral disengagement (Moore et al. 2012 scale), honesty-humility.",
+      "basis": null,
+      "caveat": "Loose match. Malleability on the map is a belief about how readily structure should change and how much discretion people should have; PSRB is a behavior, and moral disengagement is a proxy for low moral consistency (willingness to justify setting aside one's standards). Also, PSRB is by definition motivated to help, so it is not obviously a moral compromise. One of the three studies is a conference abstract with n = 115; another reports a mediation not a simple correlation.",
+      "studies": [
+        {
+          "authors": "Baskin, M. E. B., Vardaman, J. M., & Hancock, J. I.",
+          "year": 2016,
+          "title": "The Role of Ethical Climate and Moral Disengagement in Well-Intended Employee Rule Breaking",
+          "venue": "Journal of Behavioral and Applied Management, 16(2)",
+          "doi": "10.21818/001c.1159",
+          "design": "cross-sectional survey (N = 274 working adults)",
+          "finding": "Moral disengagement had no significant main effect on PSRB (beta = .02); the independence climate x moral disengagement interaction was significant, with independence climate predicting PSRB only among highly morally disengaged employees (beta = .48). Rules and caring climates were negatively associated with PSRB."
+        },
+        {
+          "authors": "Medina-Craven, M. N., Ostermeier, K., Baskin, M. E. B., & Hancock, J. I.",
+          "year": 2023,
+          "title": "Some Rules are Meant to be Broken: Individual Differences and Rule-Breaking Behavior",
+          "venue": "Academy of Management Proceedings, 2023(1)",
+          "doi": "10.5465/AMPROC.2023.12658abstract",
+          "design": "multi-wave survey with coworker ratings (n = 115); conference abstract",
+          "finding": "Employees high in honesty-humility were less likely, and those high in moral disengagement more likely, to engage in PSRB; a more organic, less rule-bound organizational structure was positively related to PSRB. Only the abstract was read."
+        },
+        {
+          "authors": "Zhang, K., Wang, G., & Mo, S.",
+          "year": 2022,
+          "title": "Moral disengagement mediates the relationship between idiosyncratic deals and core employees' prosocial rule breaking",
+          "venue": "Social Behavior and Personality, 50(8), e11671",
+          "doi": "10.2224/sbp.11671",
+          "design": "longitudinal survey (395 Chinese core employees)",
+          "finding": "Idiosyncratic deals were positively related to PSRB, and moral disengagement partially mediated this relationship."
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 28,
+      "status": "mixed",
+      "direction": "mixed",
+      "summary": "Evidence that agentic, proactive people use more discretion to depart from rules is inconsistent: proactive personality was positively linked to constructive deviance in one multi-wave study, whereas a scenario experiment plus survey found no significant total effect of proactive personality on pro-social rule breaking because opposing indirect paths cancelled.",
+      "operationalizations": "Agentic disposition: proactive personality. Malleability / discretion to depart from structure: constructive deviance (organization- and supervisor-targeted) and pro-social rule breaking (PSRB).",
+      "basis": null,
+      "caveat": "Behavioral proxies for malleability (rule breaking/deviance), not beliefs about how readily structure should change. Few studies; one is a conference abstract. A Pakistani survey (Hussain & Rehman, 2020) that reported r = .46 between proactive personality and constructive deviance was dropped because its DOI could not be verified in Crossref.",
+      "studies": [
+        {
+          "authors": "Li, C., & Sun, L.-Y.",
+          "year": 2015,
+          "title": "Constructive Deviance as a Planned Behavior",
+          "venue": "Academy of Management Proceedings, 2015(1), 13656",
+          "doi": "10.5465/ambpp.2015.36",
+          "design": "three-wave supervisor-subordinate dyad survey (203 dyads, four service companies, Macau); conference abstract",
+          "finding": "Proactive personality was positively related to employees' organization- and supervisor-targeted constructive deviance, directly or indirectly via affective commitment to change; a three-way interaction involved organizational identification and problem-focused coping. Only the abstract was read."
+        },
+        {
+          "authors": "Wan, J., Qin, M., Zhou, W., & Wu, Y.",
+          "year": 2023,
+          "title": "Effect of proactive personality on employees' pro-social rule breaking: the role of promotion focus and psychological safety climate",
+          "venue": "Current Psychology, 43(14), 12768-12781 (online 2023)",
+          "doi": "10.1007/s12144-023-05362-x",
+          "design": "scenario experiment + questionnaire survey",
+          "finding": "Proactive personality was not significantly related to PSRB overall: a positive and a negative effect counteracted each other (proactive personality raised promotion focus, but promotion focus was negatively related to PSRB); psychological safety climate weakened the negative path."
+        }
+      ]
+    },
+    {
+      "a": 16,
+      "b": 24,
+      "status": "hypothesized",
+      "direction": null,
+      "summary": "No study found tests whether people's implicit leadership theories (what they believe good leaders do) relate to their views on who should have legitimacy to set and change structure. What exists is indirect: follower and cultural values about authority predict how autocratic vs. participative the endorsed leader prototype is.",
+      "operationalizations": "ILT side: preference for authoritarian vs. benevolent/transformational leadership; endorsement of the 'tyrannical' leader prototype from the ILT scales. Authority side: none measured directly. Authority orientation (power distance, binding moral foundations) was the nearest available predictor.",
+      "basis": "Definitional overlap: many ILT instruments (e.g. GLOBE's participative/autocratic items, Epitropaki & Martin's tyranny factor) already contain items about whether a good leader decides alone or shares decisions, which is essentially a belief about who should hold decision authority. Searches covering ILT + power distance, ILT + autocratic/participative preference, GLOBE culturally endorsed leadership, and ILT + authority/legitimacy found no study that correlates ILT with a measure of the structure-authority dimension itself.",
+      "caveat": "Both studies listed relate ILT content to authority orientation (dimension 32), not to the Authority dimension (24). They are included only as proxy evidence that beliefs about authority shape leader prototypes. GLOBE's book-length culturally endorsed leadership results (e.g. power distance negatively related to participative leadership endorsement) were read only in secondary online summaries without a DOI, so they are not listed.",
+      "studies": [
+        {
+          "authors": "Lin, C.-H. V., & Sun, J.-M. J.",
+          "year": 2018,
+          "title": "Chinese employees' leadership preferences and the relationship with power distance orientation and core self-evaluation",
+          "venue": "Frontiers of Business Research in China, 12, Article 6",
+          "doi": "10.1186/s11782-018-0027-9",
+          "design": "cross-sectional survey (N = 423 Chinese employees)",
+          "finding": "Framed by implicit leadership theories. Followers' individual-level power distance orientation was positively associated with preference for authoritarian leadership (beta = .47, p < .01); no significant relation with preference for benevolent or transformational leadership. Authoritarian leadership was the least preferred style overall."
+        },
+        {
+          "authors": "Mirowska, A., Chiu, R. B., & Hackett, R. D.",
+          "year": 2021,
+          "title": "The Allure of Tyrannical Leaders: Moral Foundations, Belief in a Dangerous World, and Follower Gender",
+          "venue": "Journal of Business Ethics, 181(2), 355-374",
+          "doi": "10.1007/s10551-021-04963-5",
+          "design": "cross-sectional survey, two independent samples of working adults (mediation model)",
+          "finding": "Belief in a dangerous world was linked to endorsement of the tyrannical leader prototype (a content dimension from the implicit leadership theory literature, Epitropaki & Martin) via the binding moral foundations (loyalty, authority, sanctity); the binding-foundations path was stronger among men. Individualizing foundations (care/harm) were negatively associated with the tyrannical prototype."
+        }
+      ]
+    },
+    {
+      "a": 25,
+      "b": 30,
+      "status": "hypothesized",
+      "direction": null,
+      "summary": "No study found tests whether people who put more moral weight on fairness want more participation in shaping structure. Voice is a standard component of procedural justice, so the link is theoretically expected; the nearest evidence shows justice-sensitive people hold stronger procedural-justice standards, and that the voice-fairness link is moderated by individual differences.",
+      "operationalizations": "Fairness orientation: justice sensitivity, equity sensitivity, exchange ideology. Participation: opportunity for voice / process control and Leventhal's representativeness rule. No study correlated a fairness-orientation measure with a measure of desired participation.",
+      "basis": "Procedural justice theory (Thibaut & Walker's process control; Folger's voice effect; Lind & Tyler's group-value model) treats voice as a core source of perceived fairness, so people who attach more moral weight to fairness might be expected to value participation more. In searches on justice sensitivity x voice/participation, equity sensitivity moderators, and fairness x participation preference, only indirect studies were found.",
+      "caveat": "Proxy evidence only. Schmitt & Dorfel measured Leventhal's procedural rules (including representativeness), not voice or participation preferences directly. Scott & Colquitt found equity sensitivity did not moderate justice effects, while exchange ideology did, so 'fairness orientation' measures are not interchangeable.",
+      "studies": [
+        {
+          "authors": "Colquitt, J. A., Conlon, D. E., Wesson, M. J., Porter, C. O. L. H., & Ng, K. Y.",
+          "year": 2001,
+          "title": "Justice at the millennium: A meta-analytic review of 25 years of organizational justice research",
+          "venue": "Journal of Applied Psychology, 86(3), 425-445",
+          "doi": "10.1037/0021-9010.86.3.425",
+          "design": "meta-analysis",
+          "finding": "Describes the process-control / voice effect as one of the most replicated findings in justice research. In the meta-analytic regression, Thibaut and Walker's process-control operationalization alone explained 26% of the variance in procedural fairness perceptions (beta = .51), with Leventhal's rules and interactional justice adding further variance."
+        },
+        {
+          "authors": "Schmitt, M., & Dörfel, M.",
+          "year": 1999,
+          "title": "Procedural injustice at work, justice sensitivity, job satisfaction and psychosomatic well-being",
+          "venue": "European Journal of Social Psychology, 29(4), 443-453",
+          "doi": "10.1002/(SICI)1099-0992(199906)29:4<443::AID-EJSP935>3.0.CO;2-C",
+          "design": "field study (295 factory employees)",
+          "finding": "Perceived procedural injustice (discrepancy between desired and perceived procedures on Leventhal's criteria plus open information) depended on chronic justice sensitivity, and justice sensitivity moderated the link between procedural unfairness and some well-being outcomes."
+        },
+        {
+          "authors": "Scott, B. A., & Colquitt, J. A.",
+          "year": 2007,
+          "title": "Are Organizational Justice Effects Bounded by Individual Differences? An Examination of Equity Sensitivity, Exchange Ideology, and the Big Five",
+          "venue": "Group & Organization Management, 32(3), 290-325",
+          "doi": "10.1177/1059601106286877",
+          "design": "vignette experiment (N = 707)",
+          "finding": "Exchange ideology, but not equity sensitivity, moderated several relationships between (in)justice and behavioral reactions."
+        }
+      ]
+    }
+  ]
+}
