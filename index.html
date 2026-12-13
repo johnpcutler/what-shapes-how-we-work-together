@@ -82,6 +82,7 @@
       font-size: clamp(14px, 1.6vw, 16px);
       color: rgba(255,255,255,.9);
     }
+    .hero a.herolink { color: #fff; font-weight: 600; text-underline-offset: 3px; }
     .hero p em { font-style: normal; font-weight: 600; color: #fff; border-bottom: 2px solid rgba(255,255,255,.45); }
 
     /* Sticky toolbar */
@@ -212,6 +213,22 @@
     .finding { color: var(--text); margin: 0; font-size: 13.5px; }
     .why { color: var(--muted); margin: 3px 0 0; font-size: 13px; }
     .why i { font-style: normal; font-weight: 600; }
+    .beyond { max-width: 1180px; margin: 0 auto; padding: 8px 20px 56px; }
+    .beyond-inner { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; box-shadow: var(--shadow); padding: clamp(22px, 4vw, 40px); }
+    .beyond h2 { margin: 0 0 12px; font-size: clamp(22px, 3.2vw, 30px); letter-spacing: -.02em; line-height: 1.2; }
+    .beyond .lede { font-size: clamp(16px, 1.8vw, 18px); max-width: 70ch; margin: 0 0 24px; }
+    .levels { display: grid; gap: 10px; margin: 0 0 28px; }
+    .level { display: grid; grid-template-columns: 190px 1fr; gap: 6px 20px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; border-left: 5px solid var(--lc); background: color-mix(in srgb, var(--lc) 4%, var(--surface)); }
+    .level .lname { font-weight: 700; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+    .level .lname .here { font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--lc); background: color-mix(in srgb, var(--lc) 14%, transparent); padding: 2px 8px; border-radius: 999px; }
+    .level .lwhat { color: var(--muted); }
+    .beyond h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -.01em; }
+    .beyond p { margin: 0 0 12px; max-width: 72ch; }
+    .examples { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin: 12px 0 20px; }
+    .example { border-radius: 12px; padding: 14px 16px; background: #f1f5f9; font-size: 15px; }
+    .closing { font-size: clamp(16px, 1.8vw, 18px); font-weight: 600; border-top: 1px solid var(--border); padding-top: 20px; margin-top: 8px !important; }
+    @media (max-width: 640px) { .level { grid-template-columns: 1fr; } }
+
     .about { max-width: 78ch; margin: 8px auto 0; font-size: 14px; color: var(--muted); }
     .about h2 { font-size: 16px; color: var(--text); margin: 0 0 8px; }
     .about p { margin: 0 0 8px; }
@@ -271,7 +288,7 @@
     <div class="wrap">
       <span class="eyebrow">A conceptual map</span>
       <h1>What shapes how we work together</h1>
-      <p>The factors that shape how people work together. Use these as <em>lenses for inquiry</em>, not labels for people.</p>
+      <p>The factors that shape how people work together. Use these as <em>lenses for inquiry</em>, not labels for people. These forty sit mostly at the level of the individual; <a class="herolink" href="#beyond">here&rsquo;s what&rsquo;s missing</a>.</p>
     </div>
   </header>
 
@@ -294,11 +311,38 @@
     <div class="empty" id="empty">No dimensions match your search.</div>
   </main>
 
+  <section class="beyond" id="beyond">
+    <div class="beyond-inner">
+      <h2>What this list leaves out</h2>
+      <p class="lede">Somewhat ironically, even this list of forty is predominantly concerned with things located within individuals. It doesn&rsquo;t really touch the relationships between those individuals, the dynamics that emerge as they work together, the nature of the work itself, or the situations in which they find themselves. We&rsquo;re not forty-dimensional beings bumping into other forty-dimensional beings in a vacuum.</p>
+
+      <div class="levels" role="list">
+        <div class="level" role="listitem" style="--lc:#0d9488"><div class="lname">The individuals <span class="here">where these 40 mostly live</span></div><div class="lwhat">Personality, cognitive characteristics, needs, beliefs, values, experiences.</div></div>
+        <div class="level" role="listitem" style="--lc:#2563eb"><div class="lname">The relationships</div><div class="lwhat">Mutual trust, shared history, interdependence, power differentials, expectations of each other.</div></div>
+        <div class="level" role="listitem" style="--lc:#7c3aed"><div class="lname">The collective</div><div class="lwhat">Emergent norms, group identity, interaction patterns, psychological safety, collective capabilities.</div></div>
+        <div class="level" role="listitem" style="--lc:#ea580c"><div class="lname">The situation</div><div class="lwhat">Time pressure, stakes, uncertainty, novelty, complexity, available resources, nature of the work.</div></div>
+        <div class="level" role="listitem" style="--lc:#db2777"><div class="lname">The wider environment</div><div class="lwhat">Incentives, organizational structures, institutional history, culture, economic pressures.</div></div>
+      </div>
+
+      <h3>These levels interact</h3>
+      <p>They aren&rsquo;t simply additional factors to throw into the mix. For example:</p>
+      <div class="examples">
+        <div class="example">Someone might have a strong philosophical commitment to participatory decision-making but behave very differently when faced with an emergency.</div>
+        <div class="example">Someone might enjoy collaborative work but find it exhausting with a particular group of people.</div>
+        <div class="example">Someone might be comfortable with ambiguity when the stakes are low but find it debilitating when their livelihood is on the line.</div>
+      </div>
+      <p>The situation doesn&rsquo;t just influence how our individual characteristics manifest. It influences which of our beliefs, values, needs, and capabilities become salient in the first place.</p>
+      <p>This also complicates the idea of eliciting people&rsquo;s working preferences. Asking someone how they like to work, independent of who they&rsquo;re working with, what they&rsquo;re working on, and under what conditions, may produce a rather limited understanding of them.</p>
+      <p class="closing">Which brings us back to the purpose of the exercise. We&rsquo;re not trying to build an increasingly comprehensive model of the individual. We&rsquo;re trying to get better at working together.</p>
+    </div>
+  </section>
+
   <section class="about wrap" style="padding: 0 20px 40px;">
     <h2>About this framework</h2>
-    <p>The 40 dimensions, their guiding questions and their groupings are John Cutler&rsquo;s. They are a conceptual synthesis for reflection and discussion, not an empirically validated taxonomy or assessment instrument.</p>
+    <p>The 40 dimensions, their guiding questions and their groupings are John Cutler&rsquo;s. They are a conceptual synthesis for reflection and discussion, not an empirically validated taxonomy or assessment instrument. They mostly describe individuals; see <a href="#beyond">what this list leaves out</a>.</p>
     <h2 style="margin-top:20px;">About the evidence</h2>
     <p>The evidence panels are a separate, AI-assisted layer added afterward. They are not part of the original framework and are not a validation of it. For each dimension, AI research agents searched for studies connecting a related research literature to work beliefs, collaboration beliefs and behavior, or team outcomes. Which literature maps to which dimension is an interpretation, and it may differ from the research the framework drew on.</p>
+    <p>The research covers only these individual-level dimensions and the links between them. It says nothing yet about the relationship, collective, situation and wider-environment levels described above.</p>
     <p>Every citation was checked against Crossref for a matching DOI, title, year and first author, so the papers exist and are cited correctly. The one-line findings, summaries and relevance notes were written by AI from each paper&rsquo;s abstract or landing page; read the source before relying on them.</p>
     <p><b>Connections</b> between dimensions are listed at the top of each evidence tab. They come from a separate search over 72 candidate pairs chosen from theory, so they are not a complete map. <b>Validated</b> means at least one study measured both constructs (or established stand-ins for them) and reported an association; many of those rely on loose proxies or on subscales of a single questionnaire, which the details note. <b>Mixed</b> means studies conflict or depend on context. <b>Hypothesized</b> means the link is proposed in theory or inferred from how the dimensions are defined, with no direct test found.</p>
     <p>Tags show how closely a study fits: <span class="tag direct">direct</span> measures this construct in a work or collaboration setting, <span class="tag adjacent">adjacent</span> is a closely related construct or a non-work setting, <span class="tag theoretical">theoretical</span> is a conceptual or seminal work. This is a curated starting point, not a systematic review, and for some dimensions the evidence is thin; those are flagged on the card.</p>
