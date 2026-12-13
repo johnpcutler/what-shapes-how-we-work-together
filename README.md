@@ -10,7 +10,7 @@ A single, dependency-free `index.html`: responsive, light-themed, searchable, an
 
 ## Structure
 
-Five levels: the individuals (dimensions 1–40, John Cutler), then relationships, the collective, the situation, and the wider environment (dimensions 41–62, extending the map from John Cutler's notes; guiding questions drafted by AI in the style of the originals).
+Five interconnected areas (not a hierarchy; each shapes the others, as the diagram on the page shows): the individuals (dimensions 1–40, John Cutler), then relationships, the collective, the situation, and the wider environment (dimensions 41–62, extending the map from John Cutler's notes; guiding questions drafted by AI in the style of the originals).
 
 ## Source
 
