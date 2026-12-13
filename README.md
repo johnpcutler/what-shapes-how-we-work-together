@@ -6,6 +6,8 @@ A conceptual map of the factors that shape how people work together. Use these a
 
 A single, dependency-free `index.html`: responsive, light-themed, searchable, and filterable by category.
 
+**Printable one-pager:** https://johnpcutler.github.io/what-shapes-how-we-work-together/one-pager.html (all 62 factors and guiding questions on one US Letter landscape page; use Print / Save as PDF). The factor list lives in `groups.js`, shared by both pages.
+
 ## Structure
 
 Five levels: the individuals (dimensions 1–40, John Cutler), then relationships, the collective, the situation, and the wider environment (dimensions 41–62, extending the map from John Cutler's notes; guiding questions drafted by AI in the style of the originals).

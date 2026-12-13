@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Shapes How We Work Together: One-Pager</title>
+  <meta name="description" content="A printable one-page overview of the 62 factors that shape how people work together, across five levels: individuals, relationships, the collective, the situation, and the wider environment.">
+  <meta property="og:title" content="What Shapes How We Work Together: One-Pager">
+  <meta property="og:description" content="All 62 factors and their guiding questions on one printable page.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f766e'/%3E%3Ctext x='50' y='66' font-size='48' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3E62%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --text: #0f172a; --muted: #5b6676; --border: #dfe4ec; color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #eef0f4; color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.35; -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .bar {
+      max-width: 11in; margin: 0 auto; padding: 14px 20px 0;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      font-size: 14px; color: var(--muted);
+    }
+    .bar a { color: #0f766e; font-weight: 600; text-decoration: none; }
+    .bar a:hover { text-decoration: underline; }
+    .bar button {
+      font: inherit; font-weight: 600; color: #fff; background: #0f766e; border: 0;
+      border-radius: 999px; padding: 8px 18px; cursor: pointer;
+    }
+    .bar button:hover { background: #0d9488; }
+
+    .sheet {
+      width: 11in; max-width: calc(100% - 24px); margin: 14px auto 28px; background: #fff;
+      padding: .35in .4in .3in; border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(15,23,42,.05), 0 12px 32px -14px rgba(15,23,42,.25);
+    }
+    header.top { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding-bottom: 8px; border-bottom: 2px solid #0f766e; }
+    header.top h1 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
+    header.top p { margin: 3px 0 0; font-size: 10.5px; color: var(--muted); }
+    header.top .count { font-size: 10px; color: var(--muted); text-align: right; white-space: nowrap; }
+    header.top .count b { display: block; font-size: 22px; color: #0f766e; letter-spacing: -.03em; line-height: 1; }
+
+    .band-label { margin: 6px 0 3px; font-size: 8.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+    .band-label::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+
+    .band { display: grid; gap: 0 18px; align-items: start; }
+    .band.top3 { grid-template-columns: repeat(3, 1fr); }
+    .band.bottom4 { grid-template-columns: repeat(4, 1fr); }
+    .col > .group + .group { margin-top: 5px; }
+
+    .group { border-top: 2px solid var(--c); padding-top: 3px; }
+    .group h2 { margin: 0 0 2px; font-size: 9px; font-weight: 800; line-height: 1.2; color: var(--c); letter-spacing: -.005em; }
+    ol { list-style: none; margin: 0; padding: 0; }
+    li { display: grid; grid-template-columns: 16px 1fr; column-gap: 3px; padding: 1.4px 0; border-bottom: 1px dotted var(--border); }
+    li:last-child { border-bottom: 0; }
+    .num { font-size: 7.8px; font-weight: 700; color: var(--c); text-align: right; padding-top: 1px; font-variant-numeric: tabular-nums; }
+    .t { font-size: 8.5px; font-weight: 700; line-height: 1.2; }
+    .q { font-size: 7.8px; color: #3b4658; line-height: 1.28; }
+
+    footer.src { margin-top: 6px; padding-top: 4px; border-top: 1px solid var(--border); font-size: 7px; line-height: 1.3; color: var(--muted); display: flex; justify-content: space-between; gap: 18px; }
+    footer.src .url { white-space: nowrap; font-weight: 600; color: #0f766e; }
+
+    @media screen and (max-width: 860px) {
+      .sheet { padding: 20px 16px; }
+      .band.top3, .band.bottom4 { grid-template-columns: 1fr; }
+      .col + .col, .band.bottom4 > .col + .col { margin-top: 8px; }
+      header.top { flex-direction: column; align-items: flex-start; }
+      header.top .count { text-align: left; }
+      .t { font-size: 13px; } .q { font-size: 12px; } .num { font-size: 11px; } li { grid-template-columns: 24px 1fr; }
+      .group h2 { font-size: 13px; } .band-label { font-size: 10px; }
+      footer.src { flex-direction: column; font-size: 11px; }
+    }
+
+    @page { size: letter landscape; margin: 0; }
+    @media print {
+      body { background: #fff; }
+      .bar { display: none; }
+      .band.top3 { grid-template-columns: repeat(3, 1fr); }
+      .band.bottom4 { grid-template-columns: repeat(4, 1fr); }
+      .col + .col { margin-top: 0; }
+      header.top { flex-direction: row; align-items: flex-end; }
+      header.top .count { text-align: right; }
+      .t { font-size: 8.5px; } .q { font-size: 7.8px; } .num { font-size: 7.8px; } li { grid-template-columns: 16px 1fr; }
+      .group h2 { font-size: 9px; } .band-label { font-size: 8.5px; }
+      footer.src { flex-direction: row; font-size: 7px; }
+      .sheet { width: 11in; max-width: none; height: 8.48in; margin: 0; border-radius: 0; box-shadow: none; padding: .28in .35in .2in; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <span><a href="./">&larr; Full interactive map with evidence</a></span>
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <div class="sheet" id="sheet">
+    <header class="top">
+      <div>
+        <h1>What Shapes How We Work Together</h1>
+        <p>The factors that shape how people work together, from the individual to the wider environment. Lenses for inquiry, not labels for people.</p>
+      </div>
+      <div class="count"><b id="total">62</b>factors, five levels</div>
+    </header>
+
+    <div class="band-label">Level 1 &middot; The individuals</div>
+    <div class="band top3" id="top"></div>
+
+    <div class="band-label">Levels 2&ndash;5 &middot; Beyond the individual: relationships, the collective, the situation, the wider environment</div>
+    <div class="band bottom4" id="bottom"></div>
+
+    <footer class="src">
+      <span><strong>Source:</strong> Dimensions 1&ndash;40 and their guiding questions: John Cutler (2026), developed through an extended, iterative dialogue with ChatGPT. Dimensions 41&ndash;62 extend the map; their question wording was drafted by AI. A conceptual synthesis for reflection and discussion, not an empirically validated taxonomy or assessment instrument. Research evidence for each factor is on the interactive page.</span>
+      <span class="url">johnpcutler.github.io/what-shapes-how-we-work-together</span>
+    </footer>
+  </div>
+
+  <script src="groups.js"></script>
+  <script>
+    let n = 0;
+    GROUPS.forEach(g => g.items = g.items.map(([title, question]) => ({ n: ++n, title, question })));
+    document.getElementById("total").textContent = n;
+
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const byId = Object.fromEntries(GROUPS.map(g => [g.id, g]));
+    const groupHTML = g =>
+      '<section class="group" style="--c:' + g.color + '"><h2>' + esc(g.title) + '</h2><ol>' +
+      g.items.map(it => '<li><span class="num">' + it.n + '</span><div><div class="t">' + esc(it.title) + '</div><div class="q">' + esc(it.question) + '</div></div></li>').join("") +
+      '</ol></section>';
+    const col = ids => '<div class="col">' + ids.map(id => groupHTML(byId[id])).join("") + '</div>';
+
+    document.getElementById("top").innerHTML = [
+      ["individual", "values"],
+      ["philosophies", "structure"],
+      ["moral", "experience"]
+    ].map(col).join("");
+    document.getElementById("bottom").innerHTML = ["relationships", "collective", "situation", "environment"].map(id => col([id])).join("");
+  </script>
+</body>
+</html>
