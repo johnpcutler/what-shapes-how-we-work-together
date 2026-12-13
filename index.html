@@ -217,9 +217,6 @@
     .callout h2 { margin: 0 0 8px; font-size: clamp(18px, 2.6vw, 22px); letter-spacing: -.01em; }
     .callout p { margin: 0 0 10px; max-width: 74ch; }
     .callout p:last-child { margin-bottom: 0; }
-    .examples { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin: 12px 0 16px; }
-    .example { border-radius: 12px; padding: 14px 16px; background: #f1f5f9; font-size: 15px; }
-    .closing { font-weight: 600; border-top: 1px solid var(--border); padding-top: 14px; margin-top: 14px !important; }
 
     .about { max-width: 78ch; margin: 8px auto 0; font-size: 14px; color: var(--muted); }
     .about h2 { font-size: 16px; color: var(--text); margin: 0 0 8px; }
@@ -420,18 +417,6 @@
         '<p>The first forty dimensions are predominantly located within individuals. They don&rsquo;t touch the relationships between those individuals, the dynamics that emerge as they work together, the nature of the work itself, or the situations in which they find themselves. We&rsquo;re not forty-dimensional beings bumping into other forty-dimensional beings in a vacuum.</p>' +
         '<p>The groups below add four more levels: relationships, the collective, the situation, and the wider environment.</p></div>'
     };
-    const OUTRO = {
-      environment: '<div class="callout"><h2>These levels interact</h2>' +
-        '<p>They aren&rsquo;t simply additional factors to throw into the mix. For example:</p>' +
-        '<div class="examples">' +
-          '<div class="example">Someone might have a strong philosophical commitment to participatory decision-making but behave very differently when faced with an emergency.</div>' +
-          '<div class="example">Someone might enjoy collaborative work but find it exhausting with a particular group of people.</div>' +
-          '<div class="example">Someone might be comfortable with ambiguity when the stakes are low but find it debilitating when their livelihood is on the line.</div>' +
-        '</div>' +
-        '<p>The situation doesn&rsquo;t just influence how our individual characteristics manifest. It influences which of our beliefs, values, needs, and capabilities become salient in the first place.</p>' +
-        '<p>This also complicates the idea of eliciting people&rsquo;s working preferences. Asking someone how they like to work, independent of who they&rsquo;re working with, what they&rsquo;re working on, and under what conditions, may produce a rather limited understanding of them.</p>' +
-        '<p class="closing">Which brings us back to the purpose of the exercise. We&rsquo;re not trying to build an increasingly comprehensive model of the individual. We&rsquo;re trying to get better at working together.</p></div>'
-    };
 
     const $ = s => document.querySelector(s);
     const content = $("#content"), chips = $("#chips"), q = $("#q"), count = $("#count"), empty = $("#empty");
@@ -574,7 +559,6 @@
             '</article>').join("") +
           '</div>';
         content.appendChild(sec);
-        if (OUTRO[g.id] && !activeGroup && !lc) content.insertAdjacentHTML("beforeend", OUTRO[g.id]);
       });
       count.textContent = shown + " / " + TOTAL;
       empty.classList.toggle("show", shown === 0);
