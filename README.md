@@ -16,7 +16,7 @@ John Cutler (2026). Developed through an extended, iterative dialogue with ChatG
 
 ## Evidence (AI-assisted layer)
 
-The framework above is separate from this layer. Each dimension links to 5+ studies (413 in total, across all 62 dimensions) relating it to work beliefs, collaboration beliefs and behavior, or team outcomes. Source data lives in `research/*.json`; `research/build_evidence.py` generates `evidence.js`, and `research/verify.py` re-checks every DOI against Crossref. Summaries are drawn from abstracts: this is a curated starting point, not a systematic review.
+The framework above is separate from this layer. Each dimension links to 5+ studies (420 in total, across all 62 dimensions) relating it to work beliefs, collaboration beliefs and behavior, or team outcomes. Source data lives in `research/*.json`; `research/build_evidence.py` generates `evidence.js`, and `research/verify.py` re-checks every DOI against Crossref. Summaries are drawn from abstracts: this is a curated starting point, not a systematic review.
 
 ### Connections between dimensions
 

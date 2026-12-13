@@ -84,8 +84,8 @@
     {
       "n": 2,
       "title": "Cognitive characteristics",
-      "synthesis": "Cognitive ability and motivation (need for cognition) relate to team outcomes mainly through how teams elaborate and coordinate information, and the effects are conditional: mean cognitive ability helps more in lab than in field teams, need for cognition appears to unlock the benefits of informational diversity, and diversity in cognitive style can hurt execution-focused work. Evidence on neurodiversity at work is largely conceptual and the neurodiversity paper here is a narrative review, so claims about collaboration benefits should be held loosely.",
-      "evidence_note": "Direct evidence on cognitive style and neurodiversity in collaboration is thinner and more conceptual than for other dimensions; the neurodiversity entry is a narrative review (no new data).",
+      "synthesis": "Cognitive ability and motivation (need for cognition) relate to team outcomes mainly through how teams elaborate and coordinate information, and the effects are conditional: mean cognitive ability helps more in lab than in field teams, need for cognition appears to unlock the benefits of informational diversity, and diversity in cognitive style can hurt execution-focused work. Evidence on neurodiversity at work is largely conceptual and the neurodiversity paper here is a narrative review, so claims about collaboration benefits should be held loosely. Meta-analyses link ADHD to higher neuroticism and lower conscientiousness, but these are group averages with wide between-study variation and modest shared variance, so they describe tendencies, not individuals.",
+      "evidence_note": "Direct evidence on cognitive style and neurodiversity in collaboration is thinner and more conceptual than for other dimensions; the neurodiversity entry is a narrative review (no new data). The ADHD entries (personality meta-analyses and heritability) are adjacent: they concern ADHD and personality, not collaboration.",
       "studies": [
         {
           "authors": "Cacioppo, J. T., Petty, R. E., Feinstein, J. A., & Jarvis, W. B. G.",
@@ -158,14 +158,50 @@
           "directness": "theoretical",
           "relevance": "Frames neurodivergent cognitive profiles at work as differences in person-environment fit and discusses adjustments, occupational performance, and inclusion.",
           "finding": "Reviews literature suggesting neurominorities often show a 'spiky profile' of executive-function difficulties alongside neurocognitive strengths, argues that fit between person and environment matters, and notes there are very few studies evaluating the effectiveness of workplace adjustments."
+        },
+        {
+          "authors": "Gomez, R., & Corr, P. J.",
+          "year": 2014,
+          "title": "ADHD and personality: A meta-analytic review",
+          "venue": "Clinical Psychology Review, 34(5), 376-388",
+          "doi": "10.1016/j.cpr.2014.05.002",
+          "url": "https://doi.org/10.1016/j.cpr.2014.05.002",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "Quantifies how ADHD symptoms relate to major personality traits, a basis for asking how neurodivergent profiles show up in work dispositions.",
+          "finding": "ADHD was associated with higher neuroticism and lower conscientiousness, with effects on the order of d ≈ 0.85 to 0.95 in absolute size; these are group-level differences, and a large effect size in d terms still corresponds to under about 20% shared variance (our conversion, not stated by the authors)."
+        },
+        {
+          "authors": "Jacobsson, P., Hopwood, C. J., Söderpalm, B., & Nilsson, T.",
+          "year": 2021,
+          "title": "Adult ADHD and emerging models of maladaptive personality: a meta-analytic review",
+          "venue": "BMC Psychiatry, 21(1)",
+          "doi": "10.1186/s12888-021-03284-1",
+          "url": "https://doi.org/10.1186/s12888-021-03284-1",
+          "design": "meta-analysis",
+          "directness": "adjacent",
+          "relevance": "Updates the ADHD-personality evidence in adults and shows how much the associations vary across studies.",
+          "finding": "Adults with ADHD scored markedly higher on negative emotionality (d ≈ 1.1) and lower on conscientiousness-related inhibition (d ≈ -0.9), with no clear difference for openness; between-study heterogeneity was very high, and prediction intervals were wide (for one conscientiousness domain, roughly -2.1 to +0.3)."
+        },
+        {
+          "authors": "Faraone, S. V., & Larsson, H.",
+          "year": 2019,
+          "title": "Genetics of attention deficit hyperactivity disorder",
+          "venue": "Molecular Psychiatry, 24(4), 562-575",
+          "doi": "10.1038/s41380-018-0070-0",
+          "url": "https://doi.org/10.1038/s41380-018-0070-0",
+          "design": "review of twin, family and molecular genetic studies",
+          "directness": "adjacent",
+          "relevance": "Establishes how strongly ADHD is heritable, which is context for why neurodivergent differences are persistent yet not deterministic.",
+          "finding": "Twin studies put the heritability of ADHD at roughly 74% on average; the authors also note that heritability describes variation across a population, and environmental factors also contribute."
         }
       ]
     },
     {
       "n": 3,
       "title": "Functional needs",
-      "synthesis": "Across large meta-analyses, work demands that are hindrances, a lack of job resources, and unmet needs for autonomy, competence, and relatedness are associated with exhaustion and disengagement, while resources, need satisfaction, and after-work recovery are associated with vigor, engagement, and well-being. Evidence on sensory and environmental conditions and on tailored accommodations for collaboration specifically is sparser and mostly adjacent.",
-      "evidence_note": "The environment/sensory strand is represented only by one adjacent field study of open-plan offices; direct evidence linking individual functional needs to collaboration beliefs is limited.",
+      "synthesis": "Across large meta-analyses, work demands that are hindrances, a lack of job resources, and unmet needs for autonomy, competence, and relatedness are associated with exhaustion and disengagement, while resources, need satisfaction, and after-work recovery are associated with vigor, engagement, and well-being. Evidence on sensory and environmental conditions and on tailored accommodations for collaboration specifically is sparser and mostly adjacent. For people with ADHD, longitudinal studies show a fluctuating rather than fixed course, and interviews suggest the setting changes how symptoms show up, so functional needs read as person-by-environment fit rather than a stable label.",
+      "evidence_note": "The environment/sensory strand is represented only by one adjacent field study of open-plan offices; direct evidence linking individual functional needs to collaboration beliefs is limited. The ADHD course studies are adjacent and come from childhood-diagnosed cohorts; the work-context evidence is a single qualitative study.",
       "studies": [
         {
           "authors": "Van den Broeck, A., Vansteenkiste, M., De Witte, H., & Lens, W.",
@@ -262,6 +298,54 @@
           "directness": "adjacent",
           "relevance": "Identifies which kinds of interactions drain energy and how people recover, relevant to the conditions under which people can sustain collaboration. Studied in everyday life, not workplaces.",
           "finding": "More choice to interact, less familiar partners, and greater feelings of connection and disconnection predicted energy-intensive interactions; people sought solitude afterward to recover."
+        },
+        {
+          "authors": "Lasky, A. K., Weisner, T. S., Jensen, P. S., Hinshaw, S. P., Hechtman, L., Arnold, L. E., Murray, D. W., & Swanson, J. M.",
+          "year": 2016,
+          "title": "ADHD in context: Young adults' reports of the impact of occupational environment on the manifestation of ADHD",
+          "venue": "Social Science & Medicine, 161, 160-168",
+          "doi": "10.1016/j.socscimed.2016.06.003",
+          "url": "https://doi.org/10.1016/j.socscimed.2016.06.003",
+          "design": "qualitative interviews (125 young adults diagnosed with ADHD in childhood)",
+          "directness": "direct",
+          "relevance": "Asks which work and education conditions help or hinder people with ADHD, i.e., which conditions enable them to function.",
+          "finding": "Many participants described their symptoms as context-dependent: they felt better able to focus, and high energy became a strength, in tasks that were novel, fast-paced, hands-on, challenging, or intrinsically interesting."
+        },
+        {
+          "authors": "Moffitt, T. E., Houts, R., Asherson, P., Belsky, D. W., Corcoran, D. L., Hammerle, M., et al.",
+          "year": 2015,
+          "title": "Is adult ADHD a childhood-onset neurodevelopmental disorder? Evidence from a four-decade longitudinal cohort study",
+          "venue": "American Journal of Psychiatry, 172(10), 967-977",
+          "doi": "10.1176/appi.ajp.2015.14101266",
+          "url": "https://doi.org/10.1176/appi.ajp.2015.14101266",
+          "design": "birth cohort study (Dunedin, followed to age 38)",
+          "directness": "adjacent",
+          "relevance": "Shows that ADHD status is not a fixed trait from birth, which bears on treating functional needs as stable labels.",
+          "finding": "Few children diagnosed with ADHD still met criteria at age 38, and most adults who met criteria had no childhood ADHD history; the authors call for replication."
+        },
+        {
+          "authors": "Agnew-Blais, J. C., Polanczyk, G. V., Danese, A., Wertz, J., Moffitt, T. E., & Arseneault, L.",
+          "year": 2016,
+          "title": "Evaluation of the persistence, remission, and emergence of attention-deficit/hyperactivity disorder in young adulthood",
+          "venue": "JAMA Psychiatry, 73(7), 713-720",
+          "doi": "10.1001/jamapsychiatry.2016.0465",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2016.0465",
+          "design": "birth cohort study (E-Risk, followed to age 18)",
+          "directness": "adjacent",
+          "relevance": "Tests whether ADHD persists, remits, or appears later, informing how stable functional needs are across time.",
+          "finding": "Only about 22% of childhood ADHD cases persisted at 18, and most young adults who met criteria (about 68%) had no childhood diagnosis."
+        },
+        {
+          "authors": "Sibley, M. H., Arnold, L. E., Swanson, J. M., Hechtman, L. T., Kennedy, T. M., Owens, E., Molina, B. S. G., Jensen, P. S., et al.",
+          "year": 2022,
+          "title": "Variable patterns of remission from ADHD in the Multimodal Treatment Study of ADHD",
+          "venue": "American Journal of Psychiatry, 179(2), 142-151",
+          "doi": "10.1176/appi.ajp.2021.21010032",
+          "url": "https://doi.org/10.1176/appi.ajp.2021.21010032",
+          "design": "longitudinal follow-up of a clinical trial cohort",
+          "directness": "adjacent",
+          "relevance": "Describes how symptoms rise and fall over adulthood rather than following a single trajectory.",
+          "finding": "Most participants (about 64%) showed a fluctuating pattern of remission and recurrence rather than stable remission or persistence, and nearly all retained some residual symptoms."
         }
       ]
     },
